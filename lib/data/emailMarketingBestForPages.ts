@@ -695,7 +695,7 @@ const SCENARIOS: Record<string, Scenario> = {
       { q: "What is the best email marketing software for pest control businesses?", a: "ActiveCampaign is strong for lifecycle automation, with Brevo and Mailchimp as practical alternatives." },
       { q: "What campaigns should pest-control teams run?", a: "Recurring renewal reminders, seasonal prevention education, and post-service referral/review prompts." },
       { q: "How should lists be segmented?", a: "By program type, service frequency, and treatment history where available." },
-      { q: "Does SMS help this trade?", a: "Yes for appointment and treatment reminders; keep educational content in email." },
+      { q: "Does SMS help pest control businesses?", a: "Yes for appointment and treatment reminders; keep educational content in email." },
       { q: "How often should we send?", a: "Monthly value emails plus event-driven lifecycle messages usually perform well." },
       { q: "What KPI matters most?", a: "Recurring-plan retention and booked follow-up services influenced by campaigns." },
     ],
@@ -766,7 +766,7 @@ const SCENARIOS: Record<string, Scenario> = {
     faqItems: [
       { q: "What is the best email marketing software for junk removal businesses?", a: "Brevo and Mailchimp are practical defaults, with ActiveCampaign for deeper automation-heavy workflows." },
       { q: "What emails should we send first?", a: "Start with post-inquiry follow-up, post-job referral asks, and periodic repeat-service reminders." },
-      { q: "How often should campaigns run?", a: "Weekly or biweekly sends plus triggered lifecycle automations are common for this trade." },
+      { q: "How often should campaigns run?", a: "Weekly or biweekly sends plus triggered lifecycle automations are common for junk removal." },
       { q: "Should we use SMS?", a: "SMS helps with rapid scheduling and reminders when consent and timing are handled properly." },
       { q: "How should we segment?", a: "By service type, geography, and referral source for clearer campaign relevance." },
       { q: "What KPI matters most?", a: "Booked jobs and repeat-service conversion influenced by campaign sequences." },

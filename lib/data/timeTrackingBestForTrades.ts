@@ -10,6 +10,7 @@ import type {
 } from "@/components/best/BestForTemplate";
 import { getTimeTrackingBestForUrl, getTimeTrackingCompareUrl, getTimeTrackingReviewUrl } from "@/lib/routes";
 import { buildBestForMetaTitle } from "@/lib/seo/bestForTitles";
+import { useCasePhraseFromBestForTitle } from "@/lib/bestFor/useCasePhrase";
 
 const CATEGORY = { href: "/time-tracking", label: "Time tracking" };
 const SEE_ALSO = {
@@ -172,8 +173,8 @@ function buildPageData(config: TradeConfig, navLabel: string): TradePageData {
       categoryLabel: CATEGORY.label,
       introParagraph: config.introParagraph,
       freshnessText: "Updated for 2026",
-      topPicksSub: "Our top time tracking picks for this trade.",
-      editorialSub: "What to look for when choosing time tracking software for this business type.",
+      topPicksSub: `Our top time tracking picks for ${useCasePhraseFromBestForTitle(config.title)}.`,
+      editorialSub: `What to look for when choosing time tracking software for ${useCasePhraseFromBestForTitle(config.title)}.`,
       whyThesePicksSub: "Why these tools made our shortlist.",
       seeAlsoBlock: SEE_ALSO,
       featuredProducts,

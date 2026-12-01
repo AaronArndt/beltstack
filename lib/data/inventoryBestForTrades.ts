@@ -14,6 +14,7 @@ import type {
   BestForTemplateProps,
 } from "@/components/best/BestForTemplate";
 import { getInventoryCompareUrl, getInventoryReviewUrl } from "@/lib/routes";
+import { useCasePhraseFromBestForTitle } from "@/lib/bestFor/useCasePhrase";
 import { INVENTORY_LOGOS } from "@/lib/data/inventoryHubData";
 
 const CATEGORY = { href: "/inventory", label: "Inventory management" };
@@ -234,9 +235,9 @@ function buildTradeProps(p: TradeConfig): BestForTemplateProps {
     categoryLabel: CATEGORY.label,
     introParagraph: p.introParagraph,
     freshnessText: "Updated for 2026",
-    topPicksSub: "Our top inventory picks for this trade.",
-    editorialSub: "What to look for when you choose inventory software for your operation.",
-    whyThesePicksSub: "Why we recommend these tools for your use case.",
+    topPicksSub: `Our top inventory picks for ${useCasePhraseFromBestForTitle(p.title)}.`,
+    editorialSub: `What to look for when you choose inventory software for ${useCasePhraseFromBestForTitle(p.title)}.`,
+    whyThesePicksSub: `Why we recommend these tools for ${useCasePhraseFromBestForTitle(p.title)}.`,
     seeAlsoBlock: SEE_ALSO,
     featuredProducts,
     comparisonTableRows,

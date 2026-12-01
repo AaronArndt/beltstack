@@ -14,6 +14,7 @@ import type {
   BestForTemplateProps,
 } from "@/components/best/BestForTemplate";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { useCasePhraseFromBestForTitle } from "@/lib/bestFor/useCasePhrase";
 
 const CATEGORY = { href: "/scheduling", label: "Scheduling" };
 const SEE_ALSO = {
@@ -229,9 +230,9 @@ function buildTradeProps(p: TradeConfig): BestForTemplateProps {
     categoryLabel: CATEGORY.label,
     introParagraph: p.introParagraph,
     freshnessText: "Updated for 2026",
-    topPicksSub: "Our top scheduling picks for this use case.",
-    editorialSub: "What to look for when you choose scheduling software for your business.",
-    whyThesePicksSub: "Why we chose these tools for your trade.",
+    topPicksSub: `Our top scheduling picks for ${useCasePhraseFromBestForTitle(p.title)}.`,
+    editorialSub: `What to look for when you choose scheduling software for ${useCasePhraseFromBestForTitle(p.title)}.`,
+    whyThesePicksSub: `Why we chose these tools for ${useCasePhraseFromBestForTitle(p.title)}.`,
     seeAlsoBlock: SEE_ALSO,
     featuredProducts,
     comparisonTableRows,

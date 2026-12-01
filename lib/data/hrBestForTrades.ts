@@ -10,6 +10,7 @@ import type {
 } from "@/components/best/BestForTemplate";
 import { getHrBestForUrl, getHrCompareUrl, getHrReviewUrl } from "@/lib/routes";
 import { buildBestForMetaTitle } from "@/lib/seo/bestForTitles";
+import { useCasePhraseFromBestForTitle } from "@/lib/bestFor/useCasePhrase";
 
 const CATEGORY = { href: "/hr", label: "HR" };
 const SEE_ALSO = {
@@ -144,8 +145,8 @@ function buildTradePage(config: TradeConfig): {
       categoryLabel: CATEGORY.label,
       introParagraph: config.introParagraph,
       freshnessText: "Updated for 2026",
-      topPicksSub: "Our top HR picks for this business type.",
-      editorialSub: "What to look for when choosing HR software in this trade.",
+      topPicksSub: `Our top HR picks for ${useCasePhraseFromBestForTitle(config.title)}.`,
+      editorialSub: `What to look for when choosing HR software for ${useCasePhraseFromBestForTitle(config.title)}.`,
       whyThesePicksSub: "Why these tools made our shortlist.",
       seeAlsoBlock: SEE_ALSO,
       featuredProducts,

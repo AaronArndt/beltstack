@@ -14,6 +14,7 @@ import type {
   BestForTemplateProps,
 } from "@/components/best/BestForTemplate";
 import { getFieldServiceCompareUrl, getFieldServiceReviewUrl } from "@/lib/routes";
+import { useCasePhraseFromBestForTitle } from "@/lib/bestFor/useCasePhrase";
 
 const CATEGORY = { href: "/field-service", label: "Field Service" };
 const SEE_ALSO = {
@@ -280,9 +281,9 @@ export function buildFieldServiceTradeProps(p: TradeConfig): BestForTemplateProp
     categoryLabel: CATEGORY.label,
     introParagraph: p.introParagraph,
     freshnessText: "Updated for 2026",
-    topPicksSub: p.topPicksSub ?? "Our top field service picks for this trade.",
-    editorialSub: p.editorialSub ?? "What to look for when you choose field service software for your operation.",
-    whyThesePicksSub: p.whyThesePicksSub ?? "Why we recommend these tools for your use case.",
+    topPicksSub: p.topPicksSub ?? `Our top field service picks for ${useCasePhraseFromBestForTitle(p.title)}.`,
+    editorialSub: p.editorialSub ?? `What to look for when you choose field service software for ${useCasePhraseFromBestForTitle(p.title)}.`,
+    whyThesePicksSub: p.whyThesePicksSub ?? `Why we recommend these tools for ${useCasePhraseFromBestForTitle(p.title)}.`,
     seeAlsoBlock: SEE_ALSO,
     featuredProducts,
     comparisonTableRows,

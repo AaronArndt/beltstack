@@ -9,6 +9,7 @@ import type {
 } from "@/components/best/BestForTemplate";
 import { getCallTrackingCompareUrl, getCallTrackingReviewUrl } from "@/lib/routes";
 import { buildBestForMetaTitle } from "@/lib/seo/bestForTitles";
+import { useCasePhraseFromBestForTitle } from "@/lib/bestFor/useCasePhrase";
 
 const GUIDES = "/call-tracking/guides";
 
@@ -752,7 +753,7 @@ function makeTradePage(config: TradeConfig): BestForTemplateProps {
     deep?.whyThesePicks ??
     g.picks.map((tool) => ({
       heading: tool,
-      body: `${tool} is a strong fit for this trade when implemented with disciplined CRM outcomes and weekly attribution QA. Validate source-to-booked-job accuracy during pilot before scaling spend decisions.`,
+      body: `${tool} is a strong fit for ${useCasePhraseFromBestForTitle(config.title)} when implemented with disciplined CRM outcomes and weekly attribution QA. Validate source-to-booked-job accuracy during pilot before scaling spend decisions.`,
     }));
   const faqItems =
     deep?.faqItems ??
@@ -773,9 +774,9 @@ function makeTradePage(config: TradeConfig): BestForTemplateProps {
     categoryLabel: "Call Tracking",
     introParagraph: config.intro,
     freshnessText: "Updated for 2026",
-    topPicksSub: `Our top call tracking picks for ${config.title.replace("Best Call Tracking Software for ", "").replace(" (2026)", "").toLowerCase()}.`,
-    editorialSub: `What to evaluate when selecting call attribution software for ${config.title.replace("Best Call Tracking Software for ", "").replace(" (2026)", "").toLowerCase()}.`,
-    whyThesePicksSub: "Why these tools fit this trade.",
+    topPicksSub: `Our top call tracking picks for ${useCasePhraseFromBestForTitle(config.title)}.`,
+    editorialSub: `What to evaluate when selecting call attribution software for ${useCasePhraseFromBestForTitle(config.title)}.`,
+    whyThesePicksSub: `Why these tools fit ${useCasePhraseFromBestForTitle(config.title)}.`,
     seeAlsoBlock: {
       roundupLabel: "Best call tracking software (2026) — full roundup",
       roundupHref: "/call-tracking/best-call-tracking-software",

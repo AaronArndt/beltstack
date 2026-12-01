@@ -15,6 +15,7 @@ import type {
 } from "@/components/best/BestForTemplate";
 import { getCrmCompareUrl, getCrmReviewUrl } from "@/lib/routes";
 import { applyCrmCanonicalBestForProps } from "@/lib/data/crmCanonicalRating";
+import { useCasePhraseFromBestForTitle } from "@/lib/bestFor/useCasePhrase";
 
 const CATEGORY = { href: "/crm", label: "CRM" };
 const SEE_ALSO = {
@@ -226,9 +227,9 @@ function buildTradeProps(p: TradeConfig): BestForTemplateProps {
     categoryLabel: CATEGORY.label,
     introParagraph: p.introParagraph,
     freshnessText: "Updated for 2026",
-    topPicksSub: "Our top CRM picks for this business type.",
-    editorialSub: "What to look for when you choose CRM software for your operation.",
-    whyThesePicksSub: "Why we recommend these tools for your use case.",
+    topPicksSub: `Our top CRM picks for ${useCasePhraseFromBestForTitle(p.title)}.`,
+    editorialSub: `What to look for when you choose CRM software for ${useCasePhraseFromBestForTitle(p.title)}.`,
+    whyThesePicksSub: `Why we recommend these tools for ${useCasePhraseFromBestForTitle(p.title)}.`,
     seeAlsoBlock: SEE_ALSO,
     featuredProducts,
     comparisonTableRows,

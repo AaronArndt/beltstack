@@ -18,6 +18,7 @@ import { FaqAccordionItem } from "@/components/faq/FaqAccordionItem";
 import { ComparisonTeaserLinkCard } from "@/components/comparisons/ComparisonTeaserLinkCard";
 import { formatProductCardStartingPrice } from "@/lib/utils/formatProductCardStartingPrice";
 import { AFFILIATE_DISCLOSURE, vendorCtaRel } from "@/lib/editorial";
+import { useCasePhraseFromBestForTitle } from "@/lib/bestFor/useCasePhrase";
 import { SponsoredPlacement, type SponsoredPlacementProps } from "@/components/sponsored/SponsoredPlacement";
 
 // ——— Design tokens (match best-payroll-software / hub) ———
@@ -110,7 +111,7 @@ export type BestForTemplateProps = {
   /** Optional: guide links (e.g. accounting-for-contractors) to show after comparisons. */
   relatedGuides?: BestForGuideLink[] | null;
   faqItems: BestForFaqItem[];
-  /** Paid placement between top picks and the comparison table. Omitted pages render nothing. */
+  /** Paid placement above the top picks. Omitted pages render nothing. */
   sponsoredPlacement?: SponsoredPlacementProps | null;
 };
 
@@ -216,9 +217,10 @@ export function BestForTemplate({
   const [affiliateOpen, setAffiliateOpen] = useState(false);
 
   const breadcrumbLabel = useCase.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
-  const defaultTopPicksSub = `Our top payroll picks for ${breadcrumbLabel.toLowerCase()}.`;
-  const defaultEditorialSub = `What to look for when you're choosing payroll as ${breadcrumbLabel.toLowerCase()}.`;
-  const defaultWhySub = `How each pick fits ${breadcrumbLabel.toLowerCase()}.`;
+  const useCasePhrase = useCasePhraseFromBestForTitle(title, breadcrumbLabel.toLowerCase());
+  const defaultTopPicksSub = `Our top payroll picks for ${useCasePhrase}.`;
+  const defaultEditorialSub = `What to look for when you're choosing payroll for ${useCasePhrase}.`;
+  const defaultWhySub = `How each pick fits ${useCasePhrase}.`;
 
   return (
     <div className="min-h-screen bg-background">
@@ -269,11 +271,19 @@ export function BestForTemplate({
           </div>
         </section>
 
-        {/* ——— 2) Top picks for this use case ——— */}
+        {sponsoredPlacement != null && (
+          <section aria-label="Sponsored placement" className="border-b border-stone-200/80 bg-white py-4 sm:py-5">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+              <SponsoredPlacement {...sponsoredPlacement} />
+            </div>
+          </section>
+        )}
+
+        {/* ——— 2) Top picks ——— */}
         <section id="top-picks" className="scroll-mt-section border-b border-stone-200/80 bg-white py-8 sm:py-11">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <SectionTitle sub={topPicksSub ?? defaultTopPicksSub}>
-              Top picks for this use case
+              Top picks for {useCasePhrase}
             </SectionTitle>
             <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {featuredProducts.map((pick) => (
@@ -282,14 +292,6 @@ export function BestForTemplate({
             </div>
           </div>
         </section>
-
-        {sponsoredPlacement != null && (
-          <section aria-label="Sponsored placement" className="border-b border-stone-200/80 bg-white py-4 sm:py-5">
-            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-              <SponsoredPlacement {...sponsoredPlacement} />
-            </div>
-          </section>
-        )}
 
         {/* ——— 3) Comparison table ——— */}
         <section id="comparison-table" className="scroll-mt-section border-b border-stone-200/80 bg-background py-8 sm:py-11">
@@ -455,7 +457,7 @@ export function BestForTemplate({
         {relatedGuides != null && relatedGuides.length > 0 && (
           <section id="related-guides" className="scroll-mt-section border-b border-stone-200/80 bg-background py-8 sm:py-11">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-              <SectionTitle sub="More reading for this use case.">
+              <SectionTitle sub={`More reading for ${useCasePhrase}.`}>
                 Related guides
               </SectionTitle>
               <ul className="mt-4 flex flex-wrap gap-2.5">
@@ -477,7 +479,7 @@ export function BestForTemplate({
         {/* ——— 8) FAQ ——— */}
         <section id="faqs" className="scroll-mt-section border-b border-stone-200/80 bg-white py-8 sm:py-11">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <SectionTitle sub="Quick answers for this use case.">
+            <SectionTitle sub={`Quick answers for ${useCasePhrase}.`}>
               FAQs
             </SectionTitle>
             <div className="mt-4 rounded-lg border border-stone-200 bg-white shadow-sm overflow-hidden">

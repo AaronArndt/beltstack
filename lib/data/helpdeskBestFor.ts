@@ -5,6 +5,7 @@
 
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
 import { buildBestForMetaTitle } from "@/lib/seo/bestForTitles";
+import { useCasePhraseFromBestForTitle } from "@/lib/bestFor/useCasePhrase";
 import { HELPDESK_LOGOS } from "@/lib/data/helpdeskHubData";
 import type {
   BestForTemplateProps,
@@ -916,7 +917,7 @@ type TradeBestForConfig = {
 };
 
 function tradeWhyPickBody(tool: ToolProfile, tradeLabel: string): string {
-  return `${tool.name} is a strong helpdesk option for ${tradeLabel} because it supports the ticketing speed, collaboration, and customer visibility needed in this trade. During evaluation, map real request types, validate assignment and SLA rules, and confirm reporting tracks response quality and resolution consistency by service category.`;
+  return `${tool.name} is a strong helpdesk option for ${tradeLabel} because it supports the ticketing speed, collaboration, and customer visibility those teams need. During evaluation, map real request types, validate assignment and SLA rules, and confirm reporting tracks response quality and resolution consistency by service category.`;
 }
 
 function makeTradePage(config: TradeBestForConfig): BestForTemplateProps {
@@ -942,9 +943,9 @@ function makeTradePage(config: TradeBestForConfig): BestForTemplateProps {
     categoryLabel: CATEGORY.label,
     introParagraph: config.introParagraph,
     freshnessText: "Updated for 2026",
-    topPicksSub: `Our top helpdesk picks for ${config.title.replace("Best Helpdesk Software for ", "").replace(" (2026)", "").toLowerCase()}.`,
-    editorialSub: "What to evaluate before selecting helpdesk software for this trade.",
-    whyThesePicksSub: "Why these tools fit this business type.",
+    topPicksSub: `Our top helpdesk picks for ${useCasePhraseFromBestForTitle(config.title)}.`,
+    editorialSub: `What to evaluate before selecting helpdesk software for ${useCasePhraseFromBestForTitle(config.title)}.`,
+    whyThesePicksSub: `Why these tools fit ${useCasePhraseFromBestForTitle(config.title)}.`,
     seeAlsoBlock: SEE_ALSO,
     featuredProducts: [
       {
