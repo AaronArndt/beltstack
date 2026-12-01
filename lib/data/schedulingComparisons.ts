@@ -1,5 +1,6 @@
 import { getSchedulingReviewUrl, getSchedulingBestForUrl, getSchedulingCompareUrl } from "@/lib/routes";
 import type { ComparisonTemplateProps } from "@/components/comparisons/ComparisonTemplate";
+import { workforceSchedulingComparisons } from "@/lib/data/schedulingWorkforceComparisons";
 
 export function getSchedulingCompareUrlFromSlug(slug: string): string {
   return `/scheduling/compare/${slug}`;
@@ -478,6 +479,7 @@ const comparisonEntries: [string, ComparisonTemplateProps][] = [
       { label: "Best for customization", winner: "B", reason: "Acuity offers intake forms and packages without tying you to Square." },
     ],
   }),
+  ...workforceSchedulingComparisons,
 ];
 
 const comparisons: Record<string, ComparisonTemplateProps> = Object.fromEntries(comparisonEntries);

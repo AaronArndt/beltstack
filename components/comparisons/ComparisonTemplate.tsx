@@ -503,12 +503,16 @@ export function ComparisonTemplate({
                     )}
                   </div>
                   <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
-                    <Link href={productA.reviewHref} className="font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">
-                      See our full {productA.name} review →
-                    </Link>
-                    <Link href={productB.reviewHref} className="font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">
-                      See our full {productB.name} review →
-                    </Link>
+                    {productA.reviewHref !== "" && (
+                      <Link href={productA.reviewHref} className="font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">
+                        See our full {productA.name} review →
+                      </Link>
+                    )}
+                    {productB.reviewHref !== "" && (
+                      <Link href={productB.reviewHref} className="font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">
+                        See our full {productB.name} review →
+                      </Link>
+                    )}
                   </div>
                   {heroCallouts != null && heroCallouts.length > 0 && (
                     <div className="mt-6">
@@ -817,19 +821,25 @@ export function ComparisonTemplate({
                 <section id="read-full-reviews" className="scroll-mt-section border-t border-neutral-200/60 pt-12 pb-12">
                   <SectionTitle sub="Dive deeper into each product.">Read full reviews</SectionTitle>
                   <p className="text-[15px] text-neutral-700 leading-relaxed mb-4">
-                    For detailed ratings, features, and pros and cons, see our standalone reviews:
+                    {productA.reviewHref !== "" && productB.reviewHref !== ""
+                      ? "For detailed ratings, features, and pros and cons, see our standalone reviews:"
+                      : "For detailed ratings, features, and pros and cons, see the standalone review we have published:"}
                   </p>
                   <ul className="space-y-2 text-sm">
-                    <li>
-                      <Link href={productA.reviewHref} className="font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">
-                        Full {productA.name} review →
-                      </Link>
-                    </li>
-                    <li>
-                      <Link href={productB.reviewHref} className="font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">
-                        Full {productB.name} review →
-                      </Link>
-                    </li>
+                    {productA.reviewHref !== "" && (
+                      <li>
+                        <Link href={productA.reviewHref} className="font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">
+                          Full {productA.name} review →
+                        </Link>
+                      </li>
+                    )}
+                    {productB.reviewHref !== "" && (
+                      <li>
+                        <Link href={productB.reviewHref} className="font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">
+                          Full {productB.name} review →
+                        </Link>
+                      </li>
+                    )}
                   </ul>
                 </section>
 
@@ -1298,12 +1308,14 @@ export function ComparisonTemplate({
                         Visit {productA.name}
                       </a>
                     )}
-                    <Link
-                      href={productA.reviewHref}
-                      className="block text-center text-sm font-medium text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded"
-                    >
-                      View full {productA.name} review →
-                    </Link>
+                    {productA.reviewHref !== "" && (
+                      <Link
+                        href={productA.reviewHref}
+                        className="block text-center text-sm font-medium text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded"
+                      >
+                        View full {productA.name} review →
+                      </Link>
+                    )}
                   </div>
                   <div className="space-y-1.5">
                     {productB.visitUrl != null && productB.visitUrl !== "" && (
@@ -1316,12 +1328,14 @@ export function ComparisonTemplate({
                         Visit {productB.name}
                       </a>
                     )}
-                    <Link
-                      href={productB.reviewHref}
-                      className="block text-center text-sm font-medium text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded"
-                    >
-                      View full {productB.name} review →
-                    </Link>
+                    {productB.reviewHref !== "" && (
+                      <Link
+                        href={productB.reviewHref}
+                        className="block text-center text-sm font-medium text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded"
+                      >
+                        View full {productB.name} review →
+                      </Link>
+                    )}
                   </div>
                   <Link
                     href={categoryHref}

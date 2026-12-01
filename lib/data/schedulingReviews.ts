@@ -20,6 +20,9 @@ const LOGOS = {
   zoho: "/Logos/zoho.png",
   booksy: "/Logos/booksy.jpeg",
   sevenShifts: "/Logos/7shifts.jpeg",
+  deputy: "/Logos/debuty.jpeg",
+  homebase: "/Logos/homebase.jpeg",
+  whenIWork: "/Logos/wheniwork.jpeg",
 } as const;
 
 const SCHEDULING_HUB = "/scheduling";
@@ -1129,6 +1132,886 @@ const reviews: Record<string, SchedulingReviewData> = {
       { label: "Employee scheduling laws", href: "/scheduling/guides/employee-scheduling-laws-businesses-should-know" },
       { label: "Time clocks and POS", href: "/pos/guides/employee-time-clocks-and-labor-with-pos" },
       { label: "POS software hub", href: "/pos" },
+    ],
+  },
+  hotschedules: {
+    toolName: "HotSchedules by Fourth",
+    category: "Scheduling",
+    categoryHref: SCHEDULING_HUB,
+    rating: "3.9",
+    startingPrice: "Custom quote",
+    bestFor:
+      "multi-unit restaurants and hospitality groups that want sales-based scheduling and will read Fourth's quote before adding payroll, hiring, or inventory",
+    visitUrl: "https://www.fourth.com/product/hotschedules",
+    quickVerdict:
+      "HotSchedules is Fourth's workforce scheduling and labor product for restaurants and hospitality. Fourth sells it by quote. Schedules, demand forecasts, and labor rules are the product this review covers. Payroll, hiring, inventory, and the Restaurant Operations Suite are separate Fourth products.",
+    quickVerdictParagraphs: [
+      "HotSchedules is the workforce scheduling and labor management product offered by Fourth. A HotSchedules review is a review of that product. Fourth's HotSchedules page describes schedules built from sales and labor data, staffing matched to demand, mobile updates, labor-law alerts, and POS connections that include PAR POS, Toast, Oracle Micros, and NCR Aloha. The same page also talks about hiring, payroll, tip payouts, and earned wages. Those jobs live on other Fourth products. This page keeps them on their own lines.",
+      "Fourth's scheduling page describes the restaurant workflow in three steps. Implementation sets labor rules, such as how many servers and bartenders a sales level requires. A forecast then builds house shifts from that demand. Auto-schedule assigns people using availability, skill, and labor laws. Employees can request a swap, a release, or a pickup, and ask for time off, from the HotSchedules app. The US App Store lists that app at $2.99 and says it requires an employer account. Fourth does not publish a HotSchedules subscription price. The product page invites a demo.",
+      "The fit is a restaurant group, a franchise, or a multi-unit hospitality operator that wants those labor rules, a POS-fed forecast, and above-store labor reports, and that will read the order. A single independent restaurant can ask for the same quote. A buyer who needs a monthly fee before the first call can price that decision on a vendor that prints a plan card. Fourth's published savings figures, including a 5% labor-cost reduction and a 75% cut in scheduling time, are Fourth's figures. They are not a promise that a new schedule will hit those numbers.",
+    ],
+    ratingBreakdown: [
+      {
+        category: "Features",
+        score: "4.4",
+        explanation:
+          "Fourth's scheduling and forecasting pages describe drag-and-drop schedules, availability, time off, shift swaps, auto-schedule, sales forecasts, labor rules, overtime and Fair Workweek alerts, messaging, and above-store labor reports. LogBook and time and attendance are described on their own Fourth pages as part of the HotSchedules workforce platform. Payroll, PeopleMatter, and inventory have separate product pages.",
+      },
+      {
+        category: "Pricing",
+        score: "3.2",
+        explanation:
+          "The HotSchedules pages checked in December 2026 list a demo and no subscription fee, no per-location card, and no employee cap. The US App Store lists the employee app at $2.99, which is separate from the business quote. Tip-transfer fees and Fourth's other products are additional lines when the order includes them.",
+      },
+      {
+        category: "Ease of Use",
+        score: "3.7",
+        explanation:
+          "The App Store listing describes schedule viewing, swaps, pickups, releases, time off, calendar sync, and messaging for people who already have an employer account. Fourth's scheduling page says labor rules are configured during implementation. This score follows that published path.",
+      },
+      {
+        category: "Support",
+        score: "4.0",
+        explanation:
+          "Fourth publishes a US sales line, 877-539-5156, and a US support line, 877-720-8578, on its product pages. The App Store listing says HotSchedules customer care is available 24 hours a day. The score reflects that published coverage.",
+      },
+      {
+        category: "Integrations",
+        score: "4.1",
+        explanation:
+          "The HotSchedules page names PAR POS, Toast, Oracle Micros, and NCR Aloha for sales and labor sync. The LogBook page says more than 30 restaurant POS integrations are available. Fourth's scheduling page says data can move both ways and that clock times can follow the schedule. Each connector still belongs on the order. PeopleMatter's marketplace is a separate hiring product.",
+      },
+    ],
+    pros: [
+      "Fourth's scheduling page describes labor rules, a demand forecast, and auto-schedule that assigns shifts from availability, skill, and labor laws",
+      "Forecast pages describe up to seven years of POS history, weather, local events, and a manager's manual adjustment before the schedule is built",
+      "The employee app covers swaps, pickups, releases, time off, and messaging, and the scheduling page adds department, store, and company-wide messages plus Google Calendar sync",
+      "Named POS connections include PAR POS, Toast, Oracle Micros, and NCR Aloha, with two-way schedule sync described on the scheduling page",
+      "LogBook shift notes, tasks, and incident records are described as a HotSchedules solution, and labor reports are described at store, regional, and national level",
+      "Fourth publishes sales and support phone numbers, and the app listing says customer care runs 24 hours a day",
+    ],
+    cons: [
+      "Fourth does not publish a HotSchedules subscription price, a location cap, or an employee cap, so the business fee arrives in a quote",
+      "The US App Store lists the HotSchedules employee app at $2.99, and the listing requires an employer account",
+      "Fourth HR & Payroll, PeopleMatter, MacromatiX, and the Restaurant Operations Suite are separate products, even when a HotSchedules page mentions pay or hiring",
+      "Digital tip payout and earned wage access run through Fuego. Fourth's tip page lists employee transfer fees and says the employer subscription for those payouts is $0",
+      "Labor rules are set during implementation, so the first schedule is a vendor setup rather than a card checkout",
+      "Compliance alerts for overtime, breaks, minors, and Fair Workweek are operational warnings. They do not make a schedule legal",
+    ],
+    bestForEditorial:
+      "HotSchedules fits a full-service restaurant, a quick-service brand, a bar, a cafe group, or a franchise that builds the weekly roster from sales and wants that roster, the forecast, and the labor rules shared across locations. Fourth's forecasting page names quick service, full service, cafes, bars, pizzerias, pubs, bakeries, and catering as the restaurants it is built for. A regional operator who wants store-level labor next to a national view is the buyer the scheduling page describes, with reports for sales and labor, labor variance, and a proforma. A growing group that already plans to buy Fourth payroll or PeopleMatter can still buy HotSchedules as its own line and add those products when the order says so. A single restaurant can request the same demo. The quote should name the location count, the forecast, the clock, LogBook, and any POS connector before the signature.",
+    whoShouldAvoid:
+      "Choose a published-price scheduler when the business needs a monthly number before it will take a demo. 7shifts prints a per-location card. Homebase, Deputy, and When I Work print plan cards too. HotSchedules answers that question with a quote. Skip HotSchedules when the business is not a restaurant or a hospitality operation. The labor rules, the forecast, and the POS list assume shifts, guest demand, and a restaurant register. Skip it when the purchase is meant to replace the POS, the books, or the inventory system. Orders and payments stay in the POS. Inventory is MacromatiX, a separate Fourth product. Skip Fourth HR & Payroll on this review's recommendation when the only open question is the schedule. Payroll filing, tax, benefits, and PeopleMatter hiring are a second purchase.",
+    pricingSummary:
+      "As of December 2026, Fourth does not publish a HotSchedules subscription price. The product page at fourth.com/product/hotschedules invites a demo and says try it free. It does not list a trial length, a free location, a per-location fee, a per-employee fee, or a monthly and annual toggle. The business price, the term, and any implementation fee are in the order Fourth sends. A blog estimate is not that price. The starting price on this review is a custom quote for that reason.",
+    pricingTiers:
+      "Budget the HotSchedules scheduling and labor line first. Then read the rest of the quote as separate lines. Fourth's time-and-attendance page describes punches, WebClock, geofencing, break and late-clock alerts, punch-edit acknowledgment, and a payroll export, and its FAQ places that clocking inside the HotSchedules platform. The HR and payroll page still names WebClock as the time product payroll connects to, so the order should say whether the clock is included. LogBook is described as a solution within HotSchedules. The paper Manager's RedBook on the same page is a physical logbook, a different item. Fourth's tip pages describe pooling and digital payout that managers approve in HotSchedules. The employer side of those payouts is listed at no implementation fee, no subscription fee, and no tip-payment fee. Employee transfers are listed at $0.50 for ACH, $1 for same-day ACH, $2 to a card, and $0 to the Fuego Visa card. The US App Store lists the HotSchedules app at $2.99 and requires an employer account. Fourth Enterprises, LLC publishes the Android app, which also requires an employer account. Confirm the Play price at download. Fourth HR & Payroll, PeopleMatter, MacromatiX, Fourth iQ, and the Restaurant Operations Suite are additional Fourth products when the order includes them.",
+    costVsCompetitors:
+      "A buyer can model 7shifts from a public card before anyone picks up the phone. Comp is $0 for one location and up to 15 employees. Essentials is $44.99 per location each month, or $39.99 billed annually, up to 30 employees. Pro is $89.99, or $79.99 annually, up to 60. Premium is $149.99, or $134.99 annually. Homebase, Deputy, and When I Work also print plan prices. HotSchedules does not, so a 10-person or 25-person HotSchedules total does not exist until Fourth quotes it. That gap matters most for one restaurant. It matters less for a group that already expects a vendor rollout, shared labor rules, and a forecast tied to the register. Put Fourth's quote next to the 7shifts plan that contains the same jobs. Scheduling alone is a different bill from scheduling plus a clock, a forecast, tips, and payroll. Our 7shifts review covers that card in full, and the 7shifts vs HotSchedules comparison is the head-to-head page.",
+    features: [],
+    keyFeatures: [
+      {
+        name: "Employee scheduling",
+        description:
+          "Fourth's scheduling page describes a drag-and-drop schedule, availability, time off, PTO, and hours in one place, plus overtime alerts and weather alerts. After the schedule is posted, employees request a swap, a release, or a pickup, and managers approve from the phone. Approved changes update the roster. The employee app, which requires an employer account, is where Fourth says those requests, calendar sync, and notifications live. The US listing also describes broadcast and one-to-one messages. A restaurant uses this to cover a Friday night without a group text and a paper roster that disagree.",
+      },
+      {
+        name: "Labor forecasting and cost",
+        description:
+          "This is the part of HotSchedules that general employee schedulers usually leave out. Fourth says implementation sets the labor rule, for example two servers and one bartender for every $2,000 in Friday sales. The forecast reads POS history, up to seven years on the forecasting page, plus weather and local events. Managers can adjust the forecast for a game, a holiday, or a promotion. Auto-schedule then creates house shifts and assigns people against availability, skill, and labor laws. The forecasting page also describes minimum and maximum shift lengths, minimum staffing, and variable workload rules. Reports named on the scheduling page include sales and labor, labor variance, and a proforma. Fourth says this can cut labor cost. The pages do not guarantee a savings figure for a given restaurant. The forecast is only as current as the POS feed.",
+      },
+      {
+        name: "Time and attendance",
+        description:
+          "Fourth's time-and-attendance page describes a cloud clock that compares scheduled hours with actual hours, flags approaching overtime, and exports punches in a payroll file's format. WebClock is the browser clock on that page. Employees punch with a POS ID or HotSchedules credentials from a phone, a tablet, or a store computer. Geofencing can limit where a punch is accepted. Managers get alerts for late punches and missed meals or breaks. An edited punch waits for the employee to acknowledge it at the next login. The FAQ on that page says this clocking sits in the HotSchedules platform. Fourth's payroll page describes payroll as a separate solution that connects to HotSchedules and to WebClock. Confirm the clock is on the HotSchedules order before you treat punches as included.",
+      },
+      {
+        name: "Team communication and LogBook",
+        description:
+          "The scheduling page describes texts and messages by department, by company, or to one person, including a broadcast that can go out before employees open the new schedule. Shift-change requests stay in the same app. LogBook, on Fourth's restaurant manager logbook page, is where managers write shift notes, attach photos, assign tasks, and record incidents, temperature checks, and other shift detail. Fourth says tasks store a date, a time, and an IP stamp, and that entries are archived. The FAQ on that page calls LogBook a solution within HotSchedules. The paper Manager's RedBook sold beside it is a printed book. Ask which one the quote includes. Messaging here is for the crew that is already hired. Applicant texting is a PeopleMatter feature.",
+      },
+      {
+        name: "Multi-location restaurants and labor alerts",
+        description:
+          "A single dining room can run one roster. A group has to keep the same labor rule, the same minor-worker limits, and a view above the store. Fourth's scheduling page describes workforce data at the individual, regional, and national level, and it says an in-house compliance team configures federal, state, and local rules so managers see alerts for overtime, Fair Workweek, and minor labor while they schedule. Late clocks, missed breaks, and overtime can alert again once time and attendance is connected. Those alerts are a reason a franchise operator looks at HotSchedules. They are warnings inside the rules someone configured. They are not a legal opinion, and they do not replace the operator's own wage-and-hour review. Fourth's headline location count on that page is 150,000, and the FAQ plus the HotSchedules product page say 120,000. Both numbers are Fourth's. The scheduling page also says more than 2 million users.",
+      },
+      {
+        name: "Where HotSchedules stops and Fourth continues",
+        description:
+          "Fourth HR & Payroll is the payroll, tax, direct deposit, garnishment, and benefits product. Its page says it integrates with HotSchedules scheduling and WebClock, and it names Fuego for on-demand pay. PeopleMatter is the applicant-tracking and onboarding product, with career pages, texts to candidates, and E-Verify. MacromatiX is Fourth's separate QSR inventory and back-office product. The Restaurant Operations Suite page describes HotSchedules Workforce Management and Fourth Payroll together, with Fourth iQ as the AI layer. The HotSchedules scheduling and forecasting pages already describe AI forecasts inside the scheduling workflow. Ask whether the quote's forecast is that HotSchedules forecast, Fourth iQ, or both. Digital tip payout is a Fourth tip product that can feed HotSchedules and uses Fuego for the card. Each of those lines belongs on the order before it is treated as part of a HotSchedules subscription.",
+      },
+    ],
+    integrations: [
+      "PAR POS",
+      "Toast",
+      "Oracle Micros",
+      "NCR Aloha",
+      "Google Calendar",
+      "WebClock",
+      "Fourth HR & Payroll",
+      "PeopleMatter",
+      "Fuego",
+    ],
+    integrationsIntro:
+      "A restaurant schedule gets useful when yesterday's sales and today's punches sit next to tomorrow's shifts. Fourth's HotSchedules page names PAR POS, Toast, Oracle Micros, and NCR Aloha for real-time sales and labor. The scheduling page adds guest and historical data, a push of the schedule to the POS and back, and clock-in enforcement through the employee clock. The LogBook page says more than 30 restaurant POS integrations are available. Fourth does not publish a matrix of which fields each register syncs, so the order should name the connector and the fields. Google Calendar sync is listed for the employee schedule. WebClock is Fourth's browser clock. Fourth HR & Payroll, PeopleMatter, and Fuego are separate Fourth products that can connect to the schedule. They are listed here so a buyer can see the path. A POS connection leaves those products on their own orders. Inventory stays with MacromatiX.",
+    alternatives: [
+      {
+        name: "7shifts",
+        href: getSchedulingReviewUrl("7shifts"),
+        description:
+          "Restaurant scheduling, a time clock, and labor tools with a published per-location price. The closest reviewed alternative when you want the fee before the demo.",
+        logoSrc: LOGOS.sevenShifts,
+      },
+      {
+        name: "Square Appointments",
+        href: getSchedulingReviewUrl("square-appointments"),
+        description:
+          "Guest booking inside Square. Useful for a shop that books appointments. It is a different job from a restaurant labor schedule.",
+        logoSrc: LOGOS.square,
+      },
+      {
+        name: "Toast",
+        href: getPosReviewUrl("toast-pos"),
+        description:
+          "A restaurant POS HotSchedules can use for sales and labor. Toast still runs the register and the guest check.",
+        logoSrc: "/Logos/toast.png",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is HotSchedules?",
+        a: "HotSchedules is Fourth's workforce scheduling and labor product for restaurants and hospitality. Managers build schedules from sales and labor rules, employees use the mobile app for shifts and messages, and a connected POS can feed the forecast. It is the product at fourth.com/product/hotschedules.",
+      },
+      {
+        q: "What is the difference between Fourth and HotSchedules?",
+        a: "Fourth is the provider. HotSchedules is its scheduling and labor product. Fourth also sells HR & Payroll, PeopleMatter for hiring and onboarding, MacromatiX for inventory, Fuego for pay access and tip cards, and the Restaurant Operations Suite that packages several of those products with Fourth iQ. A search for a Fourth HotSchedules review belongs on this page. A review of that wider suite would be a different product.",
+      },
+      {
+        q: "How much does HotSchedules cost?",
+        a: "Fourth does not publish a subscription price. The pages checked in December 2026 offer a demo and do not list a monthly fee, an annual discount, a free plan, or a location cap. Ask Fourth to quote HotSchedules on its own line, then list WebClock, LogBook, the POS connector, Fourth iQ, payroll, PeopleMatter, MacromatiX, and Fuego only if you intend to buy them. The US App Store lists the employee app at $2.99, separate from that quote.",
+      },
+      {
+        q: "Does HotSchedules include payroll?",
+        a: "Fourth sells payroll as Fourth HR & Payroll, a separate solution. That page says payroll connects to HotSchedules scheduling and to WebClock, and it includes tax filing, direct deposit, and Fuego on-demand pay. The HotSchedules marketing page discusses pay. The scheduling subscription and the payroll service are still different lines on the order.",
+      },
+      {
+        q: "Does HotSchedules support multiple restaurant locations?",
+        a: "Yes. Fourth's scheduling page describes labor data at the individual, regional, and national level, and the forecasting tools are built around store-specific rules. The price for a group is part of the quote. There is no published per-location card to multiply.",
+      },
+      {
+        q: "Does HotSchedules integrate with restaurant POS systems?",
+        a: "Fourth names PAR POS, Toast, Oracle Micros, and NCR Aloha on the HotSchedules page, and the LogBook page refers to more than 30 POS integrations. The scheduling page says sales, guest, and historical data can inform the forecast and that schedules can sync both ways. Confirm your register and which fields move before you count on it.",
+      },
+      {
+        q: "What is the difference between HotSchedules and 7shifts?",
+        a: "Both are restaurant workforce tools. 7shifts publishes location prices from $0 to $149.99 a month and sells US payroll as its own add-on, included in the Premium subscription aside from the per-employee fee. HotSchedules is quoted, and Fourth's payroll, hiring, and inventory products sit beside it. Read the 7shifts review for the card, and the 7shifts vs HotSchedules page for the direct comparison. Homebase, Deputy, and When I Work are broader hourly schedulers with public plan prices and their own payroll limits.",
+      },
+      {
+        q: "Does HotSchedules have a mobile app?",
+        a: "Yes. The US App Store lists HotSchedules at $2.99 for iPhone and iPad, requires iOS 17.1 or later, and says the app needs a HotSchedules account from the employer. The listing describes swaps, pickups, releases, time off, calendar sync, notifications, and messaging. Fourth Enterprises, LLC publishes the Android app under the same account requirement. Confirm the Play price at download. Customer care on the store listing is 24 hours a day.",
+      },
+    ],
+    methodology: {
+      title: "How we review scheduling software",
+      sub: "Published product, price, and restaurant labor fit.",
+      introParagraph:
+        "This HotSchedules review scores the scheduling and labor product Fourth sells, using Fourth's product pages, the US App Store listing, and the packaging of the surrounding Fourth products. The scores follow that public record. Savings percentages on Fourth's pages stay labeled as Fourth's.",
+      bullets: [
+        "We separate HotSchedules scheduling, forecasting, and labor alerts from Fourth HR & Payroll, PeopleMatter, MacromatiX, Fuego, and the Restaurant Operations Suite.",
+        "We treat a missing subscription card as a pricing fact. We do not fill it with a third-party estimate.",
+        "We look at how a restaurant would staff to sales, move punches toward payroll, and run more than one location, and we say when a published-price scheduler is the clearer buy.",
+      ],
+    },
+    compareLinks: [
+      { label: "7shifts vs HotSchedules", href: getSchedulingCompareUrl("7shifts-vs-hotschedules") },
+    ],
+    compareSectionTitle: "Compare HotSchedules with other scheduling software",
+    compareHubHref: SCHEDULING_COMPARE_HUB,
+    compareHubLabel: "Compare scheduling software",
+    bestForSectionTitle: "Best scheduling software for different use cases",
+    bestForSectionSub: "Find scheduling tools by scenario.",
+    scenarioLinks: SCHEDULING_SCENARIO_LINKS,
+    guideHubHref: SCHEDULING_GUIDES_HUB,
+    guideHubLabel: "Scheduling guides",
+    relatedReading: [
+      { label: "Best scheduling software", href: SCHEDULING_BEST_SOFTWARE },
+      { label: "Scheduling for restaurants", href: "/scheduling/guides/how-scheduling-software-helps-restaurants" },
+      { label: "How shift scheduling works", href: "/scheduling/guides/how-shift-scheduling-software-works" },
+      { label: "Multi-location scheduling", href: "/scheduling/guides/multi-location-scheduling-explained" },
+      { label: "What workforce scheduling is", href: "/scheduling/guides/what-is-workforce-scheduling" },
+      { label: "How scheduling affects labor cost", href: "/scheduling/guides/how-scheduling-software-affects-labor-costs" },
+      { label: "Scheduling and payroll", href: "/scheduling/guides/how-scheduling-software-integrates-with-payroll" },
+      { label: "Employee scheduling laws", href: "/scheduling/guides/employee-scheduling-laws-businesses-should-know" },
+      { label: "Payroll for restaurants", href: "/payroll/best-for/restaurants" },
+      { label: "Time tracking software", href: "/time-tracking" },
+      { label: "POS software hub", href: "/pos" },
+    ],
+  },
+  deputy: {
+    toolName: "Deputy",
+    category: "Scheduling",
+    categoryHref: SCHEDULING_HUB,
+    rating: "4.1",
+    startingPrice: "$5/user/mo, or a $30 monthly minimum",
+    bestFor:
+      "hourly and shift-based teams that want a published per-user price for scheduling, a time clock, and labor rules, and will add payroll only on an annual Core or Pro plan in the US",
+    visitUrl: "https://www.deputy.com/pricing",
+    logoSrc: LOGOS.deputy,
+    quickVerdict:
+      "Deputy is workforce software for hourly shifts: schedules, a time clock, labor rules, and, on Core and Pro, auto-scheduling and demand forecasting. The US cards are $5, $6.50, and $9 per user each month. Payroll and HR are add-ons. This Deputy software review prices the workforce plans first.",
+    quickVerdictParagraphs: [
+      "Deputy is built for shift work across restaurants, retail, hospitality, healthcare, manufacturing, and job sites, not for booking a guest an appointment. Managers publish shifts. Employees set availability, request leave, swap or offer a shift, and clock in from a phone, a tablet, a watch, the web, or a shared kiosk. Lite is the scheduling and time-clock plan. Core adds auto-scheduling, demand forecasting, labor budgets, and a biometric kiosk. Pro adds location hierarchies, pay centers, and single sign-on. Deputy says more than 390,000 workplaces use it. That count is Deputy's.",
+      "The US pricing page, checked in December 2026, lists Lite at $5, Core at $6.50, and Pro at $9 per user each month, before tax, billed upfront or in monthly installments. Managers and admins count as users. A monthly Lite, Core, or Pro invoice has a $30 minimum. A new user and an archived user are billed for the full month. There is no free plan. A new account starts on a Core trial of up to 31 days with no card. The help center says the default trial package is Core, and that completing setup tasks can add days. After the trial, the data stays frozen until a paid plan is chosen. The plan comparison offers a self-serve trial on Lite and Core, and it sends Pro through a contact form.",
+      "Deputy Payroll enabled by Paycor is a separate US product on annual Core and Pro: the card lists $8 per user each month plus a $49 base, and it says that base and the per-employee fee vary by business size. Deputy HR is $2 per user each month in the US, UK, and Australia, with its own 30-day trial. A restaurant that wants sales, tips, and a named restaurant POS in one labor product should read the 7shifts review beside this one. A crew that needs estimates, dispatch, and invoices is looking at field service software. Deputy schedules the people and records the hours.",
+    ],
+    ratingBreakdown: [
+      {
+        category: "Features",
+        score: "4.4",
+        explanation:
+          "Lite covers schedules, shift swaps, leave, availability, a time clock, messaging, and labor-law tools. Core adds auto-scheduling, demand forecasting, labor budgets, micro-scheduling, and a biometric kiosk. Payroll and HR are add-ons. Fair Workweek consent and geofencing are documented in the help center.",
+      },
+      {
+        category: "Pricing",
+        score: "3.9",
+        explanation:
+          "The US cards are public: $5, $6.50, and $9 per user each month before tax, with a $30 minimum on a monthly invoice. Headcount, including managers, sets the bill, and a user added or archived mid-month is billed for the whole month. Payroll and HR are extra.",
+      },
+      {
+        category: "Ease of Use",
+        score: "4.2",
+        explanation:
+          "The homepage offers a trial of up to 31 days with no card, and the help center says a new account opens on Core. Employees use the phone for the schedule, swaps, leave, and mobile clock-in. Wage rules, locations, and a POS feed are configuration, not a timed setup test.",
+      },
+      {
+        category: "Support",
+        score: "4.0",
+        explanation:
+          "The pricing FAQ says the $30 monthly minimum covers demonstrations, training, and 24/7 help. The Pro card lists 24/7 live chat, a dedicated customer success manager, and a sandbox. Core lists a customer success manager. Lite lists self-serve onboarding.",
+      },
+      {
+        category: "Integrations",
+        score: "4.2",
+        explanation:
+          "Deputy's integration pages name Square and Lightspeed for sales, QuickBooks and Xero for timesheets, and Gusto, ADP, and Paycor for payroll. Zapier is listed for other connections. A POS feed is what makes the Core forecast a sales forecast. Each connector still has to be turned on.",
+      },
+    ],
+    pros: [
+      "Lite includes scheduling, shift swaps, leave, availability, a time clock on phone, tablet, web, and watch, messaging, and labor-law tools at a published $5 per user",
+      "Core adds auto-scheduling, demand forecasting, labor optimization, wage budgets, micro-scheduling, timesheet auto-approval, and a biometric kiosk",
+      "The help center documents Fair Workweek consent warnings for named US jurisdictions, and a mobile geofence that can block a clock-in outside a set radius",
+      "Square and Lightspeed can feed sales into the forecast, and Gusto, ADP, QuickBooks, Xero, and Paycor can take employee or timesheet data",
+      "A Core trial of up to 31 days does not ask for a card, and a monthly plan can be changed without a penalty",
+      "Deputy HR and Deputy Payroll are priced on their own cards, so a business can keep an outside payroll provider",
+    ],
+    cons: [
+      "Every billed person, including managers and admins, is a user, and a monthly invoice has a $30 floor even when the per-user math is lower",
+      "A user added or archived during the month is billed for the full month, so a seasonal roster does not prorate",
+      "Auto-scheduling, demand forecasting, and labor budgets start on Core, not on the $5 Lite plan",
+      "Deputy Payroll enabled by Paycor is US-only, requires annual Core or Pro, and the published $8 plus $49 card says the fee varies by business size",
+      "Deputy HR is a separate $2 per user subscription in the US, UK, and Australia",
+      "SMS sent from Deputy is extra. In the US the pricing FAQ lists 1 cent per 160 characters, before tax",
+    ],
+    bestForEditorial:
+      "Deputy fits an hourly team that publishes a weekly roster and needs the same system to collect punches. A cafe, a retail shop, a clinic, a hotel, a plant, or a cleaning or construction crew can start on Lite when the job is the schedule, the clock, swaps, and leave. Core is the plan when the roster should be built from a forecast, a labor budget, and staff availability, which is the usual step for a restaurant or store whose sales swing by daypart, or a service business whose workload is lumpy. Pro is the plan when several sites need a location hierarchy, pay centers, and single sign-on. A franchise can standardize the schedule and the clock across sites. The homepage describes that use. A five-person shop still pays the $30 monthly floor on Lite. A 30-person service business on Core is a different bill, and a 75-person group should price Core and Pro before assuming the $5 card still describes the account.",
+    whoShouldAvoid:
+      "Choose a location-priced restaurant product when the decision is tips, a restaurant-specific labor target, and a named restaurant POS. 7shifts publishes that card, and HotSchedules is the quoted restaurant labor product. Choose a simpler hourly scheduler when the only job is a rota and a clock and the per-user total, once managers are counted, is more than that job is worth. Choose field service software when a cleaning company or a contractor needs estimates, dispatch, job costing, and invoices. Deputy can staff the crew and record the hours. It does not replace that operating system. Skip Deputy Payroll outside the United States, and skip it on a monthly Lite plan. The payroll card is annual Core and Pro in the US.",
+    pricingSummary:
+      "As of December 2026, Deputy's US pricing page lists three workforce plans, before tax. Lite is $5 per user each month. Core is $6.50. Pro is $9. The cards say the price is billed upfront or in monthly installments. The FAQ says an annual plan is charged upfront for the year, and that extra users added during the year are billed at the monthly rate. A monthly Lite, Core, or Pro invoice has a minimum of $30, in place since September 1, 2025. The US page does not publish a cheaper annual percentage. Currency follows the country chosen at signup: US accounts are billed in US dollars. There is no free plan. The homepage offers a trial of up to 31 days with no card.",
+    pricingTiers:
+      "Count every manager and admin as a user. These totals use the monthly card rates before tax, and they apply the $30 floor where the per-user math is lower. Five people on Lite are $25 of usage and a $30 invoice. Five on Core are $32.50. Five on Pro are $45. Fifteen people, a single restaurant roster, are $75 on Lite, $97.50 on Core, and $135 on Pro. Thirty people, a service crew, are $150 on Lite, $195 on Core, and $270 on Pro. Seventy-five people across sites are $375 on Lite, $487.50 on Core, and $675 on Pro. Deputy Payroll's published US card is $8 per user each month plus a $49 base, on annual Core and Pro only, and the page says that fee varies by business size. Fifteen people on Core plus that published payroll card are $97.50 plus $49 plus $120, or $266.50, before tax. Deputy HR is $2 per user each month, so those same fifteen people add $30 if HR is subscribed. Messaging+ is $1.95 per user and Analytics+ is $1.50 per user. The Pro card says Pro includes Analytics+ and Messaging+. US SMS is 1 cent per 160 characters. A homepage offer of free months on Pro and Payroll is a promotion. These examples use the plan cards.",
+    costVsCompetitors:
+      "7shifts prices a restaurant location, not each person. Comp is $0 for one location and up to 15 employees. Essentials is $44.99 a month, or $39.99 billed annually, up to 30. Pro is $89.99, or $79.99 annually, up to 60. Premium is $149.99, or $134.99 annually. Fifteen people on one site are $97.50 on Deputy Core and $44.99 on 7shifts Essentials if the clock is the job, before payroll. Seventy-five people are $487.50 on Deputy Core. Three 7shifts Essentials locations are three location fees. The products match only when the forecast, the clock, and the payroll line are the same jobs. HotSchedules is quoted and is aimed at multi-unit restaurant labor. Homebase and When I Work also print plan cards. Deputy is the cross-industry per-user card. 7shifts is the restaurant location card. The 7shifts review and the 7shifts vs Deputy page carry that comparison. This page prices Deputy.",
+    features: [],
+    keyFeatures: [
+      {
+        name: "Employee scheduling",
+        description:
+          "Lite includes building shifts, open shifts, swaps, offering a shift, finding a replacement, leave, and availability. The plan comparison also lists paid and unpaid breaks by time and duration, shift templates for weeks or months, and a view of wages against scheduled hours. Employees confirm a published shift when that setting is on. Core adds micro-scheduling, which puts more than one area inside a single shift, and auto-scheduling, which builds and fills shifts from business needs and availability. A manager uses this to cover a Saturday without a group text. The phone is where employees see the change. A second site does not require a second subscription the way a per-location product does. It does add the people who work there, and Pro is the plan that names location hierarchies.",
+      },
+      {
+        name: "Auto-scheduling, forecasting, and labor cost",
+        description:
+          "This is the Core and Pro difference. The pricing page puts demand forecasting, labor optimization, and wage and labor budgets on Core, and it says Deputy AI is included on every plan at an introductory price of zero, with the note that the price and availability may change. The help center describes auto-scheduling as a click that builds a shift structure and fills it from scheduling priorities. Labor modeling can add a repeating task, such as a weekly truck unload or a stocktake that takes a fixed number of hours, and it can staff more than one person when the task hours exceed the window. A manager forecast can be typed in, or Deputy can refresh the next seven days from recent sales when a POS integration or a manual metric is connected. An optional setting reruns the labor model within about five minutes after the forecast changes. Business insights compare forecast to actual sales and wages. None of this guarantees a lower labor bill. It shows required staff against the metric you connected. Lite does not list these tools.",
+      },
+      {
+        name: "Time clock and attendance",
+        description:
+          "Lite includes a basic time clock and basic timesheets. The plan comparison lists clock-in on tablet, mobile, web, and watch. Core adds timesheet auto-approval and a biometric kiosk that uses face unlock to reduce buddy punching. The help center documents a geofence that can block a phone clock-in outside a radius the manager sets for the location or the area. That block does not apply to a computer browser, the iPad kiosk, the Android time clock, or the web time clock, and Deputy says it does not track location between punches. Managers can still be notified of a far punch without blocking it. Edited punches and custom timesheet questions sit with the timesheet tools. Core lists custom timesheet fields. Approved hours are what payroll and the Gusto, ADP, QuickBooks, Xero, and Paycor connections use. The clock prepares the hours. It does not file the payroll.",
+      },
+      {
+        name: "Labor rules and Fair Workweek",
+        description:
+          "Lite lists labor-law compliance. Core lists advanced labor-law compliance. The homepage describes automatic pay rates, overtime, breaks, premium pay, and Fair Workweek tools. The help center's Fair Workweek article tells a manager to pick the consent setting for each covered location, then warns on schedule changes an employee can decline. The jurisdictions named there include New York fast food and retail, Los Angeles, Oregon, Chicago, Seattle, Philadelphia, Berkeley, Emeryville, and Evanston, and the rules differ by city. Clopening shifts and late changes can trigger consent or predictability pay. Publishing further ahead, the article uses 14 days as the working target in those regions, is how a manager stays out of those warnings. The warnings follow the rules someone configured. They do not make a schedule legal, and the employer still owns the wage-and-hour review.",
+      },
+      {
+        name: "Payroll, HR, and the messages around a shift",
+        description:
+          "Deputy Payroll enabled by Paycor sends approved timesheets, pay rates, and leave into Paycor. It is available on annual Core and Pro in the United States. The card is $8 per user each month plus a $49 base, and the page says the fee varies by business size. A business that already runs Gusto, ADP, QuickBooks, or Xero can send timesheets there instead and skip Deputy Payroll. Deputy HR is the hiring, onboarding, documents, engagement, and, in the US and UK, leave-balances add-on, at $2 per user each month, with a 30-day trial. The help center says an All-in-One bundle includes HR. The US pricing page sells HR as the add-on, so a bundle price belongs in the quote, not on this card. Lite includes messaging and a news feed. Messaging+ at $1.95 per user adds shift-aware actions and role permissions. Tasks in Deputy's help center are labor-model tasks that reserve hours on the schedule, such as an opening stocktake. They are a staffing input. They are not a project plan.",
+      },
+      {
+        name: "Several sites, and where Deputy stops",
+        description:
+          "Core is described for one site or several. Pro adds location hierarchies, pay centers, custom access levels, SSO, and a sandbox. A regional manager can look across sites because the people and the punches live in one account, and the bill follows the user count rather than a fee per address. That is useful for a franchise that wants the same clock and the same labor rules in every store. It is a different purchase from a field service system. Deputy's construction and cleaning stories on the homepage are about staffing the shift. Estimates, dispatch boards, invoices, and job costing are not the product on the pricing page. A restaurant comparison is similar: Deputy will forecast from Square or Lightspeed sales on Core. It does not take the guest order, and it does not pool tips on the plan cards reviewed here.",
+      },
+    ],
+    integrations: [
+      "Square",
+      "Lightspeed",
+      "QuickBooks",
+      "Xero",
+      "Gusto",
+      "ADP",
+      "Paycor",
+      "Zapier",
+    ],
+    integrationsIntro:
+      "A forecast needs a metric, and a payroll file needs approved hours. Deputy's Square page says sales flow into a sales-versus-wage view so the schedule can follow the register. Lightspeed is listed on the integrations page for retail and restaurant POS. QuickBooks and Xero take employees and timesheets. Gusto and ADP sync employee records and approved hours, including overtime and leave, so a business can keep the payroll system it already runs. Paycor is both an integration and the engine of Deputy Payroll. Zapier connects other tools. The integrations page does not list Toast. Confirm the register and the fields before you treat a POS connection as a labor forecast. Payroll integrations move hours. They are not Deputy Payroll unless the Paycor payroll add-on is on the order.",
+    alternatives: [
+      {
+        name: "7shifts",
+        href: getSchedulingReviewUrl("7shifts"),
+        description:
+          "Restaurant scheduling, a time clock, and labor tools priced per location. The closest reviewed alternative when the workforce is a dining room and the fee should not rise with every manager.",
+        logoSrc: LOGOS.sevenShifts,
+      },
+      {
+        name: "HotSchedules by Fourth",
+        href: getSchedulingReviewUrl("hotschedules"),
+        description:
+          "Fourth's quoted scheduling and labor product for multi-unit restaurants. A different buying motion from Deputy's published per-user cards.",
+        logoSrc: "/Logos/fourth.jpeg",
+      },
+      {
+        name: "Square Appointments",
+        href: getSchedulingReviewUrl("square-appointments"),
+        description:
+          "Guest booking inside Square. Useful when the job is an appointment. It is a different job from an hourly shift roster.",
+        logoSrc: LOGOS.square,
+      },
+    ],
+    faqs: [
+      {
+        q: "What is Deputy software?",
+        a: "Deputy is workforce software for hourly and shift-based teams. It publishes schedules, records time, and, on Core and Pro, builds schedules from demand and labor budgets. HR and payroll are add-ons. It is the product at deputy.com.",
+      },
+      {
+        q: "How much does Deputy cost?",
+        a: "The US pricing page, checked in December 2026, lists Lite at $5, Core at $6.50, and Pro at $9 per user each month, before tax. Managers count as users. A monthly invoice has a $30 minimum. Five people on Lite pay $30 because of that floor. Fifteen people on Core pay $97.50. Thirty on Core pay $195. Seventy-five on Core pay $487.50. Deputy HR is $2 per user. Deputy Payroll's published US card is $8 per user plus a $49 base, and the page says that fee varies by business size.",
+      },
+      {
+        q: "Does Deputy have a free plan or a free trial?",
+        a: "There is no free plan. The homepage offers a trial of up to 31 days with no credit card. The help center says a new account opens on the Core plan, and that completing setup tasks can add trial days. When the trial ends, the account's data is frozen until you choose a paid plan. Lite and Core offer the self-serve trial. The plan comparison sends Pro through a contact step.",
+      },
+      {
+        q: "Does Deputy include automated scheduling and a time clock?",
+        a: "The time clock starts on Lite, including phone, tablet, web, and watch. Auto-scheduling, demand forecasting, and labor budgets start on Core. Deputy AI is listed on every plan at an introductory price of zero, and the pricing page says that price and availability may change. A labor model can include fixed tasks, such as a stocktake, so the schedule covers that work. A manager still reviews and publishes the schedule.",
+      },
+      {
+        q: "Does Deputy process payroll?",
+        a: "The workforce plans prepare timesheets and can send them to Gusto, ADP, QuickBooks, Xero, or Paycor. Deputy Payroll enabled by Paycor is the processing product. It is available on annual Core and Pro plans in the United States. The card lists $8 per user each month plus a $49 base, and says the fee varies by business size. A monthly Lite subscription does not include it. Australian payroll on Deputy's Australia page is a different product and a different price.",
+      },
+      {
+        q: "Is Deputy HR included?",
+        a: "On the US pricing page, no. Deputy HR is $2 per user each month, available on all plans in the US, UK, and Australia, with a 30-day trial. It covers hiring, onboarding, documents, and engagement, plus leave balances in the US and UK. The help center says an All-in-One bundle includes HR. Use the US card unless your quote names that bundle.",
+      },
+      {
+        q: "Is Deputy a fit for restaurants, and how does it compare with 7shifts?",
+        a: "Deputy can schedule a restaurant and, on Core, forecast from Square or Lightspeed sales. 7shifts prices the location and is built around restaurant roles, tips, and a longer list of restaurant POS connections. Fifteen people on Deputy Core are $97.50 before payroll. One 7shifts Essentials location is $44.99 if the clock is the requirement. Read the 7shifts review and the 7shifts vs Deputy page before treating those totals as the same product. HotSchedules is the quoted multi-unit restaurant alternative.",
+      },
+      {
+        q: "Does Deputy work for a construction or cleaning crew?",
+        a: "Yes, for the roster and the clock. The homepage includes construction and other hourly industries, and a crew can be scheduled by location, with a mobile clock and a geofence on the phone. Estimating, dispatch, invoicing, and job costing are a field service purchase. Deputy does not replace that system.",
+      },
+    ],
+    methodology: {
+      title: "How we review scheduling software",
+      sub: "Published plans, hourly labor fit, and the payroll add-on.",
+      introParagraph:
+        "This Deputy software review scores the workforce plans on Deputy's US pricing page and the help-center articles for forecasting, geofencing, and Fair Workweek. Payroll and HR stay on their own cards. Customer percentages on Deputy's homepage stay labeled as customer-reported.",
+      bullets: [
+        "We price Lite, Core, and Pro from the US per-user cards and the $30 monthly minimum, and we count managers as users.",
+        "We keep Deputy Payroll enabled by Paycor and Deputy HR off the workforce subscription unless the order adds them.",
+        "We look at how an hourly team would publish a roster, clock in, and see labor against demand, and we say when a location-priced restaurant product or a field service system is the clearer buy.",
+      ],
+    },
+    compareLinks: [
+      { label: "7shifts vs Deputy", href: getSchedulingCompareUrl("7shifts-vs-deputy") },
+    ],
+    compareSectionTitle: "Compare Deputy with other scheduling software",
+    compareHubHref: SCHEDULING_COMPARE_HUB,
+    compareHubLabel: "Compare scheduling software",
+    bestForSectionTitle: "Best scheduling software for different use cases",
+    bestForSectionSub: "Find scheduling tools by scenario.",
+    scenarioLinks: SCHEDULING_SCENARIO_LINKS,
+    guideHubHref: SCHEDULING_GUIDES_HUB,
+    guideHubLabel: "Scheduling guides",
+    relatedReading: [
+      { label: "7shifts review", href: getSchedulingReviewUrl("7shifts") },
+      { label: "HotSchedules by Fourth review", href: getSchedulingReviewUrl("hotschedules") },
+      { label: "Best scheduling software", href: SCHEDULING_BEST_SOFTWARE },
+      { label: "Scheduling for restaurants", href: "/scheduling/guides/how-scheduling-software-helps-restaurants" },
+      { label: "How shift scheduling works", href: "/scheduling/guides/how-shift-scheduling-software-works" },
+      { label: "Multi-location scheduling", href: "/scheduling/guides/multi-location-scheduling-explained" },
+      { label: "What workforce scheduling is", href: "/scheduling/guides/what-is-workforce-scheduling" },
+      { label: "How scheduling affects labor cost", href: "/scheduling/guides/how-scheduling-software-affects-labor-costs" },
+      { label: "Scheduling and payroll", href: "/scheduling/guides/how-scheduling-software-integrates-with-payroll" },
+      { label: "Employee scheduling laws", href: "/scheduling/guides/employee-scheduling-laws-businesses-should-know" },
+      { label: "Payroll for restaurants", href: "/payroll/best-for/restaurants" },
+      { label: "Scheduling for construction", href: getSchedulingBestForUrl("construction") },
+      { label: "Time tracking software", href: "/time-tracking" },
+      { label: "HR software", href: "/hr" },
+      { label: "Field service software", href: "/field-service" },
+    ],
+  },
+  homebase: {
+    toolName: "Homebase",
+    category: "Scheduling",
+    categoryHref: SCHEDULING_HUB,
+    rating: "4.2",
+    startingPrice: "Free for 1 location, up to 10 employees",
+    bestFor:
+      "small hourly teams that want a free schedule and time clock for one site of up to 10 people, or a per-location paid plan as the roster grows, with US payroll added only when Homebase should file the pay",
+    visitUrl: "https://www.joinhomebase.com/pricing",
+    logoSrc: LOGOS.homebase,
+    quickVerdict:
+      "Homebase is hourly workforce software for a small business: a schedule, a time clock, team messages, and, as add-ons, US payroll and a hiring assistant. Basic is $0 for one location and up to 10 employees. Paid plans are $30, $70, and $120 per location each month. This Homebase software review prices the location card first.",
+    quickVerdictParagraphs: [
+      "Homebase is built for shift work at independent restaurants, cafes, bars, retail counters, salons, fitness studios, hotels, and local service crews. Managers publish a weekly schedule. Employees see it on the phone, trade or claim a shift, and clock in with a PIN on a shared tablet, computer, or POS, or from their own phone. Basic keeps that loop for one address and up to 10 employees, and it keeps timesheets for 90 days. Essentials, at $30 per location, adds availability management, GPS clock-in, photo capture on a shared device, and timesheet storage of four years or more. Plus, at $70, adds Scheduling Assistant, a sales forecast in the schedule builder, overtime alerts, PTO policies, and departments. All-in-One, at $120, adds HR advisors, a handbook review, and labor-law change notices. Homebase says managers in its customer base save about 20 hours a month when scheduling, time tracking, and payroll run together, and that 3.5 million small-business employees used it in 2025. Those figures are Homebase's.",
+      "The US pricing page, checked in December 2026, bills the paid plans per location, with no employee cap on Essentials, Plus, or All-in-One. Annual billing is 20 percent less: $24, $56, and $96 per location. A second street address is a second location, including two sites in the same city. A new account gets 14 days of All-in-One with no card. If no paid plan is chosen, an account that still has one location and 10 or fewer employees drops to Basic. A larger team, or a second location, has to pick Essentials, Plus, or All-in-One. Plan changes take effect on the next billing cycle.",
+      "Homebase Payroll is a separate US add-on on any plan, including Basic. The standard card is $49 a month plus $6 for each employee paid, with unlimited runs, tax filing, direct deposit, and W-2s and 1099s. A business that already runs Gusto, ADP, QuickBooks, or Paychex can send hours there instead. Hiring Manual Mode, including posts to Indeed, ZipRecruiter, Google, Facebook, and Craigslist, is on every plan. Hiring Assistant, the AI screener, is $99 a month billed annually or $199 month to month. A cafe that wants restaurant labor targets, tip pools, and a longer restaurant POS list in one plan should read the 7shifts review beside this one. A cleaning or landscaping crew can run the roster and the clock here. Estimates, routes, and invoices stay in field service software.",
+    ],
+    ratingBreakdown: [
+      {
+        category: "Features",
+        score: "4.2",
+        explanation:
+          "Basic covers a weekly schedule, shift trades, messaging, and a PIN time clock. Essentials adds GPS, shared-device photos, and longer timesheet storage. Plus adds Scheduling Assistant, a sales forecast, overtime alerts, and PTO policies. Payroll, Tip Manager, and Hiring Assistant are add-ons. HR advisors sit on All-in-One.",
+      },
+      {
+        category: "Pricing",
+        score: "4.4",
+        explanation:
+          "Basic is $0 for one location and up to 10 employees. Essentials is $30 per location, Plus is $70, and All-in-One is $120, or 20 percent less on annual billing, and the paid plans leave the employee count uncapped. Payroll is $49 plus $6 per person paid in the US. The $29 small-team payroll price is a dated promotion.",
+      },
+      {
+        category: "Ease of Use",
+        score: "4.3",
+        explanation:
+          "The scheduling page describes a start of adding the team, turning a paper rota into a digital schedule, and publishing to phones. Employees join from a text code and clock in with a PIN or the app. This score follows that published path. Wage rules, a POS feed, and payroll setup are configuration.",
+      },
+      {
+        category: "Support",
+        score: "4.0",
+        explanation:
+          "The plan comparison includes 24/7 AI chat and the help center on every plan. Live chat and phone start on Essentials. Payroll customers get human support from 7am to 7pm Central, and the payroll page says setup and a data transfer are free. Certified HR advisors are on All-in-One.",
+      },
+      {
+        category: "Integrations",
+        score: "4.2",
+        explanation:
+          "The integrations directory names Square, Toast, Clover, Shopify, Lightspeed, and PAR POS for sales, and QuickBooks Online Plus, Gusto, ADP, Paychex, and Square Payroll for hours. POS connections are on Basic. The time-clock FAQ says other payroll providers start on Essentials. The API is on All-in-One.",
+      },
+    ],
+    pros: [
+      "Basic is $0 for one location and up to 10 employees and includes drag-and-drop scheduling, shift trades, team messaging, a PIN time clock, and a POS connection",
+      "Essentials, Plus, and All-in-One bill per location and do not cap the employee count, so a 30-person site stays on the location price",
+      "Plus adds Scheduling Assistant, labor cost against a sales forecast, overtime alerts, early clock-in controls, PTO policies, and departments",
+      "US payroll can be added to any plan at a published $49 plus $6 per person paid, and hours can go to Gusto, ADP, QuickBooks, or Paychex instead",
+      "Manual hiring, with posts to Indeed, ZipRecruiter, Google, Facebook, and Craigslist, is included on every plan",
+      "A 14-day All-in-One trial does not ask for a card, and an eligible account returns to Basic when the trial ends",
+    ],
+    cons: [
+      "Basic stops at one location and 10 employees, stores timesheets for 90 days, and leaves GPS, photo capture, and availability management for Essentials",
+      "Scheduling Assistant, forecasted sales in the schedule builder, overtime alerts, and PTO policies start on Plus at $70 per location",
+      "Certified HR advisors, a handbook review, and labor-law change notices are on All-in-One at $120 per location",
+      "Payroll is a separate US subscription, and the $29 price for teams of five or fewer is a promotion with a setup deadline, not the standard card",
+      "Tip Manager is $25 per location, and the Plus forecast uses the last two weeks of sales or numbers someone types in",
+      "Each additional address is another location fee, and estimates, routes, and customer invoices sit outside this product",
+    ],
+    bestForEditorial:
+      "Homebase fits a small hourly team that is replacing a paper rota, a group text, and a spreadsheet of hours. A cafe, a retail counter, a salon, a fitness studio, or a cleaning crew of 10 or fewer at one site can stay on Basic and still publish shifts, trade coverage, message the team, and collect punches. Essentials is the step when the team passes 10 people, a second address opens, or the owner wants GPS clock-in, a photo on the shared tablet, and timesheets kept for years. Plus is the step when the schedule should show a labor percentage against recent sales, which is the usual restaurant or retail question on a busy weekend, or when PTO balances and departments matter. All-in-One is the step when the owner wants an HR advisor and a handbook review in the same subscription. A franchise or a three-site group can run every address from one account, and the bill is the location count plus any payroll. A five-person shop that only needs the rota and the clock can stay at $0. A 30-person service business should price Essentials for the clock and Plus if the forecast is the reason for the purchase.",
+    whoShouldAvoid:
+      "Choose a restaurant labor product when the decision is a deeper sales forecast, tip pools inside the restaurant plan, and a location price that already assumes a dining room. 7shifts publishes that card, and HotSchedules is the quoted multi-unit restaurant product. Choose Deputy when the team wants per-user auto-scheduling, demand forecasting, and the Fair Workweek consent tools documented on Deputy's help center, and the headcount is still small enough that a per-user Core bill is lower than Plus. Choose field service software when a cleaning, landscaping, or construction company needs estimates, dispatch, routes, and invoices. Homebase can staff the crew and record the hours. Skip Homebase Payroll outside the United States. The payroll page limits it to US customers in all 50 states and Washington, D.C.",
+    pricingSummary:
+      "As of December 2026, Homebase's pricing page lists four plans in US dollars. Basic is $0 for one location and up to 10 employees. Essentials is $30 per location each month. Plus is $70. All-in-One is $120. Paid plans do not cap the employee count. Annual billing is 20 percent off, so those paid plans are $24, $56, and $96 per location, and the page schema lists those annual amounts. A new account gets 14 days of All-in-One with no card. There is a permanently free Basic plan inside its limits, and there is a separate 14-day look at All-in-One. A banner offers six months of Payroll and Plus at no charge. The worked totals below use the list prices.",
+    pricingTiers:
+      "These totals use monthly list prices. Five people at one site fit on Basic at $0. The same five on Essentials are $30, on Plus $70, and on All-in-One $120. Annual Essentials for that site is $24. Fifteen people at one restaurant no longer fit on Basic. Essentials is $30, Plus is $70, and All-in-One is $120. Thirty people at one site are the same location prices, because the paid plans do not add a per-employee workforce fee. Three locations with 25 people each are three Essentials fees, or $90, three Plus fees, or $210, and three All-in-One fees, or $360. Annual Essentials for those three sites is $72. Standard payroll, if every listed person is paid that month, is $49 plus $6 each: $79 for five people, $139 for 15, $229 for 30, and $499 for 75. Basic plus payroll for five people is $79. Essentials plus payroll is $109 for five, $169 for 15, $259 for 30, and $589 for three sites of 25. Plus plus payroll for the 15-person restaurant is $209. Tip Manager adds $25 per location. The pricing page also shows $29 a month for payroll teams of up to five. The terms page ties that price to a promotion: setup by December 15, 2026, a first payroll between September 15, 2026 and January 20, 2027, then six months at no payroll charge, then $29 plus $6 only while five or fewer people are paid. These examples leave that offer out.",
+    costVsCompetitors:
+      "7shifts prices a restaurant location. Comp is $0 for one location and up to 15 employees, and the clock is on Essentials at $44.99 a month, or $39.99 billed annually, up to 30. Pro is $89.99, or $79.99 annually, up to 60. Premium is $149.99, or $134.99 annually. Five people who need a clock are $0 on Homebase Basic and $44.99 on 7shifts Essentials. Fifteen people are $30 on Homebase Essentials and $44.99 on 7shifts Essentials. The forecast comparison is Plus at $70 against 7shifts Premium at $149.99. Plus is the forecast and PTO plan. Premium is the restaurant labor plan. Deputy prices the user. Fifteen people on Deputy Core are $97.50. Five people on Deputy Core are $32.50, which is less than Homebase Plus at $70. Thirty people on Deputy Core are $195, which is more than Homebase Plus at one site. HotSchedules is quoted. When I Work also prints a plan card for hourly scheduling. Homebase is the small-business location card with a free clock. 7shifts is the restaurant location card. Deputy is the cross-industry per-user card. The 7shifts review, the Deputy review, and the 7shifts vs Homebase page carry those comparisons. This page prices Homebase.",
+    features: [],
+    keyFeatures: [
+      {
+        name: "Employee scheduling",
+        description:
+          "Basic includes a drag-and-drop weekly schedule, saved templates, shift trades, open shifts, and a claim-a-shift flow. The scheduling FAQ says conflicting shifts are flagged while a manager builds the week, and that text, email, and app notices go out when the schedule is published. Employees trade and cover shifts from the iPhone or Android app, and a manager approves the change. Availability management, including approving when someone can work, starts on Essentials. Departments, a limit on time-off requests for specific dates, required notice, and PTO policies that track accruals start on Plus. A manager uses this to cover a Saturday without a group text. A second address adds a location fee. The workforce price stays on the location.",
+      },
+      {
+        name: "Scheduling Assistant and labor cost",
+        description:
+          "Plus is where the schedule starts from a draft. The scheduling FAQ says Scheduling Assistant builds a schedule from availability, roles, and past patterns, and the manager reviews it before anyone sees it. The same page says a photo or an upload of the current paper schedule can become the digital rota. In the schedule builder, Plus shows labor cost and a sales forecast so a manager can check a labor percentage before publishing. The forecast uses the last two weeks of sales or numbers entered by hand, and the manager can set a daily labor percentage target. Square, Toast, Clover, Shopify, Lightspeed, and PAR POS can supply the sales. Essentials already includes detailed reports on activity, sales, and labor. The forecast inside the builder is the Plus feature. None of this guarantees a lower labor bill. It shows the hours you are about to publish against recent or typed sales. A restaurant that wants a deeper demand model and tip math in the restaurant product should compare 7shifts and HotSchedules. Homebase's forecast is two weeks of sales, a target percentage, and a draft a person still approves.",
+      },
+      {
+        name: "Time clock and attendance",
+        description:
+          "Basic includes clock-in on a phone, a tablet, a computer, or a POS, with a PIN for the shared device, and it stores timesheets for 90 days. The time-clock FAQ says Essentials adds location-based mobile clock-in and a photo when someone punches on a tablet, computer, or POS. The photo does not run on a personal-phone punch. The GPS page offers a boundary of 150 feet, one block, or five blocks, and it can block a punch outside that boundary. Homebase records location at clock-in, clock-out, and breaks, and it says it does not track people during the shift. State rules on notice and consent still belong to the employer. Plus adds overtime alerts, a block on early clock-in and early return from a break, paid and unpaid break rules, missed-break notices, meal-break waivers where the state allows them, clock-out reminders, and an automatic clock-out at the end of the shift. Owners and managers with permission edit a missed punch. Time-card corrections stay with those roles. Approved hours are what payroll, or a CSV for another provider, uses. The clock prepares the hours. A missed punch still needs that correction before payday.",
+      },
+      {
+        name: "Messages, tasks, and hiring",
+        description:
+          "The scheduling FAQ says team messaging is on every plan, so the crew can coordinate a call-out without trading personal numbers. Essentials adds custom channels, announcements, shift notes, and a confirmation when someone has viewed the schedule or read a message. Automatic reminders before a shift start on Plus. Task Manager is a $13 per location add-on for checklists and completion tracking, which is the opening, closing, or cleaning list. It is a shift checklist. It is not a project plan. Hiring Manual Mode is on every plan: a dashboard, a job description with role and pay suggestions, a careers page, applicant tracking, and posts to Indeed, ZipRecruiter, Google, Facebook, and Craigslist. Posts stay up for about 30 days. Hiring Assistant, sold as Unlimited, screens applicants with the questions you set, summarizes matches, and helps book interviews. It is $99 a month billed annually or $199 month to month, after 30 days of Unlimited that start when the first job is posted. Job-post boosts on the pricing page start at $50 a post. Background checks are $30 each. The hire can then land on the roster.",
+      },
+      {
+        name: "Payroll, tips, Cash Out, and HR",
+        description:
+          "Homebase Payroll runs from approved timesheets. The payroll page lists wage and overtime calculations, blended overtime, multiple rates, bonuses, deductions, garnishments, tip amounts on the pay run, direct deposit for qualified companies, printable checks, tax payments and filings, new-hire reporting, W-2s, and 1099s. It is $49 a month plus $6 for each employee who is paid, on any Homebase plan, in all 50 states and Washington, D.C. The page says setup and the transfer of prior pay data are free, that a dedicated specialist is part of onboarding, and that human payroll support runs from 7am to 7pm Central. Onboarding packets, including W-4, W-9, I-9, and direct deposit forms, come with payroll on any plan. The All-in-One card includes employee onboarding without buying payroll. Custom documents and stored identification require All-in-One. Tip Manager, at $25 per location, pulls tips from the POS, calculates the pool, and adds it to timesheets. Cash Out is Homebase's earned-wage option. Homebase's payroll article says standard transfers are free to the employee, instant transfers are $4.99, amounts are $25 to $100 at a time up to $700 in a pay period, repayment comes from the employee's bank on payday, and it is not a loan. The same article says Cash Out is unavailable in Connecticut, Washington, D.C., Indiana, Maine, Nevada, and Wisconsin, and that eligibility depends on hours and account history. All-in-One adds certified HR advisors, a professional review of policies, a custom handbook, and notices when federal or state labor laws change. Those notices support a compliance workflow. They do not make a schedule or a paycheck lawful. The employer still sets the rules and reviews the records.",
+      },
+      {
+        name: "Several sites, and where Homebase stops",
+        description:
+          "A location is a physical address. Two restaurants on two streets are two locations even when they share a city and an owner. Basic cannot hold the second address. Essentials, Plus, and All-in-One can, at a full location price each, and a general-manager permission on Plus can span the account. The payroll FAQ lists multiple locations in one payroll run. The published payroll price is one $49 base plus the people paid, so three sites of 25 use that reading in the examples above. A company with separate legal entities should confirm the base before it treats $49 as the whole group. The same account can hold a retail shop and a cafe because the product is hourly work, not a single industry. It stops where field service starts. A cleaning, landscaping, or small construction crew can publish the crew schedule and collect GPS punches at a job site. Estimates, dispatch boards, route optimization, and customer invoices are a different system. A 75-person, three-site group that wants location hierarchies, single sign-on, and a per-user forecast should price Deputy Pro beside Homebase Plus. A restaurant group that wants the labor desk built around the dining room should price 7shifts and HotSchedules.",
+      },
+    ],
+    integrations: [
+      "Square",
+      "Toast",
+      "Clover",
+      "Shopify",
+      "Lightspeed",
+      "PAR POS",
+      "QuickBooks",
+      "Gusto",
+      "ADP",
+      "Paychex",
+      "Square Payroll",
+    ],
+    integrationsIntro:
+      "A labor percentage needs sales, and a payroll file needs approved hours. Homebase's directory says Square, Toast, Clover, Shopify, Lightspeed, and PAR POS connect employees and sales so labor can be read against the register. Toast is connected per location. QuickBooks Online Plus syncs employees and hours. Gusto syncs employees, hours, overtime, wage rates, and PTO. ADP RUN syncs employee IDs, hours, overtime, and tips, and ADP Pay eXpert takes an export. Paychex Flex and Paychex Preview take a formatted timesheet export. Square Payroll syncs employee IDs and time cards. The Basic card includes a point-of-sale integration. The time-clock FAQ says integrations with other payroll providers start on Essentials. The plan comparison puts the Homebase API on All-in-One. These connections move sales or hours. They are not Homebase Payroll unless that add-on is on the order.",
+    alternatives: [
+      {
+        name: "7shifts",
+        href: getSchedulingReviewUrl("7shifts"),
+        description:
+          "Restaurant scheduling, a time clock, and labor tools priced per location. The closest reviewed alternative when the workforce is a dining room and tip and forecast tools should live in the restaurant plan.",
+        logoSrc: LOGOS.sevenShifts,
+      },
+      {
+        name: "Deputy",
+        href: getSchedulingReviewUrl("deputy"),
+        description:
+          "Cross-industry scheduling and time clocks priced per user, with auto-scheduling and demand forecasting on Core. A different meter from Homebase's location card.",
+        logoSrc: LOGOS.deputy,
+      },
+      {
+        name: "HotSchedules by Fourth",
+        href: getSchedulingReviewUrl("hotschedules"),
+        description:
+          "Fourth's quoted scheduling and labor product for multi-unit restaurants. A different buying motion from Homebase's published location prices.",
+        logoSrc: "/Logos/fourth.jpeg",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is Homebase software?",
+        a: "Homebase is workforce software for small businesses with hourly employees. It publishes schedules, records time, and messages the team. US payroll, tip pooling, task lists, and an AI hiring assistant are add-ons. HR advisors are on the All-in-One plan. It is the product at joinhomebase.com.",
+      },
+      {
+        q: "Is Homebase free, and how many employees can use the free plan?",
+        a: "Basic is free for one location and up to 10 employees, with no end date and no card. It includes scheduling, shift trades, messaging, a time clock, and a POS connection, and it keeps timesheets for 90 days. A second location, or an 11th employee, requires Essentials or above. A new account also gets 14 days of All-in-One with no card, then returns to Basic if it still fits those limits.",
+      },
+      {
+        q: "How much does Homebase cost?",
+        a: "The pricing page, checked in December 2026, lists Essentials at $30 per location each month, Plus at $70, and All-in-One at $120. Annual billing is $24, $56, and $96. Five people at one site can stay on Basic at $0. Fifteen people at one site are $30 on Essentials or $70 on Plus. Three sites are three location fees. Standard US payroll adds $49 plus $6 for each person paid.",
+      },
+      {
+        q: "Does Homebase charge per employee or per location?",
+        a: "The workforce plans charge per location. Basic allows one location and 10 employees. Essentials, Plus, and All-in-One leave the employee count uncapped, and each physical address is another location fee. Payroll is the per-person charge: $49 a month plus $6 for each employee paid. A 30-person site on Essentials is still $30 for the software, then $229 of standard payroll if all 30 are paid.",
+      },
+      {
+        q: "Does Homebase process payroll, and what does it cost?",
+        a: "Homebase Payroll is a US add-on, available in all 50 states and Washington, D.C., on any plan including Basic. The standard price is $49 a month plus $6 per employee paid, with tax filing, direct deposit, and W-2s and 1099s. A promotion can drop the base to $29 for teams of five or fewer after six free months, if payroll is set up by December 15, 2026 and the first run falls between September 15, 2026 and January 20, 2027. Scheduling and the time clock do not require this add-on.",
+      },
+      {
+        q: "Can I use Homebase without Homebase Payroll?",
+        a: "Yes. Basic, Essentials, Plus, and All-in-One all run without the payroll add-on. Approved hours can go to Gusto, ADP, QuickBooks Online Plus, Paychex, or Square Payroll. The time-clock FAQ says those other payroll connections start on Essentials. Onboarding forms such as the W-4 and I-9 come with Homebase Payroll, and the All-in-One plan includes employee onboarding without it.",
+      },
+      {
+        q: "Is Homebase a fit for restaurants, and how does it compare with 7shifts?",
+        a: "Homebase can schedule a restaurant, connect Square, Toast, Clover, or Lightspeed, and, on Plus, show a labor percentage against the last two weeks of sales. Tip Manager is $25 per location. 7shifts is built for restaurants, and its clock starts on Essentials at $44.99 for up to 30 people, against $30 for Homebase Essentials with no employee cap. Read the 7shifts review and the 7shifts vs Homebase page before treating a lower location fee as the same product. HotSchedules is the quoted multi-unit restaurant alternative.",
+      },
+      {
+        q: "How does Homebase compare with Deputy, and does it work for a cleaning business?",
+        a: "Homebase bills the location and includes a free clock for 10 people. Deputy bills the user, starts at $5 with a $30 monthly minimum, and puts auto-scheduling and demand forecasting on Core. Five people on Deputy Core are $32.50. Thirty people on Deputy Core are $195, against $70 for one Homebase Plus location. A cleaning, landscaping, or small construction crew can use Homebase for the roster, the phone clock, and a GPS boundary. Estimating, dispatch, and invoices are a field service purchase.",
+      },
+    ],
+    methodology: {
+      title: "How we review scheduling software",
+      sub: "Published plans, the free-plan limits, and the payroll add-on.",
+      introParagraph:
+        "This Homebase software review scores the workforce plans on Homebase's pricing page, the scheduling and time-clock FAQs, and the payroll and hiring pages. Payroll, Tip Manager, Task Manager, and Hiring Assistant stay on their own prices. Customer counts and time-saved figures stay labeled as Homebase's.",
+      bullets: [
+        "We price Basic, Essentials, Plus, and All-in-One from the US location cards, including the 20 percent annual prices, and we keep the 10-employee Basic cap in every example.",
+        "We keep Homebase Payroll, the $29 promotional base, and Hiring Assistant off the workforce subscription unless the order adds them.",
+        "We look at how a small hourly team would publish a rota, clock in, and see labor against recent sales, and we say when a restaurant labor product, a per-user workforce product, or a field service system is the clearer buy.",
+      ],
+    },
+    compareLinks: [
+      { label: "7shifts vs Homebase", href: getSchedulingCompareUrl("7shifts-vs-homebase") },
+    ],
+    compareSectionTitle: "Compare Homebase with other scheduling software",
+    compareHubHref: SCHEDULING_COMPARE_HUB,
+    compareHubLabel: "Compare scheduling software",
+    bestForSectionTitle: "Best scheduling software for different use cases",
+    bestForSectionSub: "Find scheduling tools by scenario.",
+    scenarioLinks: SCHEDULING_SCENARIO_LINKS,
+    guideHubHref: SCHEDULING_GUIDES_HUB,
+    guideHubLabel: "Scheduling guides",
+    relatedReading: [
+      { label: "7shifts review", href: getSchedulingReviewUrl("7shifts") },
+      { label: "Deputy review", href: getSchedulingReviewUrl("deputy") },
+      { label: "HotSchedules by Fourth review", href: getSchedulingReviewUrl("hotschedules") },
+      { label: "Best scheduling software", href: SCHEDULING_BEST_SOFTWARE },
+      { label: "Free vs paid scheduling software", href: "/scheduling/guides/free-vs-paid-scheduling-software" },
+      { label: "Scheduling for restaurants", href: "/scheduling/guides/how-scheduling-software-helps-restaurants" },
+      { label: "Scheduling for salons and spas", href: "/scheduling/guides/how-scheduling-software-helps-salons-and-spas" },
+      { label: "How shift scheduling works", href: "/scheduling/guides/how-shift-scheduling-software-works" },
+      { label: "Multi-location scheduling", href: "/scheduling/guides/multi-location-scheduling-explained" },
+      { label: "How scheduling affects labor cost", href: "/scheduling/guides/how-scheduling-software-affects-labor-costs" },
+      { label: "Scheduling and payroll", href: "/scheduling/guides/how-scheduling-software-integrates-with-payroll" },
+      { label: "Scheduling vs field service software", href: "/scheduling/guides/scheduling-software-vs-field-service-software" },
+      { label: "Payroll for restaurants", href: "/payroll/best-for/restaurants" },
+      { label: "Payroll for cleaning businesses", href: "/payroll/best-for/cleaning-business" },
+      { label: "Payroll for landscaping", href: "/payroll/best-for/landscaping" },
+      { label: "Time tracking software", href: "/time-tracking" },
+      { label: "HR software", href: "/hr" },
+      { label: "Field service software", href: "/field-service" },
+    ],
+  },
+  "when-i-work": {
+    toolName: "When I Work",
+    category: "Scheduling",
+    categoryHref: SCHEDULING_HUB,
+    rating: "4.1",
+    startingPrice: "$2.50/user/mo, billed in tiers of five",
+    bestFor:
+      "hourly and shift-based teams that want a published per-user price for the schedule, OpenShifts, team messages, and a time clock, and will keep payroll in a separate system",
+    visitUrl: "https://wheniwork.com/pricing",
+    logoSrc: LOGOS.whenIWork,
+    quickVerdict:
+      "When I Work is hourly workforce software for the schedule, the clock, and the team chat. The public cards are $2.50, $5, and $8 per user each month, and the homepage bills seats in tiers of five. It prepares hours for another payroll system. This When I Work review prices those cards first.",
+    quickVerdictParagraphs: [
+      "When I Work is built for shift work at restaurants, retailers, clinics, hotels, and crews that move between job sites. Managers publish a week, employees pick up an OpenShift or request a swap, and the same app carries the messages so a call-out does not depend on personal phone numbers. Essentials, at $2.50 per user each month, lists auto scheduling, templates, forecast tools, messaging, OpenShifts, shift swaps, and payroll and POS integrations. Pro, at $5, adds scheduling rules, role permissions, labor sharing, custom-unit forecasting, overlapping OpenShifts, and custom reports. Premium, at $8, adds an API key, webhooks, and single sign-on. The pricing FAQ says every plan includes scheduling, time and attendance, and team messaging. When I Work says more than 200,000 workplaces use it. That count is When I Work's.",
+      "The homepage, checked in December 2026, says pricing is billed in user tiers of five, with no long-term contract, and that a team can start at about five people and run past 500. The billing FAQ counts every login, including admins, managers, supervisors, and employees, and it says some plans bill in bundles of five and some in bundles of ten. Its example rounds 23 users on a five-seat plan up to 25 seats. Seats stay on the plan until an admin removes them. There is no free plan. A new account gets 14 days of the product, including the time clock, with no card. Monthly plans can change at any time. Annual billing is labeled a 5 percent discount in the help center, paid for the year in advance, and an annual account cannot hibernate.",
+      "When I Work does not file payroll. The integrations directory names Rippling, Gusto, QuickBooks Online, Paychex, and Square Payroll as the places approved hours can go. A Rippling offer of six free months is a partner promotion. A restaurant that wants tips and a labor target tied to the register in one product should read the 7shifts review. A shop that wants a free clock for ten people, or payroll inside the same subscription, should read the Homebase review. A cleaning, plumbing, electrical, or construction crew can publish the roster and collect a punch at a job site. Estimates, dispatch, routes, and invoices stay in field service software.",
+    ],
+    ratingBreakdown: [
+      {
+        category: "Features",
+        score: "4.2",
+        explanation:
+          "Essentials covers schedules, templates, auto-assign of OpenShifts, forecast tools, messaging, and, on the pricing FAQ, the time clock. Pro adds scheduling rules, labor sharing, custom-unit forecasts, and overlapping OpenShifts. The forecast is a sales or hours budget a manager enters. Payroll filing and HR sit with other products.",
+      },
+      {
+        category: "Pricing",
+        score: "4.2",
+        explanation:
+          "The cards are $2.50, $5, and $8 per user each month. The homepage bills in tiers of five, and every login counts. Eight people pay for ten seats. The pricing FAQ prices multi-location businesses at $5 even though the Essentials card lists multi-location scheduling. Annual billing is a 5 percent discount. There is no free plan.",
+      },
+      {
+        category: "Ease of Use",
+        score: "4.2",
+        explanation:
+          "The homepage describes setup in minutes and a 14-day trial with no card. Employees use the iOS or Android app for the schedule, OpenShifts, and clock-in. This score follows that published path. Positions, a geofence, and a payroll match are configuration.",
+      },
+      {
+        category: "Support",
+        score: "4.0",
+        explanation:
+          "The Essentials card lists the help center and live chat. The time-clock page describes in-house support, onboarding guidance, and customer success. Enterprise pricing is a conversation. The help center is the source for billing, OpenShifts, forecasting, and payroll matching.",
+      },
+      {
+        category: "Integrations",
+        score: "3.9",
+        explanation:
+          "The directory names Rippling, Gusto, QuickBooks Online, Paychex, Square Payroll, and Zapier. Gusto receives hours and calculates its own overtime. QuickBooks Online Plus with Payroll receives hours as regular time. The help center says the ADP connectors stopped taking new customers after June 2026. The API key is on Premium.",
+      },
+    ],
+    pros: [
+      "Essentials is $2.50 per user each month and lists auto scheduling, templates, forecast tools, messaging, OpenShifts, shift swaps, and payroll and POS integrations",
+      "The pricing FAQ says every plan includes the time clock, and the help center documents a geofence that records location at the punch",
+      "OpenShifts can be first come, first served, or held for a manager's approval, and auto-assign fills unpublished OpenShifts from positions, tags, and availability",
+      "A monthly account can be hibernated for at least 30 days, which suspends billing and keeps the users, schedules, and timesheets",
+      "Approved hours can go to Rippling, Gusto, QuickBooks Online, Paychex, or Square Payroll, so the business can keep the payroll system it already runs",
+      "The trial is 14 days with no card and no required contract, and a monthly plan can add or remove seats",
+    ],
+    cons: [
+      "Seats are sold in bundles, and the homepage uses tiers of five, so eight logins pay for ten seats and 22 logins pay for 25",
+      "Every admin, manager, supervisor, and employee with a login counts, and archived users keep their seats until an admin removes them",
+      "The pricing FAQ starts multi-location businesses at $5 per user, while the Essentials card also lists multi-location scheduling",
+      "The labor forecast uses a sales or hours budget someone types or imports, and the help center says overtime wages are left out of that budget",
+      "When I Work prepares timesheets for another payroll system, and the Gusto and QuickBooks articles document gaps in overtime and paid time off",
+      "There is no free plan, annual accounts cannot hibernate, and cancellation ends access immediately with no refund",
+    ],
+    bestForEditorial:
+      "When I Work fits an hourly team that publishes a weekly roster and wants the same app for swaps, open shifts, messages, and punches. A cafe, a retail counter, a salon, a clinic, or a cleaning crew can start on Essentials when the job is the schedule and the clock. A restaurant or a store that wants to type a daily sales budget and see the labor percentage while assigning shifts can use the forecast tools on that same card. Pro is the step when several sites share people, overlapping shifts need to be claimable, or the forecast should be a custom unit such as covers or rooms. Premium is the step when the account needs an API key or single sign-on. A landscaping or pool crew that shuts down for the winter can hibernate a monthly account and keep the roster. A five-login shop pays for five seats. An eight-login shop pays for ten. A 22-login cleaning company pays for 25. A 75-login group should price both the $2.50 card and the $5 multi-location rate before it treats the homepage price as the invoice.",
+    whoShouldAvoid:
+      "Choose a restaurant labor product when the decision is tips, a sales forecast pulled from the register, and payroll inside the restaurant plan. 7shifts publishes that card, and HotSchedules is the quoted multi-unit restaurant product. Choose Homebase when one site of ten or fewer people wants a free clock, or when the same vendor should file US payroll. Choose Deputy when the roster should be built from demand forecasting and the Fair Workweek tools on Deputy's help center, and the headcount still makes a per-user Core bill the right comparison. Choose field service software when a cleaning, plumbing, electrical, or construction company needs estimates, dispatch, routes, and invoices. When I Work can staff the crew and record the hours at the job site.",
+    pricingSummary:
+      "As of December 2026, When I Work's pricing page lists three plans. Essentials is $2.50 per user each month. Pro is $5. Premium is $8. The pricing FAQ says single-location teams start at $2.50 and multi-location businesses start at $5, and that every plan includes scheduling, time and attendance, and team messaging. The homepage says billing uses user tiers of five. The billing FAQ says a user is any login, including admins and managers, and that plans bill in bundles of five or ten. There is no free plan. The trial is 14 days with no card. The help center labels annual billing as a 5 percent discount, paid upfront for the year. The public cards show the monthly rates. Enterprise pricing is a quote.",
+    pricingTiers:
+      "These totals use the monthly cards and the five-seat tier the homepage describes. Every login counts, and a count that is not a multiple of five rounds up. Five logins on Essentials are $12.50. Eight logins pay for ten seats, or $25 on Essentials and $50 on Pro. Fifteen logins, a single restaurant roster, are $37.50 on Essentials, $75 on Pro, and $120 on Premium. Twenty-two logins, a cleaning crew plus the managers who also have accounts, pay for 25 seats: $62.50 on Essentials and $125 on Pro. Seventy-five logins are $187.50 on the $2.50 card and $375 on the $5 card. Use $375 when the account is the multi-location rate in the pricing FAQ. A plan that bills in tens, which the billing FAQ also allows, would round a 22-login account to 30 seats, so the seat stepper at checkout is the confirmation. Annual billing takes 5 percent off these rates and is paid for the year. Seats do not drop when someone is archived. A monthly account can hibernate instead of paying through a slow season. The examples leave out the Rippling promotion.",
+    costVsCompetitors:
+      "Homebase prices the location. Basic is $0 for one location and up to 10 employees, with a clock. Essentials is $30 per location with no employee cap. Fifteen people are $30 on Homebase Essentials and $37.50 on When I Work Essentials. Eight people are $0 on Homebase Basic if they fit the free cap, and $25 on When I Work because eight logins buy ten seats. Seventy-five people on three Homebase Essentials locations are $90 before payroll. Homebase Payroll is a separate US bill of $49 plus $6 per person paid. When I Work has no payroll line because the pay run stays in Rippling, Gusto, QuickBooks, or Paychex. 7shifts prices a restaurant location. The clock is on Essentials at $44.99 a month, or $39.99 billed annually, up to 30 people. Ten When I Work users are $25. One 7shifts Essentials location is $44.99 until the restaurant needs the labor tools on a higher plan. Three 7shifts Essentials locations are $134.97. Deputy prices the user, with a $30 monthly floor. Fifteen people on Deputy Core are $97.50. HotSchedules is quoted. When I Work is the cross-industry per-user card with a five-seat step. Homebase is the location card with a free clock. 7shifts is the restaurant location card. The 7shifts, Homebase, and Deputy reviews, and the 7shifts vs When I Work page, carry those comparisons. This page prices When I Work.",
+    features: [],
+    keyFeatures: [
+      {
+        name: "Schedules, swaps, and OpenShifts",
+        description:
+          "Essentials includes building shifts, templates, copying a week, color-coded positions, and schedules across locations. Employees set availability, request time off, and swap or cover a shift from the iOS or Android app. An OpenShift is a published shift with no name on it. The help center says a person can take it when they hold the position or tag, are not already on a published shift, are not on approved time off, and are not hidden in the scheduler. The first eligible person to accept it gets the shift, unless the shift requires pickup approval. With approval on, people bid and a manager chooses. A manager can also limit the offer to specific eligible people. Pro adds overlapping OpenShifts, so someone already working can take a partial shift at the same location if they can cover the percentage the account sets, 75 percent by default, without passing their max hours. That is how a cafe covers a call-out, or a catering crew fills a Saturday, without a group text. The manager still publishes the change.",
+      },
+      {
+        name: "Auto-assign",
+        description:
+          "Essentials lists auto scheduling. The help center's auto-assign article is more specific than the homepage. A manager creates unpublished OpenShifts, then runs auto-assign in the week view. The tool fills those open shifts from positions, tags, shifts already on the week, and approved time off. Optional rules respect a person's max hours, their unavailable hours, and their preferred hours. A preferred shift has to overlap those preferred hours by 70 percent. Weekend shifts, from 5pm Friday through Sunday night, can be filled first. The manager can exclude people, cap hours per day, and allow or block more than one shift in a day. Save keeps the draft. Revert puts the shifts back in the OpenShifts row. Publish is a separate step. The homepage calls this a one-click scheduler with zero conflicts. The help article is the operating description: it assigns open shifts from data already in the account, and a person reviews the result. It is not a separate artificial-intelligence product, and it does not replace the manager who publishes the week.",
+      },
+      {
+        name: "Forecast tools and labor cost",
+        description:
+          "Essentials lists forecast tools. In the scheduler, a manager can enter a daily sales budget and a labor-percentage target, and the screen shows assigned labor against that target in dollars. The same tool can budget hours instead of sales, and it can import sales and hours from a spreadsheet. For a past week, the sales budget becomes actual sales. A supervisor can edit the projection and, if wages are visible to that role, see labor cost. The help center says overtime wages are not in the labor budget and have to be calculated separately. Pro adds custom units, so a hotel can forecast rooms or a restaurant can forecast a count of shifts by position, with rounding up, down, or to the nearest. This is a budget beside the schedule. It is a different tool from a forecast that rebuilds the week from a point-of-sale feed. The integrations directory does not list Toast or Square POS as a sales source for that budget. None of this guarantees a lower labor bill. It shows the hours on the draft against the numbers someone entered.",
+      },
+      {
+        name: "Time clock, GPS, and job sites",
+        description:
+          "The pricing FAQ says the time clock is on every plan, and the trial includes it. The time-clock page lists punches from an iPhone, Android phone, iPad, computer, or POS, photo clock-ins, breaks, overtime alerts, multiple pay rates, and a GPS point on each punch. The help center's location article is the precise version. A manager can require employees and supervisors to be within a radius of the schedule or job-site address. The minimum radius is 100 meters. Inside it, the punch goes through. Outside it, the punch is blocked. The check uses the phone's GPS, or a computer's browser location or a static IP address. It does not apply to a time-clock terminal. Admins and managers can punch from anywhere. People are not clocked in or out automatically when they arrive or leave, and When I Work says it captures location at the punch when the restriction is on, not throughout the shift. A cleaning crew or a construction crew can use a job site with an address so the punch is tied to that site. Early clock-in limits are a separate time-based setting. Managers correct a missed punch. The clock prepares the hours, and a missed punch still needs that correction before payday. The employer still owns the wage rules.",
+      },
+      {
+        name: "Messages, several sites, and a seasonal pause",
+        description:
+          "Essentials includes in-app messaging, so a schedule change can go to the crew without a personal number. The homepage describes shift reminders and announcements in the same app. Pro adds labor sharing, role permissions, scheduling rules, and a time-zone toggle, which is the practical step when a person works at more than one address or a supervisor should see a narrower slice of the account. The pricing FAQ says a multi-location plan can hold unlimited job sites and departments, and it prices multi-location businesses at $5 per user. Confirm that rate if the Essentials card's multi-location line is the feature you plan to use. A monthly account can hibernate. An admin pauses it for at least 30 days, billing stops, users lose access, and the users, positions, schedules, and timesheets stay. Reactivation confirms the billing details and resumes the normal bill date. An account left hibernated for more than 13 months is deactivated. Annual accounts cannot hibernate. That pause is the fit for a landscaping crew, a pool route, or a seasonal restaurant that should not pay for seats in the off months. It is a pause of the whole account, not a free winter.",
+      },
+      {
+        name: "Payroll exports, and where When I Work stops",
+        description:
+          "The pay run is someone else's product. The directory lists Rippling, Gusto, QuickBooks Online, Paychex, Square Payroll, OnPay, and, for Canada, SimplePay. A workplace needs time and attendance turned on before those payroll connections. Gusto can sync names, send timesheets, send positions, and send PTO and sick time. It does not receive When I Work's overtime math, pay rates, holiday hours, contractors, or a second pay schedule. QuickBooks Online Plus with Payroll, in the United States, India, and Canada, receives names and hours after the pay period closes, and those hours arrive as regular hours. Overtime, paid time off, and extra pay rates are adjusted in QuickBooks. The help center says the ADP Workforce Now and ADP RUN connectors stopped taking new customers after June 2026. The time-clock marketing page still names ADP. A new account should use the current directory. Rippling is the preferred partner, and the pricing page offers six free months of Rippling. That offer is Rippling's promotion, and the price after month six is Rippling's. Premium is what adds the When I Work API and webhooks. Zapier is on the directory for other connections. Industry pages for cleaning, construction, plumbing, electrical, lawn care, and pest control describe crew schedules, job-site punches, and messages. They do not describe estimates, a dispatch board, route optimization, or customer invoices.",
+      },
+    ],
+    integrations: [
+      "Rippling",
+      "Gusto",
+      "QuickBooks Online",
+      "Paychex",
+      "Square Payroll",
+      "OnPay",
+      "Zapier",
+    ],
+    integrationsIntro:
+      "A payroll file needs approved hours, and When I Work's job is to produce them. Rippling is the preferred partner on the integrations page, with a six-month promotion for new When I Work customers. Gusto receives employee names, timesheets, positions, and PTO or sick time, then calculates overtime itself. QuickBooks Online Plus with Payroll receives closed pay-period hours as regular time. Paychex, Square Payroll, and OnPay are on the same directory. The Essentials card also says POS integrations. The directory page reviewed here names Square Payroll, not a Square or Toast sales feed for the forecast, so confirm the register before treating that card line as a labor forecast. The help articles for Gusto and QuickBooks both require time and attendance, one company, and matching pay dates. The When I Work API key and webhooks are on Premium. Zapier is the directory's connection for other apps. These transfers prepare payroll. They are not a When I Work payroll service, and they do not file taxes.",
+    alternatives: [
+      {
+        name: "7shifts",
+        href: getSchedulingReviewUrl("7shifts"),
+        description:
+          "Restaurant scheduling, a time clock, and labor tools priced per location. The closest reviewed alternative when the workforce is a dining room and the forecast should follow the register.",
+        logoSrc: LOGOS.sevenShifts,
+      },
+      {
+        name: "Homebase",
+        href: getSchedulingReviewUrl("homebase"),
+        description:
+          "Small-business scheduling and a time clock priced per location, with a free plan for one site of up to 10 people and US payroll as an add-on.",
+        logoSrc: LOGOS.homebase,
+      },
+      {
+        name: "Deputy",
+        href: getSchedulingReviewUrl("deputy"),
+        description:
+          "Cross-industry scheduling and time clocks priced per user, with auto-scheduling and demand forecasting on Core. A different forecast from a typed sales budget.",
+        logoSrc: LOGOS.deputy,
+      },
+      {
+        name: "HotSchedules by Fourth",
+        href: getSchedulingReviewUrl("hotschedules"),
+        description:
+          "Fourth's quoted scheduling and labor product for multi-unit restaurants. A different buying motion from When I Work's published per-user cards.",
+        logoSrc: "/Logos/fourth.jpeg",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is When I Work?",
+        a: "When I Work is workforce software for hourly and shift-based teams. It publishes schedules, fills OpenShifts, records time, and messages the team. Payroll stays in a connected system such as Rippling, Gusto, or QuickBooks. It is the product at wheniwork.com.",
+      },
+      {
+        q: "How much does When I Work cost, and how do the five-user tiers work?",
+        a: "The pricing page, checked in December 2026, lists Essentials at $2.50, Pro at $5, and Premium at $8 per user each month. The homepage bills seats in tiers of five. Every login counts, including managers. Five logins on Essentials are $12.50. Eight logins pay for ten seats, or $25. Fifteen are $37.50. Twenty-two pay for 25 seats, or $62.50. Seventy-five are $187.50 on the $2.50 card. The pricing FAQ starts multi-location businesses at $5, which is $375 for those 75 logins. The billing FAQ also says some plans use bundles of ten, so confirm the stepper at checkout. Annual billing is a 5 percent discount.",
+      },
+      {
+        q: "Is When I Work free, and is there a contract?",
+        a: "There is no free plan. The trial is 14 days, includes the time clock, and does not ask for a card. The pricing FAQ says you can change plans, add or remove seats, or cancel with no required contract. Cancellation ends access immediately, and the billing FAQ says unused time is not refunded. A monthly account can hibernate for at least 30 days instead of canceling.",
+      },
+      {
+        q: "Does When I Work include automated scheduling and a time clock?",
+        a: "Auto scheduling is on the Essentials card. The help center describes it as auto-assign: it fills unpublished OpenShifts from positions, tags, availability, and time off, and a manager saves or reverts the draft before publishing. The pricing FAQ says the time clock is on every plan. GPS restrictions can block a phone punch outside a radius of at least 100 meters, and location is captured at the punch.",
+      },
+      {
+        q: "What is an OpenShift?",
+        a: "An OpenShift is a published shift without an assigned person. Eligible employees, based on position, tags, existing shifts, and approved time off, are notified and can take it. The first to accept it gets the shift unless the shift requires a manager's approval. Pro adds overlapping OpenShifts at the same location. Auto-assign can fill unpublished OpenShifts before anyone claims them.",
+      },
+      {
+        q: "Does When I Work process payroll?",
+        a: "No. It prepares timesheets and can send hours to Rippling, Gusto, QuickBooks Online Plus with Payroll, Paychex, or Square Payroll. Gusto calculates its own overtime from the exported hours. QuickBooks receives the hours as regular time, and overtime is adjusted there. The help center says the ADP connectors stopped taking new customers after June 2026. A six-month Rippling offer on the pricing page is a partner promotion.",
+      },
+      {
+        q: "Is When I Work a fit for restaurants, and how does it compare with 7shifts?",
+        a: "When I Work can schedule a restaurant, offer OpenShifts, and show a labor percentage against a sales budget someone enters. Fifteen people on Essentials are $37.50. 7shifts prices the location, starts the clock on Essentials at $44.99 for up to 30 people, and is built around restaurant roles, tips, and sales from the register. Read the 7shifts review and the 7shifts vs When I Work page before treating the lower user price as the same product. HotSchedules is the quoted multi-unit restaurant alternative.",
+      },
+      {
+        q: "Does When I Work work for a cleaning crew or several job sites, and how does it compare with Homebase?",
+        a: "Yes, for the roster, the messages, and a punch at a job site with an address. When I Work's cleaning, construction, plumbing, and electrical pages describe that crew schedule. Estimates, dispatch, and invoices are a field service purchase. Homebase is $0 for one location and up to 10 people, then $30 per location, and it sells US payroll. When I Work bills the user, so a small single site can cost more than Homebase Basic, and a large single site can cost more than one Homebase location before either product's payroll path is added.",
+      },
+    ],
+    methodology: {
+      title: "How we review scheduling software",
+      sub: "Published per-user cards, the five-seat tier, and the payroll handoff.",
+      introParagraph:
+        "This When I Work review scores the plans on the pricing page and the help-center articles for billing, OpenShifts, auto-assign, forecasting, geofencing, and payroll matching. Hours that leave for Rippling, Gusto, or QuickBooks stay on those products' bills. Customer time-saved quotes on the homepage stay labeled as vendor-published.",
+      bullets: [
+        "We price Essentials, Pro, and Premium from the public per-user cards and round seat counts to the five-user tier the homepage describes.",
+        "We keep payroll filing, the Rippling promotion, and the API off the Essentials card unless the order adds them.",
+        "We look at how an hourly team would publish a roster, fill an open shift, clock in at a job site, and send hours to a payroll system, and we say when a location-priced product or a field service system is the clearer buy.",
+      ],
+    },
+    compareLinks: [
+      { label: "7shifts vs When I Work", href: getSchedulingCompareUrl("7shifts-vs-when-i-work") },
+    ],
+    compareSectionTitle: "Compare When I Work with other scheduling software",
+    compareHubHref: SCHEDULING_COMPARE_HUB,
+    compareHubLabel: "Compare scheduling software",
+    bestForSectionTitle: "Best scheduling software for different use cases",
+    bestForSectionSub: "Find scheduling tools by scenario.",
+    scenarioLinks: SCHEDULING_SCENARIO_LINKS,
+    guideHubHref: SCHEDULING_GUIDES_HUB,
+    guideHubLabel: "Scheduling guides",
+    relatedReading: [
+      { label: "7shifts review", href: getSchedulingReviewUrl("7shifts") },
+      { label: "Homebase review", href: getSchedulingReviewUrl("homebase") },
+      { label: "Deputy review", href: getSchedulingReviewUrl("deputy") },
+      { label: "HotSchedules by Fourth review", href: getSchedulingReviewUrl("hotschedules") },
+      { label: "Best scheduling software", href: SCHEDULING_BEST_SOFTWARE },
+      { label: "Scheduling for restaurants", href: "/scheduling/guides/how-scheduling-software-helps-restaurants" },
+      { label: "How shift scheduling works", href: "/scheduling/guides/how-shift-scheduling-software-works" },
+      { label: "Multi-location scheduling", href: "/scheduling/guides/multi-location-scheduling-explained" },
+      { label: "How scheduling affects labor cost", href: "/scheduling/guides/how-scheduling-software-affects-labor-costs" },
+      { label: "Scheduling and payroll", href: "/scheduling/guides/how-scheduling-software-integrates-with-payroll" },
+      { label: "Scheduling vs field service software", href: "/scheduling/guides/scheduling-software-vs-field-service-software" },
+      { label: "Payroll for restaurants", href: "/payroll/best-for/restaurants" },
+      { label: "Payroll for cleaning businesses", href: "/payroll/best-for/cleaning-business" },
+      { label: "Payroll for landscaping", href: "/payroll/best-for/landscaping" },
+      { label: "Payroll for construction", href: "/payroll/best-for/construction" },
+      { label: "Payroll for plumbers", href: "/payroll/best-for/plumbing" },
+      { label: "Payroll for electricians", href: "/payroll/best-for/electricians" },
+      { label: "Time tracking software", href: "/time-tracking" },
+      { label: "Field service software", href: "/field-service" },
     ],
   },
 };

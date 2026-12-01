@@ -2,6 +2,8 @@ import {
   getInventoryReviewUrl,
   getInventoryCompareUrl,
   getInventoryBestForUrl,
+  getSchedulingReviewUrl,
+  getPosReviewUrl,
 } from "@/lib/routes";
 import type { ReviewTemplateProps } from "@/components/reviews/ReviewTemplate";
 import { INVENTORY_LOGOS } from "@/lib/data/inventoryHubData";
@@ -1918,6 +1920,215 @@ const reviews: Record<string, InventoryReviewData> = {
       { label: "Spreadsheet vs inventory software", href: "/inventory/guides/spreadsheet-vs-inventory-management-software" },
       { label: "Barcode inventory systems explained", href: "/inventory/guides/barcode-inventory-systems-explained" },
       { label: "Field service software", href: "/field-service" },
+    ],
+  },
+  fourth: {
+    toolName: "Fourth",
+    category: INVENTORY_CATEGORY,
+    categoryHref: INVENTORY_CATEGORY_HREF,
+    rating: "3.8",
+    startingPrice: "Custom quote",
+    bestFor:
+      "restaurant groups, franchises, and hotels that want food inventory, purchasing, and recipes quoted as Fourth products, and will add scheduling or payroll only on their own lines",
+    visitUrl: "https://www.fourth.com/",
+    logoSrc: "/Logos/fourth.jpeg",
+    quickVerdict:
+      "Fourth is a restaurant and hospitality platform sold as separate products. This Fourth software review covers inventory, purchasing, recipes, and the wider stack. HotSchedules is the scheduling product, and it has its own review. Fourth does not publish a subscription price.",
+    quickVerdictParagraphs: [
+      "Fourth sells restaurant and hospitality software as a set of products, not as one subscription that turns on every module. The inventory pages cover supplier catalogs, predictive ordering, recipe costing, production, and waste. MacromatiX is the quick-service back office. Purchase-to-Pay and Inventory is the restaurant procurement and recipe line. Adaco is the hotel and resort purchase-to-pay product. HotSchedules is the workforce scheduling product. Fourth HR & Payroll and PeopleMatter are the payroll and hiring products. A buyer can take one of those lines. Buying one does not open the others.",
+      "The operating problem Fourth is aimed at is prime cost: what the kitchen spent on food and what the schedule spent on labor. Inventory and a sales feed can show whether the walk-in matches the recipes. A schedule can show whether the roster matches the forecast. Those two views meet only when both products are on the order and the POS is connected to each one that needs sales. Fourth's homepage says the tools should keep schedules, sales, inventory, and financials in sync. Fourth's developer documentation also says Adaco does not integrate with Fourth's other purchase-to-pay inventory products, because each inventory line is built for its own market. The quote has to name the line.",
+      "The fit is a multi-unit restaurant group, a franchise, or a hotel company that will implement recipes, approved suppliers, and counts, and that can wait for a quote. A single restaurant that needs a published monthly fee for a stock list can start with a general inventory product. A restaurant whose only open question is the weekly roster should read the HotSchedules review and quote that product on its own. Fourth's homepage currently offers a year of HotSchedules. The terms of that offer, and the price after it, belong in the order. They are not a price for inventory.",
+    ],
+    ratingBreakdown: [
+      {
+        category: "Features",
+        score: "4.3",
+        explanation:
+          "Fourth's inventory pages describe supplier catalogs, predictive ordering, recipe and allergen costing, production guides, waste tracking, and, on Adaco, par-level reorders and 3-way invoice matching. MacromatiX adds mobile counts and QSR production plans. Workforce, payroll, and hiring are separate products with their own pages.",
+      },
+      {
+        category: "Pricing",
+        score: "3.1",
+        explanation:
+          "The Fourth pages checked in December 2026 do not list a subscription fee for inventory, purchasing, Adaco, MacromatiX, payroll, or a bundle. The homepage promotes a year of HotSchedules. That offer is not a published price for the inventory products. Total cost depends on which lines, locations, and connectors the order includes.",
+      },
+      {
+        category: "Ease of Use",
+        score: "3.5",
+        explanation:
+          "Fourth's pages describe mobile counting, digital recipes, and supplier catalogs once the data is in. Getting there means item setup, supplier catalogs, recipes, and a POS feed, chosen for the right product line. This score follows that published implementation path.",
+      },
+      {
+        category: "Support",
+        score: "4.0",
+        explanation:
+          "Fourth publishes a US sales line, 877-539-5156, and a US support line, 877-720-8578, on its product pages. The UK site publishes its own number. The score reflects that published coverage.",
+      },
+      {
+        category: "Integrations",
+        score: "4.2",
+        explanation:
+          "Procurement pages describe punchout, EDI, web, and email ordering, and MacromatiX names more than 30 supplier integrations. Adaco sales enter through Fourth's POS Gateway, and Trade Simple carries supplier documents. Fourth's developer documentation says Adaco does not connect to Fourth's other inventory products. Each connector is its own line on the order.",
+      },
+    ],
+    pros: [
+      "Restaurant inventory pages describe predictive ordering, real-time recipe costing, supplier catalogs, and waste tracking from production",
+      "MacromatiX is built for quick service: mobile stock counts, order suggestions from sales and events, production plans, and store-level inventory, sales, and vendor reports",
+      "Adaco is built for hotels and resorts: par-level replenishment, punchout and EDI catalogs, a shared recipe library with nutrition, and 3-way matching of the invoice, the purchase order, and the goods received",
+      "Purchase-to-Pay for restaurants loads supplier products and prices and can send e-invoices toward accounts from EDI, PDF, or direct entry",
+      "Fourth's developer documentation separates the inventory lines by market, so a group can see that Adaco and the restaurant inventory products are not one shared database",
+      "Scheduling, payroll, and hiring exist beside inventory, and the HotSchedules review covers the roster in detail",
+    ],
+    cons: [
+      "Fourth does not publish a subscription price, a per-location fee, or a per-employee fee for inventory, purchasing, or a multi-product bundle",
+      "Adaco does not integrate with Fourth's other purchase-to-pay inventory products, so a hotel system and a restaurant inventory system stay on separate data paths",
+      "Recipes, supplier catalogs, item counts, and a POS sales feed are implementation work before the first theoretical food cost is useful",
+      "HotSchedules, Fourth HR & Payroll, PeopleMatter, Fuego, and Fourth iQ are separate products. An inventory order does not include them",
+      "The US HR and payroll page describes US tax filing, W-2s, and Fuego. A buyer outside the United States has to confirm which payroll and inventory lines Fourth sells in that country",
+      "E-invoices and 3-way matching prepare documents for accounts. They are not a general ledger, a restaurant POS, or a tax-filing system by themselves",
+    ],
+    bestForEditorial:
+      "Fourth fits a quick-service brand that wants MacromatiX to count stock on a phone, suggest an order from the sales forecast, and guide production. It fits a full-service group that wants a central recipe library, ingredient cost that updates when a supplier price changes, and purchasing limited to approved catalogs. It fits a hotel or resort company that wants Adaco for outlets, par levels, recipes, and invoice matching across dining rooms. A franchise or regional team that needs the same item, the same supplier, and a store-versus-brand view of inventory, sales, and vendor transactions is the buyer the inventory pages describe. Add HotSchedules when the same company also wants the labor schedule, and add Fourth HR & Payroll when US payroll filing is part of the same rollout. Quote those as their own lines. A catering or multi-outlet leisure operator is in Adaco's published customer set. Fourth says Adaco processes 5 million purchase orders a year across 1,200-plus locations in 52 countries. That figure is Fourth's.",
+    whoShouldAvoid:
+      "Choose a published-price inventory system when one restaurant needs a stock list and a purchase order and wants the fee before a demo. Zoho Inventory and inFlow are reviewed options in that category. Skip a full Fourth inventory rollout when the kitchen does not yet have recipes, yields, or approved suppliers to load. The software prices those recipes only after someone enters them. Use the HotSchedules review, and quote HotSchedules alone, when the decision is the employee schedule and the inventory project is not this year's work. Skip Fourth as an accounting replacement. Invoice matching and e-invoices feed the books. They do not close them. Skip the US payroll description for a non-US workforce until Fourth confirms the local payroll product.",
+    pricingSummary:
+      "As of December 2026, Fourth does not publish a subscription price for its inventory, purchasing, recipe, payroll, or bundled products. The product and solution pages invite a conversation with sales. They do not list a monthly fee, an annual discount, a free location, a user cap, or a trial length. The homepage banner offers one year of HotSchedules. Read that offer as a HotSchedules promotion. It does not state a price for MacromatiX, Purchase-to-Pay, or Adaco, and it does not say what the scheduling line costs after the year. The starting price on this review is a custom quote.",
+    pricingTiers:
+      "Ask for a quote that names each product. An inventory line is MacromatiX, Purchase-to-Pay and Inventory, or Adaco, depending on quick service, full service, or hotels. A second line is HotSchedules for scheduling and labor. A third is Fourth HR & Payroll where that US service is the one you want, and PeopleMatter if hiring and onboarding are in scope. Fourth iQ, supplier connectors, a POS Gateway feed, and implementation of items, recipes, and catalogs are further lines when the order includes them. Location count, employee count, and how many of those products you turn on are what move the number. A general inventory tool can be priced from a public card before this conversation. Fourth cannot.",
+    costVsCompetitors:
+      "Zoho Inventory, inFlow, Cin7, and the other inventory systems reviewed on BeltStack publish plan prices for stock, orders, and warehouses across many industries. They are the comparison when the catalog is general merchandise and the monthly fee has to be known first. A restaurant or hotel comparing Fourth is usually also looking at restaurant back-office systems such as Restaurant365, Crunchtime, MarketMan, and MarginEdge. Those products are not reviewed here, and this page does not borrow their prices. Read each vendor's current packaging. Fourth's difference is the split catalog: a QSR back office, a restaurant purchase-to-pay and recipe system, a hotel purchase-to-pay system, and a separate scheduling product. The cost of one of those is not the cost of all of them. Our HotSchedules review is the page for the scheduling quote. This page is the page for inventory, purchasing, and the decision to connect them.",
+    features: [],
+    keyFeatures: [
+      {
+        name: "Restaurant inventory and food cost",
+        description:
+          "Fourth's US inventory page describes tracking from order and delivery through production, with predictive ordering and waste logged against prep. MacromatiX, the quick-service product, adds mobile stock-taking, order suggestions from historical sales, promotions, and events, digitized production plans with dish images and batch quantities, and reporting of inventory, sales, and vendor transactions by store. A manager uses that to see whether a store is ordering for the forecast or for the habit of last week. Fourth's homepage says inventory software can cut food waste by as much as 30 percent. A Fourth analytics page says waste is typically reduced by 1 to 3 percent when actual and theoretical stock are compared. Both numbers are Fourth's. Use the variance report in your own stores, not the marketing range, as the result.",
+      },
+      {
+        name: "Purchasing and procurement",
+        description:
+          "The procurement pages describe one supplier platform: digitized catalogs with live prices, electronic purchase orders, shipping confirmations, and credit notes. Purchase-to-Pay and Inventory, aimed at restaurants, loads supplier products and prices and can pass e-invoices to accounts from an EDI feed, a PDF, or direct entry. MacromatiX names integrations with more than 30 suppliers and says custom supplier connections can be added. Adaco adds punchout, EDI, email, and web ordering, plus automatic reorders from par level and demand. Central purchasing is how a brand stops a store from buying off-catalog. It is still a receiving and invoicing workflow. Matching an invoice to a purchase order and a goods-received note, which Adaco describes as 3-way matching, gives accounting a cleaner bill. It does not replace the accounting system that posts the bill.",
+      },
+      {
+        name: "Recipes, yields, and menu cost",
+        description:
+          "Fourth's recipe page describes a central library: portion, cost, and purchasing strategy, with allergen and nutritional information published from that library. Recipe cost recalculates when a product or a sub-recipe changes, which is how a cheese price increase shows up on the menu item before the next order guide goes out. The same page points full-service restaurants to Purchase-to-Pay and Inventory, hotels to Adaco's shared recipes and prep guides, and quick service to the back-office production tools. A recipe cost is only current if the supplier price and the yield are in the system. Fourth does not publish a separate recipe-module price, so the quote should say which product holds the recipes.",
+      },
+      {
+        name: "Which inventory product you are actually buying",
+        description:
+          "Fourth's developer documentation treats these as separate inventory systems for separate markets. Adaco is the hotel purchase-to-pay and inventory product. Customers can run it on its own. It can sit beside workforce management. It does not integrate with Fourth's other purchase-to-pay inventory products, and restaurant or menu data for an Adaco customer goes through the Adaco APIs. Sales for Adaco go through the POS Gateway by API or FTP. Supplier documents ride Trade Simple, Fourth's electronic trading platform, with an audit trail. MacromatiX and the restaurant Purchase-to-Pay line are the other inventory choices. A group that operates both hotels and quick-service stores should expect two inventory implementations, not one login that already contains both.",
+      },
+      {
+        name: "Workforce, payroll, and hiring beside the back office",
+        description:
+          "HotSchedules is Fourth's scheduling and labor product: rosters, demand staffing, and the employee app. The detail, the POS names on that product, and the scheduling quote live on the HotSchedules review. What matters here is the handoff. A sales forecast that suggests a food order can also be the forecast a labor schedule is built from, once HotSchedules is on the order and the register feeds it. Fourth HR & Payroll is the US payroll, tax, direct deposit, W-2, and Fuego on-demand pay service, and Fourth says it connects to HotSchedules and to WebClock. PeopleMatter is applicant tracking and onboarding. The Restaurant Operations Suite page pairs HotSchedules Workforce Management with Fourth Payroll and names Fourth iQ as the AI layer. Inventory stays on the inventory pages. Prime cost, food plus labor, is a report you can ask for only after both the inventory product and the workforce product are in the quote.",
+      },
+      {
+        name: "Above-store reporting",
+        description:
+          "MacromatiX describes centralized reporting of inventory, sales, and vendor transactions so a multi-store brand can see one store against the chain. Fourth's purchasing analytics pages describe vendor price and delivery compliance, and charts of actual versus theoretical stock, including non-food items. Fourth iQ 3.0, on the homepage, is described as the layer that connects forecasting, above-store control, and in-store execution. Adaco's published scale is 1,200-plus locations in 52 countries. Those reporting tools are how a regional manager finds the store that is ordering off the forecast or receiving short. They are Fourth's descriptions of the dashboards. They are not a guarantee of a margin result, and they are not a financial statement.",
+      },
+    ],
+    integrations: [
+      "POS Gateway",
+      "Trade Simple",
+      "Supplier EDI and punchout",
+      "MacromatiX supplier connections",
+      "HotSchedules",
+      "WebClock",
+      "Fourth HR & Payroll",
+      "PeopleMatter",
+      "Fourth iQ",
+    ],
+    integrationsIntro:
+      "Inventory becomes a food-cost system when yesterday's sales deplete the recipes and today's invoice updates the ingredient price. Fourth's homepage says it connects POS, vendor, and supply-chain data so schedules, sales, inventory, and financials can stay aligned. For Adaco, Fourth's developer documentation is more specific: sales enter through the POS Gateway by API or FTP, and supplier documents move on Trade Simple. The procurement pages add punchout, EDI, web, and email ordering, and they say MacromatiX connects to more than 30 suppliers. HotSchedules, WebClock, Fourth HR & Payroll, PeopleMatter, and Fourth iQ are Fourth products that can be quoted next to inventory. They are listed so the path is visible. An Adaco order does not include MacromatiX, and an inventory order does not include payroll. The HotSchedules review names the registers on the scheduling product. Confirm the register again for the inventory product you buy.",
+    alternatives: [
+      {
+        name: "Zoho Inventory",
+        href: getInventoryReviewUrl("zoho-inventory"),
+        description:
+          "A published-price inventory system for stock, orders, and warehouses across many industries, when the fee has to be visible before a call.",
+        logoSrc: INVENTORY_LOGOS.zoho,
+      },
+      {
+        name: "inFlow Inventory",
+        href: getInventoryReviewUrl("inflow-inventory"),
+        description:
+          "Stock, purchase orders, and warehouses for product businesses that want a public plan price rather than a restaurant recipe rollout.",
+        logoSrc: INVENTORY_LOGOS.inflow,
+      },
+      {
+        name: "Toast",
+        href: getPosReviewUrl("toast-pos"),
+        description:
+          "A restaurant POS. Sales from the register are what a back office uses for theoretical usage. Toast still runs the guest check.",
+        logoSrc: "/Logos/toast.png",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is Fourth software?",
+        a: "Fourth is a restaurant and hospitality software company. Its current catalog includes inventory and purchasing (MacromatiX for quick service, Purchase-to-Pay and Inventory for restaurants, and Adaco for hotels), HotSchedules for scheduling, Fourth HR & Payroll, PeopleMatter for hiring, and Fourth iQ. This review is about that catalog, with inventory and procurement as the main buying decision. The HotSchedules review covers scheduling.",
+      },
+      {
+        q: "What is the difference between Fourth and HotSchedules?",
+        a: "HotSchedules is one Fourth product: workforce scheduling and labor management. Fourth is the company and the wider set of products, including inventory, purchasing, recipes, payroll, and hiring. A HotSchedules subscription is not an inventory subscription. Read the HotSchedules review for the roster, the forecast, and the scheduling quote. Stay on this page for food cost, suppliers, and the decision to connect those to labor.",
+      },
+      {
+        q: "How much does Fourth software cost?",
+        a: "Fourth does not publish a subscription price. The pages checked in December 2026 offer a sales conversation and a homepage promotion for one year of HotSchedules. They do not list a monthly or per-location fee for MacromatiX, Purchase-to-Pay, Adaco, payroll, or a bundle. Ask for each product as its own line, including implementation and any POS or supplier connector.",
+      },
+      {
+        q: "Does Fourth offer restaurant inventory and purchasing?",
+        a: "Yes, as separate products. MacromatiX covers quick-service counts, suggested orders, production, and store reporting. Purchase-to-Pay and Inventory covers restaurant supplier catalogs, live prices, and e-invoices. Adaco covers hotel and resort purchasing, par-level reorders, and 3-way invoice matching. Fourth's developer documentation says Adaco does not integrate with the other inventory products.",
+      },
+      {
+        q: "Does Fourth include recipe costing?",
+        a: "Fourth's recipe pages describe a central recipe library, ingredient and nutritional costing, and a recalculation when a product or recipe changes. Full-service restaurants are pointed to Purchase-to-Pay and Inventory. Hotels are pointed to Adaco. Quick service is pointed to the production and back-office tools. The quote should name which product holds the recipes.",
+      },
+      {
+        q: "Does Fourth include payroll?",
+        a: "Fourth HR & Payroll is a separate US-oriented service. Its page describes payroll processing, tax filing, W-2s, direct deposit, and Fuego on-demand pay, and it says payroll connects to HotSchedules and WebClock. It is not included with an inventory purchase. Buyers outside the United States should confirm the payroll product on their local Fourth site before using the US description.",
+      },
+      {
+        q: "Can a business buy one Fourth product?",
+        a: "Yes. Fourth's developer documentation says Adaco customers use it as a standalone purchase-to-pay and inventory system, and that it can be used beside workforce management. HotSchedules, payroll, and PeopleMatter have their own pages. The Restaurant Operations Suite is a package of scheduling and payroll with Fourth iQ, which is a different order from an inventory-only order.",
+      },
+      {
+        q: "Is Fourth accounting software?",
+        a: "No. Fourth sends e-invoices toward accounts and, on Adaco, matches the invoice to the purchase order and the goods received. The accounting ledger, the tax return for the business, and the guest check stay in other systems. Restaurant accounting platforms are a different purchase.",
+      },
+    ],
+    methodology: {
+      title: "How we review inventory management software",
+      sub: "Published products, price, and restaurant back-office fit.",
+      introParagraph:
+        "This Fourth software review scores the restaurant and hospitality catalog, using Fourth's US and UK product pages and Fourth's developer documentation. Inventory, purchasing, and recipes lead the score. HotSchedules is summarized and linked, not re-scored. Savings percentages on Fourth's pages stay labeled as Fourth's.",
+      bullets: [
+        "We keep MacromatiX, Purchase-to-Pay and Inventory, and Adaco distinct, and we keep HotSchedules, payroll, and PeopleMatter on their own lines.",
+        "We treat a missing subscription card as a pricing fact. We do not fill it with a third-party estimate or with the HotSchedules promotion.",
+        "We look at how a restaurant or hotel would cost a recipe, control a supplier, and see food and labor together, and we say when a single published-price product is the clearer buy.",
+      ],
+    },
+    compareHubHref: INVENTORY_COMPARE_HUB,
+    compareHubLabel: "Compare inventory software",
+    bestForSectionTitle: "Best inventory management software for different use cases",
+    bestForSectionSub: "Find inventory tools by use case and business type.",
+    scenarioLinks: INVENTORY_SCENARIO_LINKS,
+    guideHubHref: INVENTORY_GUIDES_HUB,
+    guideHubLabel: "Inventory management guides",
+    relatedReading: [
+      { label: "HotSchedules by Fourth review", href: getSchedulingReviewUrl("hotschedules") },
+      { label: "Scheduling for restaurants", href: "/scheduling/guides/how-scheduling-software-helps-restaurants" },
+      { label: "Payroll for restaurants", href: "/payroll/best-for/restaurants" },
+      { label: "Restaurant POS systems", href: "/pos/guides/restaurant-pos-systems-guide" },
+      { label: "POS software hub", href: "/pos" },
+      { label: "Accounting software hub", href: "/accounting" },
+      { label: "Best inventory management software", href: BEST_INVENTORY_SOFTWARE_HREF },
+      { label: "Multi-location inventory", href: "/inventory/guides/how-multi-location-inventory-management-works" },
+      { label: "Inventory and cash flow", href: "/inventory/guides/how-inventory-management-affects-cash-flow" },
+      { label: "Inventory forecasting", href: "/inventory/guides/inventory-forecasting-explained" },
     ],
   },
 };

@@ -31,7 +31,10 @@ function comparisonItemListSchema(
           "@type": "SoftwareApplication",
           name: data.productA.name,
           applicationCategory: "BusinessApplication",
-          url: `${SITE_URL}${data.productA.reviewHref}`,
+          url:
+            data.productA.reviewHref !== ""
+              ? `${SITE_URL}${data.productA.reviewHref}`
+              : data.productA.visitUrl,
         },
       },
       {
@@ -41,7 +44,10 @@ function comparisonItemListSchema(
           "@type": "SoftwareApplication",
           name: data.productB.name,
           applicationCategory: "BusinessApplication",
-          url: `${SITE_URL}${data.productB.reviewHref}`,
+          url:
+            data.productB.reviewHref !== ""
+              ? `${SITE_URL}${data.productB.reviewHref}`
+              : data.productB.visitUrl,
         },
       },
     ],
@@ -70,8 +76,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const productB = data.productB.name;
   return siteMetadata({
     path: getSchedulingCompareUrlFromSlug(comparison),
-    title: `${productA} vs ${productB} (${SEO_YEAR}): Which Is Better? | BeltStack`,
-    description: `Compare ${productA} vs ${productB} on pricing, features, ease of use, pros and cons, and ideal business fit for service businesses.`,
+    title: data.seoTitle ?? `${productA} vs ${productB} (${SEO_YEAR}): Which Is Better? | BeltStack`,
+    description:
+      data.seoDescription ??
+      `Compare ${productA} vs ${productB} on pricing, features, ease of use, pros and cons, and ideal business fit for service businesses.`,
   });
 }
 
