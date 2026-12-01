@@ -26,7 +26,7 @@ export const RESTAURANTS_PAGE_PROPS = {
     heading: "Featured Restaurant Software",
     tagline: "Scheduling, time tracking & payroll for restaurant teams.",
     description:
-      "Built for restaurant teams, 7shifts brings staff scheduling, time tracking, tip management, and payroll into one platform. Managers publish shifts, employees set availability and request time off in the phone app, and a time clock, labor tools, tips, and payroll sit on the paid plans.",
+      "Built for restaurant teams, 7shifts brings staff scheduling, time tracking, tip management, and payroll into one platform. Managers publish shifts, employees set availability and request time off in the phone app. A time clock and labor tools sit on the paid plans. In the US, payroll is included on Premium, and other paid plans add a monthly fee plus a fee per employee.",
     reviewHref: getSchedulingReviewUrl("7shifts"),
     visitUrl: "https://www.7shifts.com/",
   },
