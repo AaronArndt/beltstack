@@ -18,6 +18,7 @@ import { FaqAccordionItem } from "@/components/faq/FaqAccordionItem";
 import { ComparisonTeaserLinkCard } from "@/components/comparisons/ComparisonTeaserLinkCard";
 import { formatProductCardStartingPrice } from "@/lib/utils/formatProductCardStartingPrice";
 import { AFFILIATE_DISCLOSURE, vendorCtaRel } from "@/lib/editorial";
+import { SponsoredPlacement, type SponsoredPlacementProps } from "@/components/sponsored/SponsoredPlacement";
 
 // ——— Design tokens (match best-payroll-software / hub) ———
 const btnChrome =
@@ -109,6 +110,8 @@ export type BestForTemplateProps = {
   /** Optional: guide links (e.g. accounting-for-contractors) to show after comparisons. */
   relatedGuides?: BestForGuideLink[] | null;
   faqItems: BestForFaqItem[];
+  /** Paid placement between top picks and the comparison table. Omitted pages render nothing. */
+  sponsoredPlacement?: SponsoredPlacementProps | null;
 };
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -207,6 +210,7 @@ export function BestForTemplate({
   relatedComparisons,
   relatedGuides,
   faqItems,
+  sponsoredPlacement,
 }: BestForTemplateProps) {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
   const [affiliateOpen, setAffiliateOpen] = useState(false);
@@ -278,6 +282,14 @@ export function BestForTemplate({
             </div>
           </div>
         </section>
+
+        {sponsoredPlacement != null && (
+          <section aria-label="Sponsored placement" className="border-b border-stone-200/80 bg-white py-4 sm:py-5">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+              <SponsoredPlacement {...sponsoredPlacement} />
+            </div>
+          </section>
+        )}
 
         {/* ——— 3) Comparison table ——— */}
         <section id="comparison-table" className="scroll-mt-section border-b border-stone-200/80 bg-background py-8 sm:py-11">

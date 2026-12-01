@@ -1519,7 +1519,6 @@ const reviews: Record<string, InventoryReviewData> = {
     ],
   },
 
-  // logoSrc omitted until public/Logos/inventoryquick.png is added. See INVENTORY_LOGOS.
   inventoryquick: {
     toolName: "InventoryQuick",
     category: INVENTORY_CATEGORY,
@@ -1529,6 +1528,7 @@ const reviews: Record<string, InventoryReviewData> = {
     bestFor:
       "small teams that want flat-priced stock tracking, orders, and phone barcode scanning without a per-user fee",
     visitUrl: "https://inventoryquick.com/",
+    logoSrc: INVENTORY_LOGOS.inventoryquick,
     quickVerdict:
       "InventoryQuick is flat-priced inventory software for small teams leaving spreadsheets. Purchase orders, transfers, CSV import, and phone barcode scanning start at $19 a month. It is a weak fit if you need a saved bill of materials, a reorder point for each location, or a long trial.",
     quickVerdictParagraphs: [
@@ -1718,6 +1718,206 @@ const reviews: Record<string, InventoryReviewData> = {
       { label: "Barcode inventory systems explained", href: "/inventory/guides/barcode-inventory-systems-explained" },
       { label: "Cycle counting and inventory accuracy", href: "/inventory/guides/cycle-counting-and-inventory-accuracy" },
       { label: "Inventory management for contractors", href: "/inventory/guides/inventory-management-for-contractors" },
+    ],
+  },
+
+  "smarter-tracks": {
+    toolName: "Smarter Tracks",
+    category: INVENTORY_CATEGORY,
+    categoryHref: INVENTORY_CATEGORY_HREF,
+    rating: "4.1",
+    startingPrice: "From $185/mo billed annually",
+    bestFor:
+      "contractors and trades crews that need a record of who has each tool, and which job or truck it is on",
+    visitUrl: "https://www.smartertracks.com/",
+    logoSrc: INVENTORY_LOGOS.smarterTracks,
+    quickVerdict:
+      "Smarter Tracks is tool-accountability software for crews that share equipment. A tool stays on a person's account until the next person claims it or an admin moves it. Starter is $185 a month on yearly billing for 15 users and 150 tools. It is a weak fit if you need parts purchasing, a live pin on every machine, or a self-serve free plan.",
+    quickVerdictParagraphs: [
+      "Smarter Tracks is tool tracking for HVAC, construction, plumbing, electrical, and other field crews. The record is who currently has a tool, where that claim says it is going, and how it changed hands. The pricing cards on smartertracks.com, checked in November 2026, show Starter at $185 a month when billed yearly, for 15 users and 150 tools, and Pro at $315 a month when billed yearly, for 75 users and 750 tools. You book a 15-minute call to start.",
+      "A technician claims a tool in the phone app, fills in the job or destination, marks whether it is on the job, on the truck, or at the warehouse, and completes an inspection checklist. The owner field fills with that person's account. A technician cannot take the tool off their own account. It leaves when another person claims it, or when an administrator transfers it on the website. Every claim and transfer stores who had it, who has it, the location, how it is stored, the time, and any notes.",
+      "The buying decision is the rollout, then the cap. A full-team setup puts a name on every hand-off. A warehouse-and-drivers setup uses fewer accounts and types the technician's name into the location. A hybrid setup gives foremen and project managers accounts and leaves most technicians off the app. Everyday tools do not require a tag. Optional cellular GPS trackers are offered for a few high-value items. Purchase orders, reorder points, and a parts catalog are outside what this product is built to do.",
+    ],
+    ratingBreakdown: [
+      {
+        category: "Features",
+        score: "4.3",
+        explanation:
+          "Claims, admin transfers, group moves, inspection checklists, damage warnings, photos, costs, and PDF or Excel export cover the custody problem. Search keywords are generated from the tool name. This is a tool-accountability product, not a purchasing system or a live map of every asset.",
+      },
+      {
+        category: "Pricing",
+        score: "3.6",
+        explanation:
+          "Yearly Starter is $185 a month for 150 tools and 15 users. The same site lists month-to-month Starter at $200. The price is flat inside those caps, and a 90-day money-back guarantee is published. There is no self-serve free plan on the public pricing cards, and you book a call to start.",
+      },
+      {
+        category: "Ease of Use",
+        score: "4.2",
+        explanation:
+          "A technician's work is download the app, sign up with a company code, claim a tool, and complete the checklist. Administrators add tools, users, groups, transfers, and reports on the website. A full-team rollout depends on people actually claiming tools.",
+      },
+      {
+        category: "Integrations",
+        score: "3.4",
+        explanation:
+          "The public Starter and Pro cards list transfer history, photos, and damage reporting. Custom integrations are listed on the Custom plan. Weekly Excel reports can be emailed. No accounting, POS, or payroll connector is named on the pricing cards.",
+      },
+      {
+        category: "Reporting",
+        score: "4.1",
+        explanation:
+          "Transaction history is searchable by tool. Company settings can email a weekly Excel file of company tools and a weekly list of personal tools. Location aliases collapse nicknames for the same place into one name. The export is a list with costs, not a depreciation schedule.",
+      },
+    ],
+    pros: [
+      "A tool stays on a technician's account until the next person claims it or an administrator transfers it",
+      "Each claim records the destination, whether it is on the job, on the truck, or at the warehouse, and the time",
+      "A van, gang box, or job kit can be transferred as a group, and one tool can belong to more than one group",
+      "Every tool starts with an overall-condition checklist, and an open damage report warns the next person who claims it",
+      "Personal tools stay on the employee's account, do not transfer, and do not count toward the company tool cap",
+      "Yearly prices, user caps, tool caps, and a 90-day money-back guarantee are published on the site",
+    ],
+    cons: [
+      "Starter is $185 a month on yearly billing, or $200 month to month, for 150 tools and 15 users",
+      "You book a 15-minute call to start. The public pricing cards do not show a self-serve free plan",
+      "The current owner is the last claim or transfer someone entered. The app does not prove a tool is still in that person's hands",
+      "Adding tools, users, company settings, and reports is done on the website",
+      "A warehouse-and-drivers rollout leaves the tool on the driver's account, with the technician's name typed into the location",
+      "Optional cellular GPS covers a few high-value items. Standard plans do not put a live tracker on every tool",
+    ],
+    bestForEditorial:
+      "Smarter Tracks fits an HVAC shop, an electrical or plumbing contractor, a general contractor, or a field crew that loses time because nobody can say who has the recovery machine, the rotary hammer, or the laser. It fits when the problem is hand-offs between people, vans, gang boxes, and job sites, and when the company will pick one of three rollouts and stick to it. A full-team rollout is the one that puts each tool on a named technician. The hybrid rollout fits a company that wants foremen to see the list and plan next week's work without training every technician. It also fits a shop that wants photos, serial numbers, and a cost on each tool so an insurance file or an internal audit is an export instead of a weekend in the warehouse.",
+    whoShouldAvoid:
+      "Choose InventoryQuick or Zoho Inventory if the job is purchase orders, stock counts, and selling or buying parts. Choose Sortly if you want a visual catalog of where items sit and you do not need a rule that stops a technician from clearing a tool off their own account. Skip Smarter Tracks if you need a live location on every machine. The product sells optional cellular GPS trackers for a few high-value items, and its own comparison pages say a live pin on every machine is a poor fit. Skip it if the catalog is consumable parts rather than tools you assign to people. More than 750 tools, or a named connection to another system, is the Custom quote.",
+    pricingSummary:
+      "As of November 2026, the pricing cards on smartertracks.com show Starter at $185 a month when billed yearly, $2,220 for the year, a 7.5% savings, for 15 users and 150 tools. Pro is $315 a month when billed yearly, $3,780 for the year, a 10% savings, for 75 users and 750 tools. Those yearly rates line up with month-to-month prices of $200 and $350, and the company's comparison pages on the same site state those month-to-month amounts directly. Custom is a quote. The fee is flat for the plan. There is no extra charge per user inside the cap. The page says you can cancel anytime, there is no long-term contract, and you can ask for every dollar back within 90 days. Starting is a 15-minute call, not a card form on the pricing cards.",
+    pricingTiers:
+      "Starter and Pro both list tool transfer history, photos on tools, and damaged-tool reporting. The difference on the cards is the cap: 15 users and 150 tools, or 75 users and 750 tools. Custom lists custom limits and onboarding, dedicated support, custom integrations, and annual invoicing. Personal tools are kept separate from company tools. They do not transfer to other people, they allow up to four photos, and they do not count toward the company tool count used for billing. A new company tool can carry a cost, a unique tool number, photos of the body and the serial label, and a description. Export of the company list is PDF or Excel. Confirm the live card before you treat $185 or $200 as the number you will be invoiced.",
+    costVsCompetitors:
+      "Judge the price by the tool cap and the rollout, not by a per-seat fee. Fifteen people and 150 tools on yearly Starter is $2,220 a year. A fourth person does not raise that bill, and person number 16 does. Sortly is the reviewed alternative when you want a cheaper visual list and you can live without the claim lock. InventoryQuick starts much lower for general stock and puts tool check-out on its Pro plan, inside that product's item and location caps. Milwaukee ONE-KEY and Hilti ON!Track are the comparison when the tools are already in one brand's tag or Bluetooth system. Read those vendors' current hardware requirements before you assume a phone claim replaces a tag. Read our inventory software comparisons before you treat any of these amounts as permanent.",
+    features: [],
+    keyFeatures: [
+      {
+        name: "Claims and who holds the tool",
+        description:
+          "A technician opens a tool and starts a claim. The screen asks for the job site or destination, and whether the tool will be stored on the job, on the truck, or at the warehouse. The owner fills in as the person logged in. The claim finishes after the inspection checklist. A technician cannot remove a tool from their own account. It stays on that account until another user claims it or an administrator transfers it. Returning a tool is complete when the next person, or an admin, takes ownership. If it is left on a shelf and nobody receives it, the record still shows the last claimant. That is a custody log. It depends on people completing the claim. It does not physically locate a tool that was never transferred.",
+      },
+      {
+        name: "Transfers and the chain of custody",
+        description:
+          "A transfer is the administrator's version of a claim. On the website, an admin creates a transaction, picks the tool, and sets the new owner, the location, and how it is stored. The same transaction can add more tools, and every tool in that batch goes to the same owner and location. Use that when the person receiving the tool is not on the app. Each claim and transfer stores who it came from, who it went to, the location, the stored-at value, the date and time, and notes. Search a tool name on the Transactions screen to reconstruct the movement. Technician claims and administrator transfers are both in that history. They are different actions: one is the next person accepting the tool, the other is an override.",
+      },
+      {
+        name: "Groups for vans, gang boxes, and job kits",
+        description:
+          "A group bundles tools that travel together: a van, a gang box, a job-site kit, a warehouse rack, or a temporary project. The group can be searched, and Transfer Group moves every tool in it in one step. A tool can sit in more than one group at once, so a drill can stay in the warehouse group that owns it and also appear in the gang box that has it today. Removing a tool from a group, or deleting the group when the job ends, leaves the tool in the system. A group can be hidden from global search, which keeps fifty identical van kits from burying a search for a hammer drill. New tools created inside a group can take that group's default owner, so a van's tools land on the driver's account as they are added.",
+      },
+      {
+        name: "Inspections and damage reports",
+        description:
+          "Every new tool gets an overall-condition checklist item. Admins can add items for consumables, such as oil, grease, or blades, and for parts to check before the tool goes out, such as the cord, chuck, or case. The technician completes the checklist during the claim. A damage note can be free text. The report shows in the Reports tab. Claiming a tool that already has an open report shows a warning, and the person claiming it has to acknowledge it. An administrator marks the report resolved after the tool is repaired. The checklist is what a person enters. The product does not detect damage on its own.",
+      },
+      {
+        name: "Tool records, search, and exports",
+        description:
+          "Each company tool needs a unique number. Letters are allowed, so a shop can use ranges such as WH-0001. The name can be the brand and the type, such as Milwaukee Sawzall. From that name, the product generates extra search keywords, so a search for reciprocating saw, recip saw, or electric saw can still find it. The description is searchable and is the place for a rack and shelf, or for a required accessory. Photos of the body, the case, and the model label are unlimited on company tools. A cost can be stored for budgeting. Export the list to PDF or Excel for an insurance file, an internal audit, or a year-end inventory. That export is a record of the costs you typed. It does not calculate accounting depreciation.",
+      },
+      {
+        name: "Roles, aliases, and weekly reports",
+        description:
+          "People join with a company code. One code creates an administrator. A second code creates a technician, with the lock that stops them from clearing tools off their own account. Admins can change the codes. They can also create accounts named for a place, such as Warehouse 1, so a return has a destination that is not a person. Make someone an admin only if they should be able to move tools without being the accountable holder. Company settings set a default location and a default owner for new tools, turn on a weekly Excel file of company tools, and turn on a weekly email of every employee's personal tools. Location aliases map several nicknames for one place, such as shop, office, and warehouse, onto a single name so history stays consistent. Administrators do this on the website. The phone app is the technician's tool for claims, checklists, and looking up a tool.",
+      },
+    ],
+    integrations: [
+      "iOS app",
+      "Android app",
+      "PDF export",
+      "Excel export",
+      "Weekly email reports",
+      "Optional cellular GPS trackers",
+      "Custom integrations (Custom plan)",
+    ],
+    integrationsIntro:
+      "Smarter Tracks connects through the phone apps, file exports, and email reports. The iPhone app is on the App Store under Brock Coburn and requires iOS 15.1 or later. The listing says you can scan or search a tool, record transfers and inspections without cell service, and sync when the phone is back online. It also says you can be alerted when a critical tool is checked out, returned, or flagged as damaged. Smarter Tracks tells Android users to install from Google Play. Confirm the developer on that store before you install, because a different product named SmarterTrack is a help-desk app. The company's comparison pages say everyday tools need no tags, labels, or hardware scanner. Optional cellular GPS trackers are for a few high-value items and use cell service. Custom integrations are named only on the Custom plan. No accounting or POS connector is listed on Starter or Pro.",
+    contractorUse: [
+      "Full team: every technician, plus warehouse staff, drivers, and leaders, has an account. The person who receives a tool claims it, so the hand-off in the field moves the record off the previous name. Training for technicians is download the app, sign up with the tech code, claim, and complete the checklist. The tradeoff is participation. If people stop claiming, the last name on the tool is whoever claimed it last.",
+      "Warehouse and drivers only: accounts are limited to the people who move company tools. The driver keeps ownership and types the technician and job into the location, such as the job name and the person's name. Fewer people need training. The record shows where the driver said the tool went. It does not put the tool on that technician's account, and foremen without accounts cannot search the list.",
+      "Hybrid: warehouse staff, drivers, foremen, and project managers have accounts. Individual technicians do not. Drivers transfer tools to the foreman running the job, and that leader can search the company list before the next week is planned. Accountability sits with the leader or the job, not with every person who used the drill. Companies can start on one option and add accounts later with the company code.",
+    ],
+    alternatives: [
+      {
+        name: "Sortly",
+        href: getInventoryReviewUrl("sortly"),
+        description:
+          "A visual inventory tracker with photos and barcodes when you need to see what you own and where it sits, and you do not need a claim that a technician cannot undo.",
+        logoSrc: INVENTORY_LOGOS.sortly,
+      },
+      {
+        name: "InventoryQuick",
+        href: getInventoryReviewUrl("inventoryquick"),
+        description:
+          "Flat-priced stock, purchase orders, and transfers, with tool check-out on the Pro plan, if the shop also needs to buy and count parts.",
+        logoSrc: INVENTORY_LOGOS.inventoryquick,
+      },
+      {
+        name: "Zoho Inventory",
+        href: getInventoryReviewUrl("zoho-inventory"),
+        description:
+          "A broader small-business inventory system when orders, warehouses, and ecommerce matter more than a locked chain of custody for each tool.",
+        logoSrc: INVENTORY_LOGOS.zoho,
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does Smarter Tracks cost?",
+        a: "The pricing cards on smartertracks.com, checked in November 2026, show Starter at $185 a month billed yearly ($2,220 a year) for 15 users and 150 tools, and Pro at $315 a month billed yearly ($3,780 a year) for 75 users and 750 tools. The company's comparison pages list month-to-month prices of $200 and $350. Custom is a quote. The fee is flat inside the user cap. You book a call to start.",
+      },
+      {
+        q: "Does Smarter Tracks have a free trial?",
+        a: "The public pricing cards do not list a free plan or a self-serve trial. The site says you pick a time for a 15-minute call before you start, you can cancel anytime, and you can ask for every dollar back within 90 days.",
+      },
+      {
+        q: "Does Smarter Tracks use GPS?",
+        a: "Everyday tools are tracked by check-out. The site says no tag is required, and the location is whatever was entered on the claim or transfer. Optional cellular GPS trackers are available for a few high-value items. They use cell service. A standard plan does not put a live tracker on every tool.",
+      },
+      {
+        q: "Can a technician remove a tool from their account?",
+        a: "No. A technician's tool stays on that account until another person claims it or an administrator transfers it. Administrators can move tools without the holder doing anything. Smarter Tracks tells companies not to make someone an admin if that person should remain accountable for the tools in their name.",
+      },
+      {
+        q: "Do technicians and administrators use the same app?",
+        a: "Technicians use the iPhone or Android app to claim tools, complete checklists, report damage, and look up tool details. Administrators add tools, manage users, run transfers, and open reports on the website, including from a phone browser. Later App Store notes added a Groups tab and multi-tool checkout on the phone. Company settings and the tool catalog remain website work.",
+      },
+      {
+        q: "Can employees track their own tools?",
+        a: "Yes. A technician can add personal tools to their own account. Those tools do not transfer to coworkers, they allow up to four photos, and they do not count toward the company tool count used for billing. A weekly email can list every employee's personal tools. That list can be sent to addresses you choose. It does not, by itself, satisfy a union agreement or a legal reporting duty.",
+      },
+    ],
+    methodology: INVENTORY_METHODOLOGY,
+    compareLinks: [
+      { label: "Sortly vs inFlow", href: getInventoryCompareUrl("sortly-vs-inflow-inventory") },
+      { label: "inFlow vs Zoho Inventory", href: getInventoryCompareUrl("inflow-inventory-vs-zoho-inventory") },
+      { label: "Zoho Inventory vs Cin7", href: getInventoryCompareUrl("zoho-inventory-vs-cin7") },
+    ],
+    compareSectionTitle: "Compare Smarter Tracks with other inventory software",
+    bestPayrollSoftwareHref: BEST_INVENTORY_SOFTWARE_HREF,
+    compareHubHref: INVENTORY_COMPARE_HUB,
+    compareHubLabel: "Compare inventory software",
+    bestRoundupLabel: "Best inventory management software (2026) — full roundup",
+    bestForSectionTitle: "Best inventory management software for different use cases",
+    bestForSectionSub: "Find inventory tools by use case and business type.",
+    scenarioLinks: INVENTORY_SCENARIO_LINKS,
+    guideHubHref: INVENTORY_GUIDES_HUB,
+    guideHubLabel: "Inventory management guides",
+    relatedReading: [
+      { label: "Inventory management hub", href: "/inventory" },
+      { label: "Best inventory management software", href: BEST_INVENTORY_SOFTWARE_HREF },
+      { label: "Inventory management for contractors", href: "/inventory/guides/inventory-management-for-contractors" },
+      { label: "Inventory for field service businesses", href: "/inventory/guides/inventory-management-for-field-service-businesses" },
+      { label: "Spreadsheet vs inventory software", href: "/inventory/guides/spreadsheet-vs-inventory-management-software" },
+      { label: "Barcode inventory systems explained", href: "/inventory/guides/barcode-inventory-systems-explained" },
+      { label: "Field service software", href: "/field-service" },
     ],
   },
 };

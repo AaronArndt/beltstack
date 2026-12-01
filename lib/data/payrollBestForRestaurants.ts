@@ -1,4 +1,4 @@
-import { getPayrollReviewUrl } from "@/lib/routes";
+import { getPayrollReviewUrl, getSchedulingReviewUrl } from "@/lib/routes";
 import { getPayrollCompareUrl } from "@/lib/data/payrollComparisons";
 import type {
   BestForFeaturedProduct,
@@ -19,6 +19,17 @@ export const RESTAURANTS_PAGE_PROPS = {
   introParagraph:
     "Restaurants need payroll that handles W-2 front-of-house and back-of-house staff, tipped employees with correct tip reporting and tip credit where allowed, and 1099 contractors when you use them (e.g. delivery). Our picks work for small and growing operations—from single-location spots to multi-unit groups—whether you want an all-in-one platform or simple flat-rate payroll that syncs with your books.",
   freshnessText: "Updated for 2026",
+  sponsoredPlacement: {
+    enabled: true,
+    name: "7shifts",
+    logoSrc: "/Logos/7shifts.jpeg",
+    heading: "Featured Restaurant Software",
+    tagline: "Scheduling, time tracking & payroll for restaurant teams.",
+    description:
+      "Built for restaurant teams, 7shifts brings staff scheduling, time tracking, tip management, and payroll into one platform. Managers publish shifts, employees set availability and request time off in the phone app, and a time clock, labor tools, tips, and payroll sit on the paid plans.",
+    reviewHref: getSchedulingReviewUrl("7shifts"),
+    visitUrl: "https://www.7shifts.com/",
+  },
 
   featuredProducts: [
     {
