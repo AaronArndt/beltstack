@@ -271,7 +271,7 @@ export function BestForTemplate({
           </div>
         </section>
 
-        {sponsoredPlacement != null && (
+        {sponsoredPlacement != null && sponsoredPlacement.enabled !== false && (
           <section aria-label="Sponsored placement" className="border-b border-stone-200/80 bg-white py-4 sm:py-5">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
               <SponsoredPlacement {...sponsoredPlacement} />
