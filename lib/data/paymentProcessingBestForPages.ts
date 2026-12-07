@@ -26,7 +26,7 @@ const featuredProducts: BestForFeaturedProduct[] = [
     rating: "4.6",
     startingPrice: "Per transaction",
     reviewHref: getPaymentProcessingReviewUrl("square"),
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     logoSrc: paymentProcessingLogoForSlug("square"),
   },
   {

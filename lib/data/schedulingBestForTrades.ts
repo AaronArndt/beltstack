@@ -70,7 +70,7 @@ const SCHED_PRODUCT_CORE = {
     logoSrc: "/Logos/square.jpeg",
     rating: "4.3",
     startingPrice: "Included with Square",
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     defaultStandout: "Booking + Square payments in one ecosystem",
   },
   appointy: {

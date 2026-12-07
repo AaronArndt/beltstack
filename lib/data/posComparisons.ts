@@ -20,7 +20,7 @@ const P = {
     slug: "square-pos",
     reviewHref: getPosReviewUrl("square-pos"),
     logoSrc: POS_LOGOS.square,
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     bestForSummary: "Best overall POS for many small businesses with simple setup and integrated payments.",
     rating: "4.6",
     startingPrice: "Free software, hardware from $49",

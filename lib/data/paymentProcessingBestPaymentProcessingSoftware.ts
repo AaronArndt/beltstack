@@ -79,7 +79,7 @@ export const TOP_PICKS: BestPaymentProcessingPick[] = [
     hasFreeTrial: false,
     hasFreePlan: true,
     hasIntegrations: true,
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     logoSrc: PAYMENT_PROCESSING_LOGOS.square,
     compareSlugs: ["stripe-vs-square", "square-vs-paypal", "authorize-net-vs-square"],
     primaryChannel: "Card-present, invoice, light online",

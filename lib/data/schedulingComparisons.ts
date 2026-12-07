@@ -63,7 +63,7 @@ const P = {
     slug: "square-appointments",
     reviewHref: getSchedulingReviewUrl("square-appointments"),
     logoSrc: "/Logos/square.jpeg",
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     bestForSummary: "Strong fit for businesses already using Square; payments + booking in one ecosystem.",
     rating: "4.3",
     startingPrice: "Included with Square",

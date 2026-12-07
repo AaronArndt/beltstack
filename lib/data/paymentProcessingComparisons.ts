@@ -35,7 +35,7 @@ const P = {
     slug: "square",
     reviewHref: getPaymentProcessingReviewUrl("square"),
     logoSrc: paymentProcessingLogoForSlug("square"),
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     bestForSummary: "In-person readers, invoices, and simple online",
     rating: "4.6",
     startingPrice: "Free POS app; per-transaction fees",

@@ -68,7 +68,7 @@ export const FEATURED_SOFTWARE: FeaturedSoftwareCard[] = [
     logoSrc: "/Logos/square.jpeg",
     features: ["POS + payments", "Inventory tracking", "Easy SMB setup"],
     reviewHref: "/pos/review/square-pos",
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
   },
 ];
 

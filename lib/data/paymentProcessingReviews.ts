@@ -214,7 +214,7 @@ const PAYMENT_PROCESSING_REVIEWS: Record<string, PaymentProcessingReviewData> = 
     rating: "4.6",
     startingPrice: "Free POS app; processing fees per transaction",
     bestFor: "Mobile crews, small counters, and simple online + invoice flows",
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     logoSrc: paymentProcessingLogoForSlug("square"),
     quickVerdict: "Square is the pragmatic default when techs swipe cards daily and owners want one recognizable ecosystem.",
     quickVerdictParagraphs: [

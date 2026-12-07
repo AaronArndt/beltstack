@@ -246,7 +246,7 @@ export const LOCKSMITH_PAGE_PROPS = {
       rating: "4.3",
       startingPrice: "$35/mo",
       reviewHref: getPayrollReviewUrl("square-payroll"),
-      visitUrl: "https://squareup.com/us/en/payroll",
+      visitUrl: "https://square.sjv.io/ZV7OPR",
       logoSrc: "/Logos/square.jpeg",
     },
     {
@@ -877,7 +877,7 @@ export const MOBILE_MECHANICS_PAGE_PROPS = {
       rating: "4.3",
       startingPrice: "$35/mo",
       reviewHref: getPayrollReviewUrl("square-payroll"),
-      visitUrl: "https://squareup.com/us/en/payroll",
+      visitUrl: "https://square.sjv.io/ZV7OPR",
       logoSrc: "/Logos/square.jpeg",
     },
     {
@@ -1100,7 +1100,7 @@ export const EVENT_SERVICES_PAGE_PROPS = {
       rating: "4.3",
       startingPrice: "$35/mo",
       reviewHref: getPayrollReviewUrl("square-payroll"),
-      visitUrl: "https://squareup.com/us/en/payroll",
+      visitUrl: "https://square.sjv.io/ZV7OPR",
       logoSrc: "/Logos/square.jpeg",
     },
     {

@@ -41,7 +41,7 @@ const PP_PRODUCT_CORE = {
     logoSrc: paymentProcessingLogoForSlug("square"),
     rating: "4.6",
     startingPrice: "Per transaction",
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     defaultStandout: "Readers, POS, invoices",
   },
   "paypal-business": {

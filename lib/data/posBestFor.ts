@@ -52,7 +52,7 @@ export const SMALL_BUSINESS_PAGE_PROPS: BestForTemplateProps = {
       rating: "4.6",
       startingPrice: "Free software, hardware from $49",
       reviewHref: getPosReviewUrl("square-pos"),
-      visitUrl: "https://squareup.com",
+      visitUrl: "https://square.sjv.io/ZV7OPR",
       logoSrc: LOGOS.square,
     },
     {
@@ -209,7 +209,7 @@ export const RETAIL_PAGE_PROPS: BestForTemplateProps = {
       rating: "4.6",
       startingPrice: "Free software, hardware from $49",
       reviewHref: getPosReviewUrl("square-pos"),
-      visitUrl: "https://squareup.com",
+      visitUrl: "https://square.sjv.io/ZV7OPR",
       logoSrc: LOGOS.square,
     },
     {
@@ -366,7 +366,7 @@ export const RESTAURANTS_PAGE_PROPS: BestForTemplateProps = {
       rating: "4.6",
       startingPrice: "Free software, hardware from $49",
       reviewHref: getPosReviewUrl("square-pos"),
-      visitUrl: "https://squareup.com",
+      visitUrl: "https://square.sjv.io/ZV7OPR",
       logoSrc: LOGOS.square,
     },
   ] as BestForFeaturedProduct[],
@@ -500,7 +500,7 @@ export const ECOMMERCE_PAGE_PROPS: BestForTemplateProps = {
       rating: "4.6",
       startingPrice: "Free software, hardware from $49",
       reviewHref: getPosReviewUrl("square-pos"),
-      visitUrl: "https://squareup.com",
+      visitUrl: "https://square.sjv.io/ZV7OPR",
       logoSrc: LOGOS.square,
     },
     {

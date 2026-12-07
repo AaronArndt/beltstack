@@ -39,7 +39,7 @@ export const TOP_PICKS: BestPosPick[] = [
     hasFreeTrial: true,
     hasFreePlan: true,
     hasIntegrations: true,
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     logoSrc: POS_LOGOS.square,
     compareSlugs: ["square-pos-vs-shopify-pos", "square-pos-vs-clover-pos"],
     editorialParagraph:

@@ -296,7 +296,7 @@ export const SMALL_BUSINESS_PAGE_PROPS = {
       rating: "4.3",
       startingPrice: "Included with Square",
       reviewHref: getSchedulingReviewUrl("square-appointments"),
-      visitUrl: "https://squareup.com",
+      visitUrl: "https://square.sjv.io/ZV7OPR",
       logoSrc: LOGOS.square,
     },
   ] as BestForFeaturedProduct[],
@@ -379,7 +379,7 @@ export const SERVICE_BUSINESS_PAGE_PROPS = {
       rating: "4.3",
       startingPrice: "Included with Square",
       reviewHref: getSchedulingReviewUrl("square-appointments"),
-      visitUrl: "https://squareup.com",
+      visitUrl: "https://square.sjv.io/ZV7OPR",
       logoSrc: LOGOS.square,
     },
     {

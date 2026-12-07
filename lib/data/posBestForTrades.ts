@@ -30,7 +30,7 @@ const POS_PRODUCT_CORE = {
     logoSrc: POS_LOGOS.square,
     rating: "4.6",
     startingPrice: "Free software, hardware from $49",
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     defaultStandout: "Simple setup, mobile payments, transparent processing",
   },
   "clover-pos": {

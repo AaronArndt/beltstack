@@ -500,7 +500,7 @@ const reviews: Record<string, SchedulingReviewData> = {
     rating: "4.3",
     startingPrice: "Included with Square",
     bestFor: "businesses that already use Square for payments and point-of-sale and want booking in the same ecosystem",
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     logoSrc: LOGOS.square,
     quickVerdict:
       "Square Appointments makes the most sense when you already run payments and POS with Square: you get booking, reminders, and payments in one place without adding another vendor or subscription.",

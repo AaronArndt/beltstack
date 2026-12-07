@@ -1461,7 +1461,7 @@ const reviews: Record<string, ReviewData> = {
     rating: "4.3",
     startingPrice: "$35/mo + $6/person paid",
     bestFor: "small businesses already using Square for payments or point of sale",
-    visitUrl: "https://squareup.com/us/en/payroll",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     logoSrc: "/Logos/square.jpeg",
     payrollTypes: "W-2, 1099",
     quickVerdict:

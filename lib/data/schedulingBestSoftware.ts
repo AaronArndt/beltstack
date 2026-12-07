@@ -176,7 +176,7 @@ export const TOP_PICKS: BestSchedulingPick[] = [
     hasFreeTrial: true,
     hasFreePlan: false,
     hasIntegrations: true,
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     logoSrc: LOGOS.square,
     compareSlugs: ["square-appointments-vs-acuity-scheduling"],
     editorialParagraph:

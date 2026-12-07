@@ -50,7 +50,7 @@ const reviews: Record<string, PosReviewData> = {
     startingPrice: "Free software, hardware from $49",
     bestFor:
       "small businesses that want a simple, flexible POS with integrated payments and straightforward setup",
-    visitUrl: "https://squareup.com",
+    visitUrl: "https://square.sjv.io/ZV7OPR",
     logoSrc: POS_LOGOS.square,
     quickVerdict:
       "Square is our top overall pick for many small businesses: it offers free software, clear pricing, and a wide range of hardware so you can start small and scale without long-term contracts.",
