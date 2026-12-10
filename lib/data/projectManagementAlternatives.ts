@@ -259,6 +259,7 @@ const trelloPage: AlternativesTemplateProps = {
 // ——— Notion alternatives ———
 const NOTION_ALTERNATIVES: AlternativesTopPick[] = [
   { slug: "trello", name: "Trello", logoSrc: "/Logos/trello.png", rating: "4.3", bestFor: "simple boards", description: "Lightweight Kanban. Simpler than Notion for task-only use.", reviewHref: getProjectManagementReviewUrl("trello"), compareHref: getProjectManagementCompareUrl("notion-vs-trello"), startingPrice: "Free tier", standoutFeature: "Simple Kanban" },
+  { slug: "goodday", name: "GoodDay", logoSrc: "/Logos/goodday.jpeg", rating: "4.4", bestFor: "projects and workflows", description: "Nested projects, dependencies, and custom workflows, with time tracking and workload views on paid plans.", reviewHref: getProjectManagementReviewUrl("goodday"), compareHref: getProjectManagementCompareUrl("goodday-vs-notion"), startingPrice: "Free for a small team", standoutFeature: "Project workflows and later time tracking" },
   { slug: "asana", name: "Asana", logoSrc: "/Logos/asuna.jpeg", rating: "4.6", bestFor: "structure", description: "Structured projects and tasks. More PM-focused.", reviewHref: getProjectManagementReviewUrl("asana"), startingPrice: "Free tier", standoutFeature: "Balance; structure" },
   { slug: "clickup", name: "ClickUp", logoSrc: "/Logos/clickup.jpeg", rating: "4.5", bestFor: "customization", description: "Tasks, docs, and dashboards in one workspace.", reviewHref: getProjectManagementReviewUrl("clickup"), startingPrice: "Free tier", standoutFeature: "All-in-one; customization" },
   { slug: "monday", name: "Monday", logoSrc: "/Logos/monday.jpeg", rating: "4.4", bestFor: "visual workflows", description: "Board-based project management.", reviewHref: getProjectManagementReviewUrl("monday"), startingPrice: "From ~$10/user/mo", standoutFeature: "Visual boards" },
@@ -273,10 +274,10 @@ const notionPage: AlternativesTemplateProps = {
   productSlug: "notion",
   originalReviewHref: getProjectManagementReviewUrl("notion"),
   quickAnswerParagraphs: [
-    "Notion combines docs and databases with task views; alternatives include Trello for simple boards, Asana and ClickUp for more project structure, Monday for visual workflows, and Basecamp for simplicity. Trello is the closest lightweight alternative; Asana and ClickUp add PM depth.",
+    "Notion combines docs and databases with task views; alternatives include Trello for simple boards, GoodDay for structured projects and later time or workload tools, Asana and ClickUp for more project structure, Monday for visual workflows, and Basecamp for simplicity. Trello is the closest lightweight alternative. GoodDay is the closer switch when the gap is delivery, not the wiki.",
   ],
   whyPeopleLookForAlternatives: [
-    { heading: "Project structure", body: "Asana and ClickUp offer more built-in project and task structure. Better for teams that need clear ownership and due dates." },
+    { heading: "Project structure", body: "Asana and ClickUp offer more built-in project and task structure for teams that need clear ownership and due dates. GoodDay is the option when that structure should include nested projects, dependencies, and a named next owner, with time tracking on Professional and workload views on Business. A team that mainly needs the wiki should stay with Notion." },
     { heading: "Simplicity", body: "Trello is simpler for board-only use. Basecamp is simpler for projects and communication." },
     { heading: "Visual workflows", body: "Monday is more board-centric and workflow oriented." },
   ],
@@ -287,6 +288,7 @@ const notionPage: AlternativesTemplateProps = {
   ),
   detailedAlternatives: [
     { productName: "Trello", heading: "Best for simple boards", body: "Trello offers lightweight Kanban. For teams that want simpler task tracking than Notion.", reviewHref: getProjectManagementReviewUrl("trello"), compareHref: getProjectManagementCompareUrl("notion-vs-trello") },
+    { productName: "GoodDay", heading: "Best for projects and workflows", body: "GoodDay organizes work as nested projects, tasks, dependencies, and custom workflows. The free plan covers a small team. Time tracking and Gantt charts start on Professional, and workload views start on Business. It is a weak replacement for a wiki or a database you design yourself.", reviewHref: getProjectManagementReviewUrl("goodday"), compareHref: getProjectManagementCompareUrl("goodday-vs-notion") },
     { productName: "Asana", heading: "Best for structure", body: "Asana offers structured projects and tasks. More PM-focused than Notion's flexible databases.", reviewHref: getProjectManagementReviewUrl("asana") },
     { productName: "ClickUp", heading: "Best for customization", body: "ClickUp combines tasks, docs, and dashboards. Alternative all-in-one to Notion.", reviewHref: getProjectManagementReviewUrl("clickup") },
     { productName: "Monday", heading: "Best for visual workflows", body: "Monday is board-based with strong automations.", reviewHref: getProjectManagementReviewUrl("monday") },
@@ -294,12 +296,13 @@ const notionPage: AlternativesTemplateProps = {
   ],
   relatedComparisons: [
     pmRel("notion-vs-trello"),
+    pmRel("goodday-vs-notion"),
   ],
   relatedResources: defaultRelatedResources("Notion", getProjectManagementReviewUrl("notion")),
   faqItems: [
-    { q: "What is the best Notion alternative?", a: "Trello for simple boards; Asana and ClickUp for more project structure; Monday for visual workflows; Basecamp for simplicity." },
+    { q: "What is the best Notion alternative?", a: "Trello for simple boards. GoodDay when you want nested projects, dependencies, and a path to time tracking. Asana and ClickUp for more project structure. Monday for visual workflows. Basecamp for simplicity." },
     { q: "Is Notion better than Trello?", a: "Notion offers docs and databases with flexible views; Trello is simple Kanban. Choose Notion for flexibility; Trello for simplicity." },
-    { q: "Which project management software is free like Notion?", a: "Asana, ClickUp, and Trello have free tiers. Notion's free tier is generous; compare limits." },
+    { q: "Which project management software is free like Notion?", a: "Asana, ClickUp, Trello, and GoodDay have free plans. GoodDay's free card is labeled for 1–10 users, and its plan comparison lists a 15-seat maximum. Notion's free tier is for individuals and limits new blocks. Compare the caps." },
   ],
 };
 

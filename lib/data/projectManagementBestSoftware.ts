@@ -21,6 +21,7 @@ const LOGOS = {
   teamwork: "/Logos/teamwork.png",
   basecamp: "/Logos/vasecamp.jpeg",
   smartsheet: "/Logos/smartsheet.jpeg",
+  goodday: "/Logos/goodday.jpeg",
 } as const;
 
 export type BestProjectManagementPick = SoftwarePickCardContent;
@@ -305,6 +306,48 @@ export const TOP_PICKS: BestProjectManagementPick[] = [
     ],
     pricingSummary:
       "Smartsheet uses per-user pricing with multiple tiers; higher plans add control center, resource management, and advanced automation. Compare with Monday and Wrike for portfolio needs.",
+  },
+];
+
+/**
+ * Canonical card data for reviewed project-management products that appear on
+ * alternatives pages but are not part of the ranked TOP_PICKS roundup.
+ * Does not change roundup ranking or TOP_PICKS order.
+ */
+export const PROJECT_MANAGEMENT_REGISTRY_SUPPLEMENT: BestProjectManagementPick[] = [
+  {
+    slug: "goodday",
+    name: "GoodDay",
+    badge: "Structured project workflows",
+    description:
+      "Nested projects, tasks, dependencies, and custom workflows for teams that want a project system instead of a database they have to design.",
+    rating: "4.4",
+    startingPrice: "Free for a small team",
+    hasFreeTrial: false,
+    hasFreePlan: true,
+    hasIntegrations: true,
+    visitUrl: "https://www.goodday.work/",
+    logoSrc: LOGOS.goodday,
+    compareSlugs: ["goodday-vs-notion"],
+    alternativesSlug: null,
+    comparisonTableBestFor: "Structured projects and workflows",
+    editorialParagraph:
+      "GoodDay is built around projects and tasks. Folders can nest, work items carry assignees, due dates, and dependencies, and Action Required names the person who owns the next step. List, board, table, calendar, and timeline views are part of the workspace. Gantt charts, time tracking, and automations start on Professional. Workload and resource planning start on Business. That structure is the reason to switch when Notion is being used to run delivery. Notion is still the better fit when the workspace is a wiki, linked databases, and the company handbook. GoodDay can keep documents on a project. It does not replace that knowledge base. New accounts include a guided introduction and an introductory tutorial. That covers onboarding, not a full product test.",
+    pros: [
+      "Nested projects, dependencies, and a named next owner",
+      "Custom statuses and workflows in the core workspace",
+      "Free plan for a small team",
+      "Gantt charts, timesheets, and project time reports on Professional",
+      "Workload and resource views on Business",
+    ],
+    cons: [
+      "No separate timed trial. Paid features start when you upgrade from Free",
+      "Gantt, time tracking, automations, custom fields, and recurring items are not on Free",
+      "Documents live on projects and do not replace a wiki or a custom database",
+      "The Free card says 1–10 users while the plan table lists a 15-seat maximum",
+    ],
+    pricingSummary:
+      "Checked December 10, 2026 on GoodDay's pricing page. Free is labeled for 1–10 users, and the plan comparison lists a 15-seat maximum with 1 GB of storage. Professional is $6 per user per month billed monthly, or $4 billed annually, for up to 250 members. Business is $10 or $7, for up to 350 members. Enterprise is a quote. A separate small-team annual offer is Professional at $299 per year for 10 users or $399 for 15, and Business at $499 for 10 or $599 for 15. There is no timed trial. You start on Free and upgrade in the product. Time tracking and Gantt charts are on Professional. Workload, the customer portal, and AI chat and agents are on Business.",
   },
 ];
 

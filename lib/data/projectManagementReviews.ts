@@ -1178,6 +1178,260 @@ const reviews: Record<string, ProjectManagementReviewData> = {
       { label: "CRM software hub", href: "/crm" },
     ],
   },
+  ganttpro: {
+    toolName: "GanttPRO",
+    category: "Project management",
+    categoryHref: "/project-management",
+    rating: "4.3",
+    startingPrice: "From $8/user/mo",
+    bestFor: "teams that schedule projects on a Gantt chart and need dependencies, milestones, and a timeline they can adjust",
+    visitUrl: "https://ganttpro.com/",
+    logoSrc: "/Logos/ganttpro.jpeg",
+    quickVerdict:
+      "GanttPRO is project-scheduling software built around an interactive Gantt chart. It fits businesses that plan phases, dependent work, and deadlines, and it is a weak fit for a simple task board, a company wiki, or day-to-day technician dispatch.",
+    quickVerdictParagraphs: [
+      "GanttPRO organizes a project as a timeline. Tasks have durations, start and end dates, and a place in a hierarchy of summary tasks and subtasks. Milestones mark the points the schedule has to hit. Dragging a bar changes the plan, and four dependency types, plus lag and lead, keep the sequence intact. With auto scheduling on, a change to one task moves the tasks that depend on it. Critical path, float, and baselines are included on Core, so a team can see which work can slip and which work moves the finish date.",
+      "The higher plans are where cost and capacity show up. Advanced adds the calendar view, custom fields, overdue tasks, calendar exceptions, and saved project templates. Business adds workload, portfolios, reports, resource calendars, budget planning, and time tracking. Enterprise is an annual plan for five or more people and adds SAML single sign-on, custom roles, an audit log, product training, and onboarding help. There is no permanently free subscription. A 14-day trial includes the premium features and does not ask for a credit card.",
+      "That makes GanttPRO a planning tool for project work, not a general office suite. A contractor can schedule rough-in before drywall, watch the critical path, and, on Business, compare estimated hours and cost with what was logged. A shop that mostly dispatches same-day service calls will get more from field service software. A team that lives in documents and databases will get more from Notion. A team that wants one board and almost no schedule logic will get more from Trello.",
+    ],
+    ratingBreakdown: [
+      {
+        category: "Features",
+        score: "4.5",
+        explanation:
+          "Core includes the Gantt chart, board, list, and dashboard, plus dependencies, auto scheduling, critical path, baselines, milestones, and a project calendar. Workload, portfolios, budget, and time tracking start on Business. The scheduling depth is the reason to choose it. The gating is the reason to read the plan before you buy.",
+      },
+      {
+        category: "Pricing",
+        score: "4.0",
+        explanation:
+          "Pricing is per user. Annual Core starts at $8 per user per month for a team under 20, and $7 at 20 people. Monthly billing starts at five seats, at $9 for Core. There is a 14-day trial and no free plan. Budget, workload, and time tracking require Business.",
+      },
+      {
+        category: "Ease of Use",
+        score: "4.2",
+        explanation:
+          "The chart is the workspace: drag a bar, link tasks, and import an Excel or Microsoft Project file to avoid a blank plan. Dependency rules, working calendars, and resource rates still take setup. A simple board is faster to start. A desktop enterprise scheduler is heavier.",
+      },
+      {
+        category: "Integrations",
+        score: "4.2",
+        explanation:
+          "Slack, Microsoft Teams, Google Drive, OneDrive, Google Calendar, Outlook Calendar, and the API are on every plan. Jira Cloud sync starts on Business. MCP is on every plan, and the account owner chooses whether an assistant can only read the plan or also change it.",
+      },
+    ],
+    pros: [
+      "Interactive Gantt chart with summary tasks, milestones, and drag-and-drop scheduling on every paid plan",
+      "Finish-to-start, start-to-start, finish-to-finish, and start-to-finish dependencies, with lag and lead, and auto scheduling that moves the connected tasks",
+      "Critical path, float, and baselines on Core, so schedule risk is visible before you pay for Business",
+      "Unlimited virtual resources for people, equipment, or materials that do not need a GanttPRO login",
+      "Business adds workload, portfolios, project budgets, and time tracking with a timer or a manual entry",
+      "Excel and Microsoft Project import, private share links, and MCP access for Claude, ChatGPT, Cursor, and other assistants that support it",
+    ],
+    cons: [
+      "No permanently free project subscription. After the 14-day trial, every person with a login is a paid seat",
+      "Monthly plans are sold in steps of five seats. A solo user buys an annual plan",
+      "Calendar view, custom fields, overdue tasks, bulk edits, and saved templates start on Advanced",
+      "Workload, portfolios, reports, resource calendars, budget planning, and time tracking start on Business",
+      "Enterprise, including SAML, custom roles, the audit log, and onboarding help, requires five or more users on an annual plan",
+      "Project budgets and logged time do not replace accounting, payroll, invoicing, or field dispatch",
+    ],
+    bestForEditorial:
+      "GanttPRO fits project managers and small or midsize businesses that run work in phases. Construction companies, general contractors, specialty trades, engineering and architecture firms, manufacturers, consultancies, agencies, IT teams, and event planners can use one chart for the sequence, the milestones, and the finish date. It is especially useful when several projects are open at once and a delay in one task should move the tasks behind it. Core is enough when the job is the schedule itself. Advanced is the step up when the team needs custom fields, a calendar, and reusable templates. Business is the plan when the same workspace has to show workload, a portfolio, a project budget, or logged time. Teams of 20 or more pay a lower per-user rate on annual billing.",
+    whoShouldAvoid:
+      "Choose Trello when the work is a board of cards and a formal schedule would get in the way. Choose Notion when the workspace is a wiki, a handbook, and flexible databases. Choose Asana, ClickUp, Monday, or GoodDay when you want a broader task system and a Gantt or timeline is only one of several views. Choose field service software when the business is same-day calls, technician dispatch, and recurring appointments. Choose accounting or construction job-cost software when you need a general ledger, payables, progress billing, retainage, or certified payroll. GanttPRO can estimate and track project cost. It does not close the books.",
+    pricingSummary:
+      "GanttPRO charges per user on Core, Advanced, Business, and Enterprise. A 14-day trial includes the premium features, does not require a credit card, and keeps the work if you subscribe. There is no free plan. For teams under 20 people, annual billing is $8 per user per month on Core, $12 on Advanced, and $19 on Business. At 20 people those annual rates are $7, $10, and $17. Month-to-month billing is $9, $15, and $24, sold in steps of five seats, including at 20 people. A single seat is available on an annual Core, Advanced, or Business plan. The annual control is labeled as 20% less than monthly billing. The listed rates above are the prices to use.",
+    pricingTiers:
+      "Core covers the schedule: Gantt, board, list, and dashboard views, auto scheduling, dependencies, critical path, baselines, milestones, deadlines, a project calendar, task history, comments and attachments, unlimited virtual resources, import and export, a private share link, and the mobile apps. Storage is 1 GB per user. Advanced adds the calendar view, overdue tasks, custom fields, saved filters, bulk change, cascade sorting, calendar exceptions, and custom project templates. Business adds portfolio view, workload view, reports, resource calendars, resource types, budget planning, estimation, and time tracking on the web and in the mobile apps. It also adds project rights for limited members, who see their own tasks, and commenters, who can view and comment. Enterprise includes Business and adds SAML single sign-on, custom roles, an audit log, resource conversion, product training, a customer success manager, onboarding assistance, higher API limits, and unlimited storage. Enterprise is an annual subscription for five or more people, with extra seats in steps of five. Under 20 people the listed Enterprise rate is $35 per user per month. At 20 people the listed rate is $30. The card also shows a limited offer under that listed rate. Budget with the listed rate. Teams of 40 or more may qualify for a custom price. Cancel in billing before the renewal date and the next charge does not run. The current term is not refunded. Nonprofit, education, and eligible startup accounts can apply for 50% off an annual plan. Those discounts are separate from the listed rates.",
+    costVsCompetitors:
+      "A solo project manager on annual Core pays $8 per month, or $96 for the year. Five people on annual Core pay $40 per month ($480 a year). The same five on annual Business pay $95 per month ($1,140 a year), or $120 per month if they stay month to month. Ten people on annual Business pay $190 per month ($2,280 a year). Twenty people fall into the lower annual rates: Core is $140 per month ($1,680 a year) and Business is $340 per month ($4,080 a year). Five people on annual Enterprise at the $35 rate pay $175 per month, or $2,100 for the year, which is the cost of SAML, custom roles, and onboarding help. Asana, ClickUp, Monday, Notion, and Trello publish free tiers that GanttPRO does not. GoodDay's free plan covers a small team and puts its Gantt chart on a paid plan. Smartsheet is the closer comparison when the team thinks in rows and wants a Gantt on top of a sheet. GanttPRO is the closer comparison when the chart, the dependencies, and the critical path are the product.",
+    features: [],
+    keyFeatures: [
+      {
+        name: "Gantt chart and work breakdown",
+        description:
+          "The chart is the plan. Tasks have durations and dates, sit under summary tasks, and roll up into a work breakdown. Milestones mark inspections, handoffs, and other dates the project has to hit. Dragging a bar reschedules the work. Board, list, and dashboard views are on Core. The calendar view starts on Advanced. Portfolio and workload views start on Business.",
+      },
+      {
+        name: "Dependencies and auto scheduling",
+        description:
+          "Link tasks finish-to-start, start-to-start, finish-to-finish, or start-to-finish, and set lag or lead in the project's duration step. A positive lag holds the next task. A negative lead lets it overlap. Auto scheduling recalculates the connected dates when a duration or a link changes. On a build, electrical rough-in can finish before drywall starts. If rough-in slips, the drywall bar moves with it. The chart updates the sequence. Someone still has to decide whether the crew, the inspection, or the material date can actually move.",
+      },
+      {
+        name: "Critical path, float, and baselines",
+        description:
+          "Critical path highlights the tasks that move the project finish date. A delayed task off that path can miss its own date without moving the end of the job. Total float is how long a task can slip before the project finish moves. Free float is how long it can slip before the next dependent task moves. Tasks with no total float are the critical path. A baseline saves the plan so later changes can be compared with the schedule you started from. Critical path, float, and baselines are on Core. Overdue-task tracking starts on Advanced. An overdue task and a critical task are different problems.",
+      },
+      {
+        name: "Calendars and virtual resources",
+        description:
+          "The project calendar sets working days and hours so the schedule skips nonworking time. Calendar exceptions, such as holidays, start on Advanced. Resource calendars start on Business. A virtual resource is a person, crew, vehicle, or material that you can assign and include in a budget calculation. Virtual resources do not get a login, and every plan includes an unlimited number of them. They are not free user accounts. Resource conversion, which keeps a person's assignments when you remove their login, is an Enterprise feature.",
+      },
+      {
+        name: "Workload, budget, and time tracking",
+        description:
+          "Business is the plan for capacity and cost. Workload shows how assignments stack up across tasks so a manager can see an overallocation. Budget planning can calculate an estimated cost from duration, resource type, and rate, or you can enter budget and actual cost on a task yourself. Time tracking accepts a timer or a manual entry with a date and a comment, on the web and in the mobile apps. Logged time can feed actual cost when automatic budget calculation is on. This is project cost visibility. It is not a general ledger, accounts payable, progress billing, retainage, or payroll.",
+      },
+      {
+        name: "Portfolios, sharing, and templates",
+        description:
+          "Business portfolios and reports show status across projects without opening each chart. A private link can share a project or a board in a live or a static form. Saved custom templates start on Advanced, which is the practical way to reuse a construction phase list or an agency campaign outline. Comments, attachments, notifications, and the Communication Hub are on every plan.",
+      },
+      {
+        name: "AI planning and MCP",
+        description:
+          "Every plan includes the AI Gantt chart maker, the AI project planner, and an AI agent that can build a plan from a description, a file, or a voice message. The owner can turn the agent off for the team, and passwords, keys, and card numbers are stripped before a message is sent. Treat the result as a first draft. MCP is also on every plan. Claude, ChatGPT, Cursor, and other assistants that support MCP sign in with the GanttPRO account. No API key is required. The owner chooses read and write access for tasks, projects, comments, attachments, time tracking, and related areas. An assistant cannot do more than that switch, or more than the person's own plan and permissions, allows. Changes it makes show up in project history. Disconnecting removes access immediately. ChatGPT workspaces on their own Business or Enterprise plans may need an admin to allow a custom MCP server first.",
+      },
+      {
+        name: "Import, export, and Jira",
+        description:
+          "Import a plan from Excel (.xlsx or .csv) or Microsoft Project (.mpp). Export a project to PDF, PNG, XML, or Excel, and a portfolio to PDF, PNG, or Excel. Import and export are on every plan. A file transfer does not guarantee that every dependency, resource, and custom field arrives unchanged, so check the chart after an import. Jira Cloud is a two-way connection on Business and Enterprise. Issues import as tasks, Jira users arrive as virtual resources, and names, assignees, status, priority, and linked dependencies can sync. Deleting an issue on one side deletes it on the other. Jira Software Server is not supported.",
+      },
+    ],
+    integrations: [
+      "Slack",
+      "Microsoft Teams",
+      "Google Drive",
+      "OneDrive",
+      "Google Calendar",
+      "Outlook Calendar",
+      "Jira Cloud (Business and Enterprise)",
+      "GanttPRO API",
+      "MCP for Claude, ChatGPT, Cursor, and other compatible assistants",
+      "Excel and CSV import",
+      "Microsoft Project (.mpp) import",
+    ],
+    integrationsIntro:
+      "Slack, Microsoft Teams, Google Drive, OneDrive, Google Calendar, and Outlook Calendar are on every plan, along with the API and two-factor authentication. Use the drives for files and the calendars to keep dates in view beside the chart. Jira Cloud sync, including issue import and two-way updates, starts on Business. MCP is separate from the API: an assistant connects by sign-in, and the account owner decides whether it can change the plan. iOS and Android apps are on every plan. The mobile apps cover new tasks, notifications, and comments. Time tracking in the mobile app is part of Business. The phone is not a full replacement for building a large chart on the desktop.",
+    contractorUse: [
+      "Construction and general contracting: build the phase list, link rough-in, inspections, and finishes, and use the critical path to see which slip moves the completion date. A baseline shows how far the live schedule has moved from the plan you sold.",
+      "Landscaping: schedule demolition, deliveries, grading, and planting as a sequence, and assign crews or equipment as virtual resources. Business workload is what shows a crew booked on two jobs the same week.",
+      "Electrical and plumbing: plan multi-day installs around other trades. Finish-to-start links keep trim and fixtures behind the work they depend on. Core can run that sequence. Business is what adds hours and project cost.",
+      "Consulting, agencies, and other professional services: map deliverables and milestones, then use Business time logs when the project budget depends on hours. The log is project time, not payroll or an invoice.",
+      "Several jobs at once: a Business portfolio is the cross-project view. Virtual resources can stand in for a subcontractor or a piece of equipment without buying them a seat.",
+      "Same-day service calls, route dispatch, and recurring customer appointments are a different job. Field service software is the better system for that work. GanttPRO is the system for projects with a real sequence and a finish date.",
+    ],
+    alternatives: [
+      {
+        name: "Smartsheet",
+        href: getProjectManagementReviewUrl("smartsheet"),
+        description: "A sheet is the system of record, with a Gantt view on top. The better fit when the team already plans in rows, columns, and formulas.",
+        logoSrc: "/Logos/smartsheet.jpeg",
+      },
+      {
+        name: "Asana",
+        href: getProjectManagementReviewUrl("asana"),
+        description: "Projects, tasks, and a timeline inside a broader collaboration tool. Easier as an all-purpose task system, with less of GanttPRO's scheduling machinery on the entry plan.",
+        logoSrc: "/Logos/asuna.jpeg",
+      },
+      {
+        name: "ClickUp",
+        href: getProjectManagementReviewUrl("clickup"),
+        description: "A wide workspace for tasks, docs, and dashboards. Choose it when the schedule is one part of a larger system you expect to configure.",
+        logoSrc: "/Logos/clickup.jpeg",
+      },
+      {
+        name: "GoodDay",
+        href: getProjectManagementReviewUrl("goodday"),
+        description: "Nested projects, workflows, and a free plan for a small team. Its Gantt chart, time tracking, and workload sit on paid plans, in a broader work-management product.",
+        logoSrc: "/Logos/goodday.jpeg",
+      },
+      {
+        name: "Wrike",
+        href: getProjectManagementReviewUrl("wrike"),
+        description: "Portfolio and dependency management aimed at larger, more formal project teams.",
+        logoSrc: "/Logos/wrike.png",
+      },
+      {
+        name: "Trello",
+        href: getProjectManagementReviewUrl("trello"),
+        description: "Boards and cards for straightforward task tracking, without a dependency-driven schedule.",
+        logoSrc: "/Logos/trello.png",
+      },
+      {
+        name: "Notion",
+        href: getProjectManagementReviewUrl("notion"),
+        description: "Docs, wikis, and databases first. A better home for the handbook than for a critical-path schedule.",
+        logoSrc: "/Logos/notion.png",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is GanttPRO?",
+        a: "GanttPRO is online project management software centered on a Gantt chart. Teams use it to schedule tasks, link dependent work, mark milestones, and follow a project through to its finish date. Workload, portfolios, budgets, and time tracking are part of the Business plan.",
+      },
+      {
+        q: "How much does GanttPRO cost?",
+        a: "Annual billing for a team under 20 people is $8 per user per month on Core, $12 on Advanced, and $19 on Business. At 20 people those annual rates are $7, $10, and $17. Month-to-month prices are $9, $15, and $24, in steps of five seats. One person can buy Core, Advanced, or Business annually. Enterprise is annual, for five or more people, at a listed $35 per user per month under 20 people and $30 at 20 people. A limited offer on the Enterprise card is lower than that listed rate.",
+      },
+      {
+        q: "Is GanttPRO free?",
+        a: "No. There is no permanently free project subscription. New accounts get a 14-day trial of the premium features, with no credit card required. Work from the trial remains if you buy a plan. A free chart generator or an AI demo is not the paid workspace.",
+      },
+      {
+        q: "What is the difference between GanttPRO Core and Business?",
+        a: "Core is the schedule: the Gantt chart, dependencies, auto scheduling, critical path, baselines, milestones, and a project calendar. Business adds workload, portfolios, reports, resource calendars, budget planning, and time tracking. Advanced sits between them and adds the calendar view, custom fields, overdue tasks, and saved templates. A team that only needs the chart can stay on Core. A team that needs hours, cost, or a cross-project view needs Business.",
+      },
+      {
+        q: "Does GanttPRO support task dependencies and automatic rescheduling?",
+        a: "Yes. Tasks can be linked finish-to-start, start-to-start, finish-to-finish, or start-to-finish, with lag or lead. Auto scheduling moves the connected tasks when a date or a duration changes. On a job site, that is how a late rough-in pushes the drywall that depends on it.",
+      },
+      {
+        q: "Does GanttPRO have a critical path and project baselines?",
+        a: "Yes, on every plan, including Core. The critical path is the chain of tasks that can move the project finish date. Float shows how much a task can slip before that happens. A baseline stores the original schedule so you can see later changes against it. An overdue task is not automatically a critical task.",
+      },
+      {
+        q: "Does GanttPRO include time tracking and project budgeting?",
+        a: "Both start on Business. Time can be logged with a timer or entered manually, including in the mobile apps, and logged time can feed actual cost. Budgets can be calculated from resource rates and durations or entered on the task. That is project cost tracking, not accounting, invoicing, or payroll.",
+      },
+      {
+        q: "What are virtual resources in GanttPRO?",
+        a: "A virtual resource is a person, company, vehicle, or material you assign to work without giving them a GanttPRO login. Every plan includes an unlimited number. They can be used in budget calculations. They are not extra free users.",
+      },
+      {
+        q: "Does GanttPRO offer AI project planning and an MCP server?",
+        a: "Yes, on every plan. The AI tools can draft a plan from a description, a file, or a voice message, and the account owner can turn the agent off. MCP lets Claude, ChatGPT, Cursor, and other compatible assistants read the workspace after you sign in. Writing changes, including schedule edits and time entries, happens only if the owner has allowed it. The assistant follows the same plan limits and project permissions as the person who connected it.",
+      },
+      {
+        q: "Can GanttPRO import Microsoft Project files and connect to Jira?",
+        a: "Yes for Microsoft Project. .mpp, Excel, and CSV imports are on every plan, as are PDF, PNG, XML, and Excel exports. Check dependencies and assignments after an import. Jira Cloud sync is on Business and Enterprise. Jira Software Server is not supported. Jira users come in as virtual resources, and deleting an issue on one side deletes it on the other.",
+      },
+      {
+        q: "Is GanttPRO a good fit for construction and small businesses?",
+        a: "It fits construction and other small businesses that run phased projects and need a real schedule. Core can carry the sequence, the milestones, and the critical path. Business is the plan if you also need crew workload, logged hours, or a project budget. It is a poor fit for same-day dispatch, and it does not replace construction accounting. A five-person company that can work on an annual Core plan pays $40 per month.",
+      },
+      {
+        q: "Is GanttPRO worth it?",
+        a: "It is worth it when the buying reason is the chart: dependencies, auto scheduling, a critical path, and a baseline, starting at $8 per user per month on an annual Core plan for a team under 20. It is a weaker buy when you need a free task list, a wiki, or field dispatch. Price Business, not Core, if workload, portfolios, budgets, or time tracking are part of the decision. At 20 people, annual Business is $17 per user per month, or $340 per month for the team.",
+      },
+    ],
+    methodology: PROJECT_MANAGEMENT_METHODOLOGY,
+    compareLinks: [
+      { label: "Asana vs ClickUp", href: getProjectManagementCompareUrl("asana-vs-clickup") },
+      { label: "Monday vs Wrike", href: getProjectManagementCompareUrl("monday-vs-wrike") },
+      { label: "GoodDay vs Notion", href: getProjectManagementCompareUrl("goodday-vs-notion") },
+    ],
+    compareSectionTitle: "Compare GanttPRO with other project management software",
+    bestPayrollSoftwareHref: BEST_PROJECT_MANAGEMENT_HREF,
+    compareHubHref: PROJECT_MANAGEMENT_COMPARE_HUB,
+    compareHubLabel: "Compare project management software",
+    bestRoundupLabel: "Best project management software (2026) — full roundup",
+    bestForSectionTitle: "Best project management software for different use cases",
+    bestForSectionSub: "Find project management tools by scenario.",
+    scenarioLinks: PROJECT_MANAGEMENT_SCENARIO_LINKS,
+    guideHubHref: PROJECT_MANAGEMENT_GUIDES_HUB,
+    guideHubLabel: "Project management guides",
+    relatedReading: [
+      { label: "Project management for construction and contractors", href: "/project-management/guides/project-management-for-construction-and-contractors" },
+      { label: "Best project management software for electricians", href: getProjectManagementBestForUrl("electricians") },
+      { label: "Best project management software for plumbing", href: getProjectManagementBestForUrl("plumbing") },
+      { label: "Best project management software for landscaping", href: getProjectManagementBestForUrl("landscaping") },
+      { label: "Field service software", href: "/field-service" },
+      { label: "Scheduling software vs field service software", href: "/scheduling/guides/scheduling-software-vs-field-service-software" },
+      { label: "Time tracking software hub", href: "/time-tracking" },
+    ],
+  },
 };
 
 export function getProjectManagementReviewBySlug(slug: string): ProjectManagementReviewData | null {

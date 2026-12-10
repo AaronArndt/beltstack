@@ -1,4 +1,4 @@
-import { getProjectManagementReviewUrl, getProjectManagementCompareUrl, getProjectManagementBestForUrl } from "@/lib/routes";
+import { getProjectManagementReviewUrl, getProjectManagementCompareUrl, getProjectManagementBestForUrl, getProjectManagementAlternativeUrl } from "@/lib/routes";
 import type { ComparisonTemplateProps } from "@/components/comparisons/ComparisonTemplate";
 
 export function getProjectManagementCompareUrlFromSlug(slug: string): string {
@@ -56,6 +56,16 @@ const P = {
     bestForSummary: "Docs and databases that can double as project boards.",
     rating: "4.4",
     startingPrice: "Free tier",
+  },
+  goodday: {
+    name: "GoodDay",
+    slug: "goodday",
+    reviewHref: getProjectManagementReviewUrl("goodday"),
+    logoSrc: "/Logos/goodday.jpeg",
+    visitUrl: "https://www.goodday.work/",
+    bestForSummary: "Structured projects, workflows, and later time or workload tracking.",
+    rating: "4.4",
+    startingPrice: "Free for a small team",
   },
   wrike: {
     name: "Wrike",
@@ -457,6 +467,166 @@ const comparisonEntries: [string, ComparisonTemplateProps][] = [
     ],
     relevantTradeLinks: RELEVANT_LINKS,
     heroCallouts: [],
+  }),
+
+  buildComparison("goodday-vs-notion", "goodday", "notion", {
+    summaryParagraph:
+      "GoodDay is a structured work-management system for projects, tasks, workflows, and later time or workload tracking. Notion is a connected workspace for documents, wikis, and databases that can also track projects.",
+    quickRecommendationA:
+      "Choose GoodDay if the team needs nested projects, dependencies, a named next owner, and a path to timesheets or workload views.",
+    quickRecommendationB:
+      "Choose Notion if the team needs a wiki, flexible databases, and project tracking built from the same pages.",
+    quickVerdictParagraphs: [
+      "GoodDay starts from projects and tasks. Folders and projects can nest, tasks carry assignees, due dates, and dependencies, and Action Required names the person who owns the next step. List, board, table, calendar, timeline, document, and whiteboard views are part of the product. Gantt charts, time tracking, and automations are on Professional. Workload and resource planning, plus AI chat and agents, are on Business.",
+      "Notion starts from pages and databases. A database can be a table, list, board, gallery, calendar, or timeline, and each row is its own page, so a task, a meeting note, and a procedure can live in one workspace. The pricing page lists databases with subtasks, dependencies, and custom properties. Plus adds custom forms, charts, and database automations. Business is where Notion includes its agent, meeting notes, and a monthly AI credit allowance.",
+      "A service business that lives in deadlines, handoffs, and timesheets will get further in GoodDay before it has to invent a system. A business whose main asset is the wiki, the SOP library, and a custom database will get further in Notion. Many teams keep both: Notion for the knowledge base, GoodDay for delivery. Neither product is a field-service suite or a construction accounting system.",
+    ],
+    researchNote:
+      "Pricing and plan gates were checked on December 10, 2026 against goodday.work/pricing, goodday.work/features, goodday.work/integrations, notion.com/pricing, notion.com/help/guides/using-database-views, and notion.com/integrations. Scores in the ratings table are the published BeltStack review ratings, not a timed setup test. The GoodDay review describes a guided introduction and an introductory tutorial on new accounts; that note is limited to onboarding, not a full product test.",
+    decisionGuideAHeading: "Choose GoodDay if",
+    decisionGuideBHeading: "Choose Notion if",
+    decisionGuideA: [
+      "You want projects, nested folders, and tasks as the structure of the workspace.",
+      "You need dependencies, custom statuses, and a named next owner on each item.",
+      "You expect to add Gantt planning and time tracking on Professional, or workload views on Business.",
+      "Managers want portfolio, tasks-by-user, and progress views that ship with the product.",
+      "A small team can start on the free plan and pay when it needs time reports or a Gantt chart.",
+    ],
+    decisionGuideB: [
+      "Company knowledge, wikis, and SOPs are the center of the workspace.",
+      "You want to design your own databases, relations, and views instead of adopting a fixed project tree.",
+      "Meeting notes, specs, and the task list should be the same kind of page.",
+      "You want Notion's writing tools, agent, and meeting notes, which are packaged on Business.",
+      "You are willing to configure filters, templates, and automations before the tracker feels finished.",
+    ],
+    decisionGuideNeither: [
+      "You need dispatch, estimates, and invoicing for technicians in the field. These products track office and project work.",
+      "You need construction job costing or payroll in the same system. GoodDay's finance tools are a module, and invoices are listed on Enterprise. Notion does not publish a job-costing product.",
+      "You want one simple board and will not maintain custom workflows or a wiki. A lighter board such as Trello is the closer fit.",
+    ],
+    heroCallouts: [
+      { label: "Project execution", winner: "A", reason: "Nested projects, dependencies, and a next owner are built in." },
+      { label: "Knowledge base", winner: "B", reason: "Pages, wikis, and databases are the workspace." },
+      { label: "Time and workload", winner: "A", reason: "Timesheets are on Professional. Workload is on Business." },
+    ],
+    sidebarWinners: [
+      { label: "Winner for structured delivery", winner: "A" },
+      { label: "Winner for documentation", winner: "B" },
+      { label: "Winner for time and resources", winner: "A" },
+      { label: "Winner for custom databases", winner: "B" },
+    ],
+    ratingsComparison: [
+      { category: "Features", productA: "4.5", productB: "4.4" },
+      { category: "Pricing", productA: "4.5", productB: "4.5" },
+      { category: "Ease of Use", productA: "4.2", productB: "4.3" },
+      { category: "Integrations", productA: "4.3", productB: "4.4" },
+    ],
+    featureComparisonSub: "Plan names are the ones published on each vendor's pricing page in December 2026.",
+    featureComparison: [
+      { feature: "Projects and tasks", productA: "Folders, projects, tasks, subtasks, checklists, multiple assignees, and due dates", productB: "Database items that are also pages, with subtasks as a database feature", supportA: "supported", supportB: "supported", stronger: "A" },
+      { feature: "Dependencies", productA: "Task and project dependencies, including auto-scheduling related tasks", productB: "Database dependencies that can shift dates when a blocking item moves", supportA: "supported", supportB: "supported", stronger: "A" },
+      { feature: "Custom workflows", productA: "Custom statuses and workflows. Custom fields, task types, and story points start on Professional", productB: "Status, select, and other properties you add to a database", supportA: "supported", supportB: "partial" },
+      { feature: "Recurring work", productA: "Recurring tasks and events on Professional", productB: "Recurring templates you build; not a named recurring-task module on the pricing page", supportA: "supported", supportB: "partial", stronger: "A" },
+      { feature: "List, board, table, calendar", productA: "List, board, table, and calendar views", productB: "List, board, table, and calendar database layouts", supportA: "supported", supportB: "supported" },
+      { feature: "Timeline and Gantt", productA: "Timeline on the core views. Gantt is listed on Professional", productB: "Timeline is a database layout. No separate Gantt or resource chart on the pricing page", supportA: "supported", supportB: "partial", stronger: "A" },
+      { feature: "Portfolio and cross-project views", productA: "Portfolio, tasks-by-user, what's done, and My Work are documented views", productB: "A projects database you design, filter, and link yourself", supportA: "supported", supportB: "partial", stronger: "A" },
+      { feature: "Workload and resources", productA: "Workload and resource management on Business", productB: "No workload or capacity module on the pricing page", supportA: "supported", supportB: "none", stronger: "A" },
+      { feature: "Time tracking", productA: "Timer, daily and weekly timesheets, and project time reports on Professional", productB: "No native time tracking on the pricing page. Time has to come from another tool", supportA: "supported", supportB: "none", stronger: "A" },
+      { feature: "Documents and wikis", productA: "Documents, notes, and a document view inside the project tree", productB: "Nested pages, wikis, and rich blocks are the product", supportA: "partial", supportB: "supported", stronger: "B" },
+      { feature: "Databases", productA: "Custom fields on Professional. This is not a relational database you design from scratch", productB: "Databases with properties, filters, relations, and multiple views of the same data", supportA: "partial", supportB: "supported", stronger: "B" },
+      { feature: "Forms", productA: "Request forms on Business", productB: "Basic forms on the lower plans. Custom forms on Plus", supportA: "supported", supportB: "supported" },
+      { feature: "Automations", productA: "Unlimited automations listed on Professional", productB: "Database automations are grouped with Plus on the plan table. Buttons exist on lower plans", supportA: "supported", supportB: "supported" },
+      { feature: "AI", productA: "AI chat and agents listed on Business", productB: "AI trial on Free and Plus. Business includes Agent, custom agents, notetaker, and monthly credits", supportA: "partial", supportB: "supported", stronger: "B" },
+      { feature: "External access", productA: "Customer portal and free customer accounts are listed with the Business CRM tools", productB: "Guests are free and can open only the pages they are invited to", supportA: "partial", supportB: "supported", stronger: "B" },
+      { feature: "Security admin", productA: "Google and Apple sign-on on the lower plans. 2FA on Business. SAML, custom roles, and encryption at rest on Enterprise", productB: "SAML SSO on Business. SCIM, audit log, and advanced security on Enterprise", supportA: "partial", supportB: "partial" },
+      { feature: "Mobile and desktop", productA: "iOS, Android, Windows, Mac, and Linux apps are documented", productB: "Web app plus mobile apps for pages and databases. Offline page download is described on the pricing page", supportA: "supported", supportB: "supported" },
+    ],
+    pricingComparison:
+      "GoodDay's free plan covers a small team. Professional is $6 per user per month billed monthly or $4 billed annually. Notion's pricing page lists Plus at $10 per seat per month and Business at $20.",
+    pricingComparisonParagraphs: [
+      "On December 10, 2026, GoodDay's pricing page lists Free, Professional, Business, and Enterprise. The Free card is labeled for 1–10 users. The plan comparison on the same page lists a maximum of 15 seats and 1 GB of storage on Free. Professional is $6 per user per month billed monthly, or $4 billed annually, for up to 250 members, and the annual toggle is labeled as a 30% savings. Business is $10 or $7 on that same monthly and annual split, for up to 350 members. Enterprise is a quote, starting from the card's 25-user range, with unlimited members. A separate small-team annual offer is Professional at $299 per year for 10 users or $399 for 15, and Business at $499 for 10 or $599 for 15. Confirm which free-seat cap checkout enforces before you treat 10 and 15 as the same limit.",
+      "Notion's pricing page lists Free at $0 per seat per month for individuals, Plus at $10 per seat per month, and Business at $20 per seat per month. Enterprise is custom. The page retrieved that day did not print a second annual dollar amount, so the examples below use those published per-seat figures. Members are billed. The FAQ says guests are free and can see only the pages they are invited to. Free workspaces can add only a limited number of blocks before an upgrade, and file uploads on Free are listed up to 5 MB with 512 MB of file storage. Plus raises file uploads and adds custom forms, charts, and the collaborative blocks called out on the plan. Business adds the agent, custom agents, meeting notes, SAML SSO, and 1,500 standard plus 500 select AI credits per seat each month. Extra credits can be purchased.",
+      "A solo owner can stay on either free plan. A five-person team can stay on GoodDay Free if it fits inside the published seat cap, at $0. The same five people on Notion Plus are $50 per month at the published $10 seat price, or $100 on Business. Ten people are still inside GoodDay's 15-seat table cap, so Free can remain $0. GoodDay Professional for those ten is $60 per month billed monthly or $40 per month billed annually at the standard rates, or $299 per year on the small-team Professional offer. Notion Plus for ten is $100 per month, and Business is $200. Twenty-five people are past GoodDay's free cap and past the 15-user small-team package. GoodDay Professional is $150 per month billed monthly or $100 per month billed annually. Business, if you need workload, the portal, or AI, is $250 or $175. Notion Plus for twenty-five is $250 per month, and Business is $500. These are list prices before tax, with every person counted as a member.",
+      "The cheaper seat is not the same product. GoodDay Free is the price of structured projects without Gantt, time tracking, custom fields, or automations. Professional is the price of timesheets and a Gantt chart. Business is the price of workload, the customer portal, and AI. Notion Plus is the price of a team workspace for docs and databases, not a timesheet. A team that needs logged time in Notion has to add another tool. That extra subscription is not included in the Notion figures above.",
+    ],
+    prosConsA: {
+      pros: [
+        "Projects, dependencies, and custom workflows are the default structure",
+        "Free plan for a small team, with a low per-user Professional price once you need time tracking",
+        "Gantt, timesheets, and workload views exist as named modules",
+        "Portfolio and tasks-by-user views are built for managers watching several jobs",
+        "iOS, Android, and desktop apps are documented on every tier that includes the core product",
+      ],
+      cons: [
+        "Gantt, time tracking, automations, custom fields, and recurring items start on Professional",
+        "Workload, the customer portal, finance, and AI start on Business",
+        "Documents are a project view, not a company wiki you can reshape into any database",
+        "The free card says 1–10 users while the comparison table lists 15 seats",
+        "SAML, custom roles, and encryption at rest are Enterprise",
+      ],
+    },
+    prosConsB: {
+      pros: [
+        "Pages, wikis, and databases in one workspace",
+        "Timeline, board, calendar, and table are layouts of the same database",
+        "Subtasks and dependencies are listed with the database features",
+        "Guests can be invited to specific pages without a member seat",
+        "Business includes an agent, meeting notes, and a monthly AI credit allowance",
+      ],
+      cons: [
+        "A useful project system has to be configured from databases and templates",
+        "No native time tracking or workload module on the pricing page",
+        "A timeline view is not a Gantt chart with resource allocation",
+        "Free workspaces hit a block limit and a 5 MB upload cap",
+        "The agent and the included AI credits are on Business, at $20 per seat per month on the published page",
+      ],
+    },
+    bestFor: [
+      {
+        heading: "Best for client-project delivery",
+        body: "GoodDay fits an agency or a professional-services team that assigns work, tracks deadlines, and later needs time reports. Notion fits the same firm when the deliverable is the brief, the SOP, and the shared wiki, and the task list can be a database beside those pages.",
+      },
+      {
+        heading: "Best for a company knowledge base",
+        body: "Notion is the stronger home for onboarding pages, meeting notes, and procedures that link to each other. GoodDay can store documents and notes on a project. It does not replace a workspace whose job is to be the company handbook.",
+      },
+      {
+        heading: "Best for several jobs at once",
+        body: "GoodDay's nested folders, portfolio view, and Business workload view are meant for a manager looking across projects. In Notion, that view is a database you build and keep filtered. The setup is flexible. The maintenance sits with the team.",
+      },
+      {
+        heading: "Best for a small office team in a trade",
+        body: "An office that schedules internal work, callbacks, and paperwork can use GoodDay for the task tree and Notion for the how-we-do-this pages. Neither one dispatches technicians, prices a job, or runs payroll.",
+      },
+    ],
+    alternatives: [
+      { name: "ClickUp", href: getProjectManagementReviewUrl("clickup"), description: "Tasks and docs in one configurable workspace, if you want both sides of this comparison in a single product.", logoSrc: "/Logos/clickup.jpeg" },
+      { name: "Asana", href: getProjectManagementReviewUrl("asana"), description: "A more familiar project tool when you want structure and do not need GoodDay's finance or CRM modules.", logoSrc: "/Logos/asuna.jpeg" },
+      { name: "Trello", href: getProjectManagementReviewUrl("trello"), description: "A simple board when neither a project system nor a wiki is worth the setup.", logoSrc: "/Logos/trello.png" },
+    ],
+    faqs: [
+      { q: "What is the difference between GoodDay and Notion?", a: "GoodDay organizes work as projects, tasks, and workflows, with time tracking and workload views on paid plans. Notion organizes work as pages and databases, so a wiki and a task tracker can be the same workspace. Choose GoodDay for delivery. Choose Notion for the knowledge base." },
+      { q: "Is GoodDay better than Notion for project management?", a: "For dependencies, a nested project tree, a named next owner, Gantt planning, and timesheets, GoodDay is the more direct tool. Notion can track projects with database views, subtasks, and dependencies, and that tracker still has to be built and maintained." },
+      { q: "Is Notion better than GoodDay for documentation?", a: "Yes, when the work is a wiki, SOPs, and linked pages. GoodDay includes documents and notes inside the project tree. It is not the tool you pick to build a company knowledge base." },
+      { q: "Is GoodDay cheaper than Notion?", a: "A small team can pay $0 on GoodDay Free. Notion Plus is $10 per seat per month on the published pricing page, so five people are $50 and ten are $100. GoodDay Professional is $4 per user per month on annual billing, or $6 monthly, once you need time tracking and a Gantt chart. Notion Business is $20 per seat. Compare the plan that includes the features you will actually use." },
+      { q: "Do GoodDay and Notion offer free plans?", a: "Yes. GoodDay's Free card is labeled for 1–10 users, and the plan comparison lists a 15-seat maximum and 1 GB of storage. Notion Free is $0 per seat and is aimed at individuals, with a block limit and 5 MB uploads. Paid features on both products start on the next tier." },
+      { q: "Which platform is better for a small service business?", a: "GoodDay is the better fit when the office assigns jobs, watches deadlines, and will want timesheets. Notion is the better fit when the business is writing down how work is done and tracking a light task list beside those pages. A field team that needs dispatch and invoicing needs a different product." },
+      { q: "Does GoodDay offer native time tracking?", a: "Yes, on Professional. The pricing card lists time tracking there, and the features page describes a task timer, daily and weekly timesheets, and project time reports. The free plan does not include that module." },
+      { q: "Does Notion offer resource management?", a: "Notion's pricing page does not list a workload or capacity module. You can build a database of assignments and dates. That is a custom view, not the workload planner GoodDay lists on Business." },
+      { q: "Which platform is easier to set up?", a: "GoodDay's new accounts include a guided introduction and an introductory tutorial, and the project tree is already the model. Notion is quick for a page or a simple database and slower when the team has to design relations, views, and automations. Neither claim is a full hands-on test of every screen." },
+      { q: "Can GoodDay replace Notion?", a: "It can replace Notion's task board. It does not replace a wiki, a relational database, or a workspace of linked documents. Teams that live in Notion pages will give up that flexibility." },
+      { q: "Can Notion replace GoodDay?", a: "It can replace a lightweight task list and a timeline you are willing to configure. It does not include GoodDay's timesheets, Gantt module, or Business workload view. A team that needs those will still want a project system." },
+      { q: "Can a business use GoodDay and Notion together?", a: "Yes. A common split is Notion for SOPs, briefs, and meeting notes, and GoodDay for the project plan, owners, and time. They do not need to be a single system of record unless the team wants one login." },
+    ],
+    moreComparisons: [
+      { label: "Notion vs Trello", href: getProjectManagementCompareUrl("notion-vs-trello") },
+      { label: "Asana vs ClickUp", href: getProjectManagementCompareUrl("asana-vs-clickup") },
+      { label: "ClickUp vs Trello", href: getProjectManagementCompareUrl("clickup-vs-trello") },
+    ],
+    relevantTradeLinks: [
+      { label: "Notion alternatives", href: getProjectManagementAlternativeUrl("notion") },
+      ...RELEVANT_LINKS,
+    ],
   }),
 ];
 
