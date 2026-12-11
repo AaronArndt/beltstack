@@ -138,6 +138,38 @@ const RATING: Record<string, NonNullable<CallTrackingReviewData["ratingBreakdown
     { category: "Support", score: "4.0", explanation: "Adequate for SMB; enterprise procurement may still prefer larger brands." },
     { category: "Contractor fit", score: "4.0", explanation: "EU-heavy or compliance-led teams; US contractors often default to CallRail-class breadth first." },
   ],
+  "800-com": [
+    {
+      category: "Features",
+      score: "4.4",
+      explanation:
+        "One vendor covers a business number, forwarding, texting, source tracking, and optional AI answering. Dynamic number insertion and ad-platform sync sit on the call tracking plans and on the Complete phone plan, not on the $19 Startup phone plan.",
+    },
+    {
+      category: "Pricing",
+      score: "4.0",
+      explanation:
+        "Startup phone service is $19 per month on annual billing. Call tracking starts at $49 per month on annual billing with 250 minutes and 25 texts. Minutes, texts, transcription, 800 Intelligence, and caller ID can add charges, and taxes and telecom fees sit on top of the plan price.",
+    },
+    {
+      category: "Ease of Use",
+      score: "4.1",
+      explanation:
+        "Forwarding a number to a cell phone is a short setup. Website number swapping, 10DLC text registration, and an AI receptionist take more configuration than a single toll-free line.",
+    },
+    {
+      category: "Support",
+      score: "4.0",
+      explanation:
+        "Support is available Monday through Friday, 9 AM to 6 PM Eastern, by email and at 800-800-4321. Call Tracking Pro adds priority support. Startup does not include white-glove onboarding.",
+    },
+    {
+      category: "Contractor fit",
+      score: "4.3",
+      explanation:
+        "Fits shops that live on inbound calls and want the published number separate from a personal cell. It does not schedule technicians, write estimates, or replace a field service system.",
+    },
+  ],
 };
 
 /** Max three cross-cluster links per review (see internal linking guidelines). */
@@ -736,6 +768,162 @@ const reviews: Record<string, CallTrackingReviewData> = {
     relatedReading: RELATED_CROSS,
     alternativesPageHref: getCallTrackingAlternativeUrl("nimbata"),
     alternativesPageLabel: "Best Nimbata alternatives (2026)",
+  },
+  "800-com": {
+    ...CT_SHELL,
+    toolName: "800.com",
+    rating: "4.2",
+    startingPrice: "From $49/mo",
+    bestFor: "service businesses that want a business number and marketing call tracking in one account",
+    visitUrl: "https://try.800.com/9nlgmkxxo08d",
+    logoSrc: "/Logos/800com.jpeg",
+    quickVerdict:
+      "800.com is a business phone and call tracking platform. It fits companies that answer inbound calls and want to know which ads, mailers, or pages produced them. It is a weak fit as a field service system or a full contact center.",
+    quickVerdictParagraphs: [
+      "800.com sells three related products: a business phone, dedicated call tracking, and AI Agents that answer calls. The phone plans are Startup, Small Business, and Complete. Call tracking is a separate Starter and Pro pair. AI Agents can be their own subscription, an add-on, or minutes included on Complete. Those prices do not stack into one plan, and a $19 phone plan is not the price of dynamic number insertion.",
+      "The useful core is a published number that rings a cell phone, a desk, or an app, plus a record of who called and which marketing source the number was tied to. Call tracking plans include dynamic number insertion, so the number on a website can change with the visit. Complete is the phone plan that adds that advanced tracking, along with a pool of AI Agent minutes. Startup and Small Business include call tracking in the feature list, without the dynamic insertion and ad-platform tracking described on Complete.",
+      "A contractor can put one number on the truck, another on Google Ads, and a third on a mailer, then see which line rang. That shows the source of the call. It does not, by itself, show that the call became a paid job. Recording, transcription, 800 Intelligence summaries, and an AI receptionist are separate usage meters. Taxes and telecom fees sit outside the advertised plan price.",
+    ],
+    ratingBreakdown: RATING["800-com"],
+    compareLinks: [
+      { label: "CallRail vs WhatConverts", href: getCallTrackingCompareUrl("callrail-vs-whatconverts") },
+      { label: "CallRail vs CallTrackingMetrics", href: getCallTrackingCompareUrl("callrail-vs-calltrackingmetrics") },
+      { label: "CallTrackingMetrics vs WhatConverts", href: getCallTrackingCompareUrl("calltrackingmetrics-vs-whatconverts") },
+    ],
+    pros: [
+      "Local, toll-free, and vanity numbers, with toll-free porting at no extra porting charge",
+      "Forwarding to a cell phone, a VoIP app, or an extension so the personal number stays off the ad",
+      "Call tracking plans include dynamic number insertion, source tracking, and ad-platform sync",
+      "Call recording on the paid plans, with transcription and 800 Intelligence metered separately on the phone plans",
+      "AI receptionist options for after-hours and missed-call coverage, including a 7-day AI trial",
+      "Desktop and mobile apps, business texting, and connections to Google Ads, GA4, HubSpot, Salesforce, Zapier, and Make",
+    ],
+    cons: [
+      "No permanently free subscription. The 30-day money-back guarantee refunds the plan fee. It is not a free calling plan",
+      "Startup at $19 per month on annual billing is a one-user phone plan. Dynamic number insertion is not the feature set described at that price",
+      "Call Tracking Starter includes 250 minutes and 25 text messages. A busy shop pays $0.06 per extra minute and per extra text",
+      "Small Business unlimited minutes are limited by a fair-use policy aimed at forwarding to one person, not a multi-line call center",
+      "Transcription, 800 Intelligence, Enhanced Caller ID, and AI Agent minutes can bill on top of the plan",
+      "Contact history is not a sales pipeline, and the product does not dispatch technicians or invoice jobs",
+    ],
+    bestForEditorial:
+      "800.com fits a sole proprietor who wants one business number on a cell phone, a home-service company separating the office line from personal phones, and a contractor or agency that assigns numbers to Google Ads, mail, yard signs, and the website. Complete and the call tracking plans are the relevant buys when the question is which campaign created the call. AI Starter and the AI add-on fit an owner who misses calls while on a job and wants a first response after hours. Marketing agencies that need client sub-accounts or a white-label app have to ask sales on the call tracking plans. Those controls are included on AI Pro, which is an answering plan with one included number, not a large tracking-number pool.",
+    whoShouldAvoid:
+      "Choose CallRail, CallTrackingMetrics, or WhatConverts when the job is marketing attribution and you already have a phone system. WhatConverts is the closer look when forms and chats matter as much as calls. Invoca is the closer look for enterprise conversation programs. A company that only needs extensions, meetings, and a large internal phone system is shopping for unified communications, not this product. A shop that needs dispatch, estimates, and invoices still needs field service software beside whatever number it publishes. Do not buy Startup expecting keyword-level website tracking.",
+    pricingSummary:
+      "Call tracking and the business phone are different subscriptions. Call Tracking Starter is $59 per month, or $49 per month when billed annually. Call Tracking Pro is $179 per month, or $149 per month when billed annually. The annual option is labeled as two months free. Business phone plans for new accounts are Startup at $23 per month or $19 per month annually ($228 per year), Small Business at $59 or $49 annually ($588 per year), and Complete at $119 or $99 annually ($1,188 per year). Plan prices are before taxes and telecom fees. There is no free plan.",
+    pricingTiers:
+      "Call Tracking Starter and Pro each include 5 numbers, 250 minutes, 25 text messages, and unlimited users. Recording and transcription are inside that minute allowance. Extra numbers are $3 each, extra minutes $0.06, and extra texts $0.06. Starter includes dynamic number insertion, advanced routing, and sync to GA4, ads platforms, and CRMs. Pro adds 10,000 minutes of 800 Intelligence, then $0.06 per minute, and 150 Enhanced Caller ID lookups, then $0.10 each. Sentiment, call scoring, coaching, Ask AI, and priority support are on Pro. Sub-accounts and a white-label app are quoted separately. AI Agents on these plans are $50 per month for 250 minutes, then $0.60 per minute. Startup phone service includes 1 number, 1 user, 1 extension, 1,000 minutes, and 120 texts. Extra minutes and texts are $0.06. An additional number is $15 per month. Transcription and 800 Intelligence are $0.10 per minute, and Enhanced Caller ID is $0.15 per minute. Small Business includes 3 numbers, 3 users, 3 extensions, 500 texts, and unlimited minutes under a fair-use policy written for forwarding to one person rather than several recipients or a call center. Usage outside that scope can be moved to a per-minute plan. Extra texts are $0.04, and the plan guide also lists $0.04 per additional minute. Transcription, 800 Intelligence, and Enhanced Caller ID on Small Business are $0.04, $0.04, and $0.10 per minute. Complete includes 5 numbers, unlimited users and extensions, 1,000 call minutes, 1,000 texts, 1,000 transcription minutes, 1,000 800 Intelligence minutes, 500 Enhanced Caller ID calls, and 500 AI Agent minutes, plus the receptionist, lead qualification, and appointment-booking agents. Numbers past five are $2 per month. Texts past 1,000 are $0.04. The plan overview prices transcription past 1,000 minutes at $0.03 per minute, and the add-on list prices transcription at $0.04 per minute. Voice minutes past the included 1,000 are not given a separate rate in that guide. Dynamic number insertion, source tracking, and the Google, Microsoft, and Meta ad connections are described on Complete, not on Startup. AI Agent plans are separate: AI Starter is $59 per month or $49 annually ($588 per year) with 250 AI minutes and one number; AI Grow is $149 or $124 annually ($1,488) with 1,000 AI minutes; AI Pro is $299 or $249 annually ($2,988) with 2,000 AI minutes, unlimited sub-accounts, and a white-label app. Extra AI minutes are $0.75, $0.70, and $0.65. An existing phone account can add AI for $50 per month, including 250 AI minutes, transcription, and 800 Intelligence. Local outbound texting uses a $19 one-time 10DLC brand fee and campaign fees from $2 per month plus message usage. Fax numbers are $10 per month on the AI and call tracking add-on lists. Cancel before the renewal and the plan stops at the end of that billing period. There is no refund of the unused term outside the 30-day money-back window.",
+    costVsCompetitors:
+      "A sole proprietor on annual Startup pays $19 per month, $228 for the year, for one number and 1,000 minutes. Two hundred minutes past that allowance add $12 at $0.06. A three-person shop that can live inside Small Business fair use pays $49 per month annually, $588 for the year, for three numbers and three users. If each person needs an extension and the call pattern is broader than forwarding to one person, Complete at $99 per month annually ($1,188 for the year) is the phone plan with unlimited users, and it still includes 1,000 call minutes. A contractor tracking five campaigns on annual Call Tracking Starter pays $49 per month. At 500 minutes in a month, the 250 minutes past the allowance add $15, so that month is $64 before taxes and fees. Twenty extra texts add $1.20. An agency that needs client sub-accounts does not get them in the published Starter price. CallRail is the closer comparison when the stack is already a phone system plus keyword-level ads tracking. 800.com is the closer comparison when the number, the forwarding, and the tracking should be purchased together. Model the minutes before you treat $19 or $49 as the monthly bill.",
+    features: [],
+    keyFeatures: [
+      {
+        name: "Business numbers and forwarding",
+        description:
+          "Choose a local number, a toll-free number, or a vanity number. Vanity numbers can take 3 to 5 days to activate. Toll-free numbers you already own can port in without a porting fee. Calls can forward to any phone, the web or mobile app, voicemail, or SIP, one after another or all at once. A greeting and an extension menu can send an HVAC caller to the office, a sales person, or voicemail after hours. That is phone routing. It does not assign a technician or book the job in a field service system. Startup includes one user and one extension. Small Business includes three. Complete includes unlimited users and extensions.",
+      },
+      {
+        name: "Call tracking and dynamic number insertion",
+        description:
+          "Put a different number on Google Ads, a mailer, a truck, a directory, and the website, then read which number rang. Call tracking plans include dynamic number insertion: a script in the site header swaps the displayed number based on the visit, including paid ads, organic search, direct visits, and referrals. The comparison also lists keyword-level attribution and first- and last-touch attribution. A number pool has to be large enough for overlapping visits, and each extra number on a call tracking plan is $3 per month. Startup lists call tracking. The dynamic insertion, source tracking, and ad-platform connections are described on Complete and on the call tracking plans. A call source is not the same thing as a booked job. Revenue and ad cost still have to be matched outside the ring count.",
+      },
+      {
+        name: "Recording, transcription, and 800 Intelligence",
+        description:
+          "Call recording is included on the phone plans and on the call tracking plans. Transcription is not the same meter. On call tracking plans, the included minutes cover recording and transcription. On Startup, transcription is $0.10 per minute and is not inside the 1,000 calling minutes. 800 Intelligence is the analysis layer: summaries, next steps, call scoring, and, on Call Tracking Pro, sentiment, key terms, and tags. It reads a finished call. It does not answer the phone. Pro includes 10,000 minutes, then $0.06 per minute. Startup bills it at $0.10 per minute with no included block. Treat the summary as a review aid. Callers still need a person when the summary is wrong, and the business is responsible for call-recording consent.",
+      },
+      {
+        name: "AI receptionist",
+        description:
+          "AI Agents can answer every call, only missed calls, or only after hours, and they can take more than one call at the same time. They can collect caller details, answer questions from the business information you provide, and qualify leads. Appointment booking is listed on the AI plans and on Complete. Calendar connections are called out on AI Grow and AI Pro, so a confirmed booking depends on a supported calendar, not on the agent alone. Transfers to a person are on AI Grow and AI Pro. Complete includes 500 AI Agent minutes. A standalone AI Starter plan is 250 minutes. Odd jobs, emergencies, and angry callers still need a person. The agent does not remove missed calls by itself, and turning one on also turns on recording, transcription, and 800 Intelligence, which keep billing if you leave them on after you remove the agent.",
+      },
+      {
+        name: "Texting and contacts",
+        description:
+          "Two-way texting, campaigns, and auto-replies are on the phone plans. Included texts are 120 on Startup, 500 on Small Business, 1,000 on Complete, and 25 on the call tracking plans. Promotional texting is a different practice from answering a customer who already wrote in. Local outbound texting needs 10DLC registration: a $19 one-time brand fee and campaign fees from $2 per month, plus usage. The account stores contacts and call history for the team. That is a shared phone book, not a pipeline with stages and forecasts.",
+      },
+    ],
+    integrations: [
+      "Google Ads",
+      "Microsoft Ads",
+      "Meta Ads",
+      "Google Analytics 4",
+      "Google Business Profile",
+      "HubSpot",
+      "Salesforce",
+      "GoHighLevel",
+      "Zoho",
+      "Slack",
+      "Zapier",
+      "Make",
+      "Looker Studio",
+      "WordPress",
+      "API and webhooks",
+    ],
+    integrationsIntro:
+      "Call tracking plans connect call activity to Google Ads, Microsoft Ads, Meta, GA4, HubSpot, Salesforce, GoHighLevel, Zoho, Slack, Zapier, Make, and Looker Studio, and they include an API, webhooks, and a website script. Complete describes the same advertising connections, including Google Business Profile, for its advanced tracking. Phone plans include CRM, Zapier, Make, Slack, and Looker connections. A Zapier or Make step is an automation you build. It is not the same as a native field service integration. 800.com does not publish a native Jobber, Housecall Pro, or ServiceTitan connector. Send call conversions to the ad account, then use the CRM or the field service system for the job itself.",
+    contractorUse: [
+      "HVAC, plumbing, and electrical: publish one business number, forward it to the office or the on-call phone, and put a separate tracking number on Google Ads. After hours, an AI agent can take the first message while the technician is on a job. The office still has to call back and book the work.",
+      "Landscaping, cleaning, and pest control: assign numbers to seasonal mailers, door hangers, and the website, then compare call volume by source. Text the customer who asked for a quote. The 25 texts on a call tracking plan run out quickly if texting is the main follow-up. A phone plan has a larger text allowance.",
+      "Roofing and construction: a vanity number is easier to remember on a sign or a truck. Use the call log to see which salesperson received the estimate request. The number does not build the estimate.",
+      "Agencies: call tracking can hold several client numbers, and billing can sit on a master account or be passed to the client. Sub-accounts and a white-label app are sales quotes on the call tracking plans. AI Pro includes those controls on an answering plan with one number.",
+      "Same-day dispatch, route planning, and invoices belong in field service software. 800.com tells you the phone rang and which line it used.",
+    ],
+    alternatives: [
+      alt("CallRail", "callrail", "Marketing attribution and a wider ads and CRM catalog when the phone system is already solved", "/Logos/callrail.jpeg"),
+      alt("WhatConverts", "whatconverts", "Calls, forms, and chats in one lead inbox", "/Logos/whatconverts.jpeg"),
+      alt("CallTrackingMetrics", "calltrackingmetrics", "Heavier routing and multi-touch setups for teams that will administer them", "/Logos/calltrackingmetrics.jpeg"),
+      alt("Invoca", "invoca", "Enterprise conversation intelligence, with a quote instead of a published small-business price", "/Logos/invoca.png"),
+      alt("PhoneWagon", "phonewagon", "A lighter tracking tool when you are proving paid search before you buy a phone platform", "/Logos/phonewagon.jpeg"),
+    ],
+    faqs: [
+      {
+        q: "What is 800.com?",
+        a: "800.com is a business phone and call tracking service. It provides local, toll-free, and vanity numbers, call forwarding, texting, call recording, and marketing attribution. AI Agents that answer calls are a separate product with their own minutes.",
+      },
+      {
+        q: "How much does 800.com cost?",
+        a: "Call Tracking Starter is $59 per month, or $49 per month billed annually. Call Tracking Pro is $179, or $149 annually. Business phone plans are Startup at $23 or $19 annually, Small Business at $59 or $49 annually, and Complete at $119 or $99 annually. AI Agent plans are $59, $149, and $299 per month, or $49, $124, and $249 when billed annually. Taxes, telecom fees, and usage past the included minutes and texts are extra.",
+      },
+      {
+        q: "Is 800.com free?",
+        a: "No. There is no permanently free phone or call tracking plan. Paid plans include a 30-day money-back guarantee on the plan fee if you cancel in the first month. Call tracking signup also offers a free trial. The AI Agent trial is 7 days, with no credit card, and 25 minutes of agent talk time.",
+      },
+      {
+        q: "What is the difference between the business phone plans and call tracking plans?",
+        a: "Startup, Small Business, and Complete are phone plans. Startup is one number, one user, and 1,000 minutes. Call Tracking Starter and Pro are the plans built around campaign numbers, dynamic number insertion, and ad-platform sync, with 5 numbers and 250 minutes. Complete is the phone plan that adds that advanced tracking, plus 500 AI Agent minutes. A $19 Startup subscription is not the dynamic-insertion product.",
+      },
+      {
+        q: "Does 800.com offer unlimited calling?",
+        a: "Small Business includes unlimited minutes under a fair-use policy. That plan is described as forwarding to one person, not as a multi-recipient call center, and usage outside that scope can be moved to a per-minute plan. Startup and Complete include 1,000 minutes. Call tracking plans include 250 minutes, then $0.06 per minute.",
+      },
+      {
+        q: "Can I forward 800.com calls to my cell phone and keep a vanity number?",
+        a: "Yes. Calls can forward to a cell phone, the app, or another destination, so the number on the advertisement does not have to be a personal line. Local, toll-free, and vanity numbers are available. Vanity activation can take 3 to 5 days. An existing toll-free number can port in without a porting fee.",
+      },
+      {
+        q: "Does 800.com support dynamic number insertion and Google Ads?",
+        a: "Yes on the call tracking plans. A website script swaps the number by visit, and the plans sync with Google Ads, Microsoft Ads, Meta, and GA4. Complete describes the same advanced tracking on the phone side. Keyword-level and first- and last-touch attribution are part of the call tracking comparison. The tracking record shows where the call came from. It does not calculate return on ad spend by itself.",
+      },
+      {
+        q: "Does 800.com record calls and include an AI receptionist?",
+        a: "Recording is included. On the call tracking plans, the included minutes cover recording and transcription. 800 Intelligence is separate: Pro includes 10,000 minutes, and Startup bills it at $0.10 per minute with no included block. 800 Intelligence summarizes a call that already happened. An AI Agent answers the live call. You can limit it to missed calls or after hours. Appointment booking needs a supported calendar on the plans that include that connection. Your business is responsible for recording-consent rules.",
+      },
+      {
+        q: "Is 800.com a good fit for contractors and agencies?",
+        a: "It fits contractors who need a business number, after-hours coverage, and a way to see which ad or mailer rang. It does not dispatch the truck. Agencies can track client numbers from a master account. Client sub-accounts and white-label access on the call tracking plans are arranged with sales. AI Pro includes white-label and unlimited sub-accounts on a one-number AI plan.",
+      },
+      {
+        q: "Is 800.com worth it?",
+        a: "It is worth it when you want the published number and the call source in the same account, and you will stay inside the minutes you actually buy. Annual Call Tracking Starter at $49 per month is the price to compare for campaign tracking. Annual Startup at $19 per month is the price to compare for one line and light use. Buy Complete or Pro when you need 800 Intelligence, caller ID enrichment, or the larger AI allowance. Buy CallRail or WhatConverts instead when attribution is the whole job and the phone system is already in place.",
+      },
+    ],
+    relatedReading: [
+      { label: "Lead generation tools hub", href: "/lead-generation" },
+      { label: "CRM software hub", href: "/crm" },
+      { label: "Field service software", href: "/field-service" },
+    ],
   },
 };
 

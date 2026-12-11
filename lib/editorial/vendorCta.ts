@@ -1,4 +1,4 @@
-const AFFILIATE_HOST_MARKERS = ["try-hubspot.com", "square.sjv.io"] as const;
+const AFFILIATE_HOST_MARKERS = ["try-hubspot.com", "square.sjv.io", "try.800.com"] as const;
 
 /**
  * Rel attributes for outbound Visit / Learn More CTAs.
