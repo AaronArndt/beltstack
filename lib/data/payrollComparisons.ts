@@ -348,8 +348,12 @@ const comparisons: Record<string, ComparisonTemplateProps> = {
     },
     categoryHref: "/payroll",
     categoryLabel: "Payroll",
+    pageHeading: "Gusto vs ADP for Payroll (2026)",
+    seoTitle: "Gusto vs ADP for Payroll (2026): Pricing & Features | BeltStack",
+    seoDescription:
+      "Compare Gusto vs ADP for payroll: published pricing versus a custom quote, tax filing, contractor payroll, and which platform fits a small business.",
     summaryParagraph:
-      "Gusto and ADP both offer payroll, tax filing, and HR, but they serve different scales. Gusto is built for small businesses with transparent pricing and a self-serve experience. ADP scales from small business to enterprise with custom pricing and optional dedicated support. This comparison breaks down when to choose each.",
+      "Gusto and ADP both offer payroll, tax filing, and HR, but they serve different scales. Gusto is built for small businesses with transparent pricing and a self-serve experience. ADP scales from small business to enterprise with custom pricing and optional dedicated support. This comparison breaks down when to choose each for payroll: pay runs, tax filing, contractor payroll, and published pricing versus a custom quote.",
     quickRecommendationA:
       "Best for small businesses and contractors that want transparent pricing, easy setup, and payroll plus HR in one place.",
     quickRecommendationB:

@@ -1616,11 +1616,11 @@ export const searchIndex: SearchIndexItem[] = [
     keywords: ["how to choose field service software", "field service guide"],
   },
   {
-    title: "Best HR Software for Small Business",
+    title: "How to Choose HR Software for a Small Business",
     href: "/hr/guides/best-hr-software-for-small-business",
     type: "Guide",
     category: "HR",
-    keywords: ["hr software", "best hr software for small business"],
+    keywords: ["how to choose hr software for a small business", "hr software for small business", "small business hr buying guide"],
   },
   {
     title: "Project Management for Small Business",

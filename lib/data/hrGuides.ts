@@ -2,10 +2,10 @@ export type HrGuideEntry = { title: string; href: string; description: string };
 
 export const HR_GUIDES: HrGuideEntry[] = [
   {
-    title: "Best HR Software for Small Business",
+    title: "How to Choose HR Software for a Small Business",
     href: "/hr/guides/best-hr-software-for-small-business",
     description:
-      "How small businesses evaluate HR software for payroll, benefits, hiring, and compliance without overbuying an enterprise platform.",
+      "What a small business should require from HR software, and how to evaluate payroll, onboarding, and people records before comparing products.",
   },
   {
     title: "HR Software for Startups",

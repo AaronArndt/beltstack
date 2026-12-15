@@ -137,7 +137,11 @@ function HubSectionTitle({ children, sub }: { children: React.ReactNode; sub?: s
 function AccountingIntroExtended() {
   return (
     <p>
-      Accounting software helps businesses track income, manage expenses, generate financial reports, and prepare for taxes. This page compares the best accounting platforms for small businesses, freelancers, and contractors. For scenario entry points, start with our{" "}
+      Accounting software helps businesses track income, manage expenses, generate financial reports, and prepare for taxes. This page is the directory for reviews, comparisons, and guides. For a ranked shortlist, see our{" "}
+      <Link href="/accounting/best-accounting-software" className={linkGreen}>
+        best accounting software
+      </Link>{" "}
+      roundup. For scenario entry points, start with our{" "}
       <Link href="/accounting/best-for" className={linkGreen}>
         best accounting software by use case
       </Link>{" "}
@@ -365,8 +369,8 @@ function AccountingEducationSection() {
 export default function AccountingPage() {
   return (
     <HubPageTemplate
-      title="Best Accounting Software for Small Businesses (2026)"
-      intro="Compare accounting tools for bookkeeping, invoicing, reporting, and tax preparation."
+      title="Accounting Software Reviews, Comparisons & Guides"
+      intro="Browse accounting software reviews, comparisons, and guides for bookkeeping, invoicing, reporting, and tax preparation."
       breadcrumbLabel="Accounting"
       keyTakeaways={KEY_TAKEAWAYS}
       softwarePickCategory="accounting"

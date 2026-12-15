@@ -174,7 +174,7 @@ export const TRADES = [
 export const LATEST_GUIDES = [
   { title: "How Payroll Software Works", href: "/payroll/guides/how-payroll-software-works", category: "Payroll" },
   { title: "How to Choose Field Service Software", href: "/field-service/guides/how-to-choose-field-service-software", category: "Field Service" },
-  { title: "Best HR Software for Small Business", href: "/hr/guides/best-hr-software-for-small-business", category: "HR" },
+  { title: "How to Choose HR Software for a Small Business", href: "/hr/guides/best-hr-software-for-small-business", category: "HR" },
   { title: "Project Management for Small Business", href: "/project-management/guides/project-management-for-small-business", category: "Project Management" },
   { title: "Helpdesk Software for Startups", href: "/helpdesk/guides/helpdesk-software-for-startups", category: "Helpdesk" },
   { title: "Inventory Software for Ecommerce", href: "/inventory/guides/inventory-software-for-ecommerce", category: "Inventory" },

@@ -169,7 +169,7 @@ export default function PayrollSoftwareVsHrSoftwarePage() {
                       For evaluation frameworks, use{" "}
                       <Link href="/hr/guides/how-to-choose-hr-software" className={linkGreen}>how to choose HR software</Link>{" "}
                       and <Link href="/hr/guides/best-hr-software-for-small-business" className={linkGreen}>
-                        best HR software for small business
+                        how to choose HR software for a small business
                       </Link>
                       .
                     </p>

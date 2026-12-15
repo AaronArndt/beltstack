@@ -308,7 +308,7 @@ export const SMALL_BUSINESS_PAGE_PROPS: BestForTemplateProps = {
   ] as BestForComparisonLink[],
 
   relatedGuides: [
-    { label: "Best HR Software for Small Business (guide)", href: "/hr/guides/best-hr-software-for-small-business" },
+    { label: "How to choose HR software for a small business", href: "/hr/guides/best-hr-software-for-small-business" },
     { label: "How to Choose HR Software", href: "/hr/guides/how-to-choose-hr-software" },
   ] as BestForGuideLink[],
 
