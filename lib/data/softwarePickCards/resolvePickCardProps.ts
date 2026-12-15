@@ -8,7 +8,7 @@ import { overlayVerifiedStartingPrice } from "@/lib/data/verifiedStartingPrices"
 export function toSoftwarePickCardProps(
   pick: SoftwarePickCardContent,
   routes: SoftwarePickCategoryRouteHelpers,
-  overrides?: { id?: string; badgeText?: string; category?: SoftwarePickCategory }
+  overrides?: { id?: string; badgeText?: string; category?: SoftwarePickCategory; summary?: string }
 ): SoftwarePickCardProps {
   const comparisonLinks = pick.compareSlugs.slice(0, 3).map((slug) => ({
     href: routes.getCompareUrl(slug),
@@ -21,7 +21,7 @@ export function toSoftwarePickCardProps(
     logoSrc: pick.logoSrc,
     badgeText: overrides?.badgeText ?? pick.badge,
     rating: pick.rating,
-    summary: pick.description,
+    summary: overrides?.summary ?? pick.description,
     highlightsExtra: pick.editorialParagraph,
     visitUrl: pick.visitUrl,
     reviewUrl: routes.getReviewUrl(pick.slug),

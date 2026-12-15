@@ -370,7 +370,7 @@ export const searchIndex: SearchIndexItem[] = [
 
   // ——— Alternatives ———
   {
-    title: "Best Gusto Alternatives (2026)",
+    title: "Best Gusto Alternatives for Payroll (2026)",
     href: "/payroll/alternatives/gusto",
     type: "Alternatives",
     category: "Payroll",

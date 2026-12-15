@@ -107,6 +107,7 @@ export function AlternativesTemplate({
   title,
   subtitle,
   productName,
+  productSlug,
   categoryHref,
   categoryLabel,
   originalReviewHref,
@@ -238,6 +239,8 @@ export function AlternativesTemplate({
                         id: `alt-${alt.slug}`,
                         badgeText: alt.bestFor,
                         category: softwarePickCategory,
+                        summary:
+                          productSlug === "gusto" && alt.slug === "onpay" ? alt.description : undefined,
                       })}
                     />
                   );

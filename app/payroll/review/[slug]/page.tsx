@@ -17,7 +17,8 @@ export default async function PayrollReviewPage({ params }: Props) {
     ...data,
     ...(alternativesPage && {
       alternativesPageHref: getPayrollAlternativeUrl(slug),
-      alternativesPageLabel: `Best ${data.toolName} alternatives`,
+      alternativesPageLabel:
+        slug === "gusto" ? "Best Gusto alternatives for payroll" : `Best ${data.toolName} alternatives`,
     }),
   };
   return (

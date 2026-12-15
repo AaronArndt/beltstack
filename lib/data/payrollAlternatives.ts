@@ -64,7 +64,7 @@ function defaultRelatedResources(productName: string, originalReviewHref: string
 
 // ——— Gusto alternatives ———
 const GUSTO_ALTERNATIVES: AlternativesTopPick[] = [
-  { slug: "onpay", name: "OnPay", logoSrc: "/Logos/onpay.jpeg", rating: "4.5", bestFor: "value and flat pricing", description: "Straightforward payroll with flat pricing and no tier maze. Good for small teams that want simplicity and predictable cost.", reviewHref: getPayrollReviewUrl("onpay"), compareHref: getPayrollCompareUrl("gusto-vs-onpay"), startingPrice: "$40/mo", standoutFeature: "Flat pricing; one plan" },
+  { slug: "onpay", name: "OnPay", logoSrc: "/Logos/onpay.jpeg", rating: "4.5", bestFor: "value and predictable pricing", description: "Straightforward payroll with published base-plus-per-worker pricing and one plan. Good for small teams that want simplicity and predictable cost.", reviewHref: getPayrollReviewUrl("onpay"), compareHref: getPayrollCompareUrl("gusto-vs-onpay"), startingPrice: "$40/mo", standoutFeature: "Base plus per worker; one plan" },
   { slug: "adp", name: "ADP", logoSrc: "/Logos/adp.jpeg", rating: "4.4", bestFor: "scale and enterprise support", description: "Full-service payroll and HR at scale. Custom pricing; strong for growing businesses that need more hand-holding.", reviewHref: getPayrollReviewUrl("adp"), compareHref: getPayrollCompareUrl("gusto-vs-adp"), startingPrice: "Custom", standoutFeature: "Enterprise depth; dedicated support" },
   { slug: "rippling", name: "Rippling", logoSrc: "/Logos/rippling.jpeg", rating: "4.6", bestFor: "payroll + HR + IT in one", description: "Payroll combined with workforce management, HR, and IT. For growing companies that want one platform for everything.", reviewHref: getPayrollReviewUrl("rippling"), compareHref: getPayrollCompareUrl("rippling-vs-gusto"), startingPrice: "Custom", standoutFeature: "Payroll, HR, and IT in one" },
   { slug: "paychex", name: "Paychex", logoSrc: "/Logos/paychex.jpeg", rating: "4.3", bestFor: "traditional full-service", description: "Traditional payroll provider with strong compliance and hands-on support. Custom pricing; fits established SMBs.", reviewHref: getPayrollReviewUrl("paychex"), compareHref: getPayrollCompareUrl("gusto-vs-paychex"), startingPrice: "Custom", standoutFeature: "Full-service; strong support" },
@@ -76,8 +76,8 @@ const gustoOriginalRow: AlternativesTableRow = {
 };
 
 const gustoPage: AlternativesTemplateProps = {
-  title: "Best Gusto Alternatives (2026)",
-  subtitle: "If Gusto isn't the right fit—because of price, features, or support—these payroll alternatives offer strong options for small businesses and contractors.",
+  title: "Best Gusto Alternatives for Payroll (2026)",
+  subtitle: "If Gusto's payroll is not the right fit because of price, features, or support, these payroll alternatives are the options for small businesses and contractors.",
   productName: "Gusto",
   productSlug: "gusto",
   categoryHref: CATEGORY.href,
@@ -85,7 +85,7 @@ const gustoPage: AlternativesTemplateProps = {
   originalReviewHref: getPayrollReviewUrl("gusto"),
   showPayrollTypesColumn: true,
   quickAnswerParagraphs: [
-    "Teams often look for Gusto alternatives when cost adds up at higher headcount, they need more hands-on support, or they want a different balance of features. OnPay is the best value-focused alternative with flat pricing and similar ease of use. ADP and Paychex suit businesses that want traditional full-service. Rippling fits teams that want payroll plus HR and IT in one platform.",
+    "This shortlist compares payroll alternatives to Gusto. Teams look when cost adds up at higher headcount, they need more hands-on support, or they want a different balance of features. OnPay is the best value-focused alternative, with published base-plus-per-worker pricing and similar ease of use. ADP and Paychex suit businesses that want traditional full-service. Rippling fits teams that want payroll plus HR and IT in one platform.",
     "If you're a micro business or solopreneur, Wave offers free accounting plus a payroll add-on. For PEO-style benefits and payroll with custom pricing, Justworks is another option.",
   ],
   whyPeopleLookForAlternatives: [
@@ -97,7 +97,7 @@ const gustoPage: AlternativesTemplateProps = {
   topAlternatives: GUSTO_ALTERNATIVES,
   comparisonTableRows: buildTableRows(gustoOriginalRow, GUSTO_ALTERNATIVES),
   detailedAlternatives: [
-    { productName: "OnPay", heading: "Best for value and flat pricing", body: "OnPay delivers similar ease of use with flat, transparent pricing and no tier maze. Strong for small teams that want straightforward payroll and benefits without Gusto's per-person creep. Support is included.", reviewHref: getPayrollReviewUrl("onpay"), compareHref: getPayrollCompareUrl("gusto-vs-onpay") },
+    { productName: "OnPay", heading: "Best for value and predictable pricing", body: "OnPay delivers similar ease of use with published base-plus-per-worker pricing, one plan, and no tier maze. Strong for small teams that want straightforward payroll and benefits without Gusto's per-person creep. Support is included.", reviewHref: getPayrollReviewUrl("onpay"), compareHref: getPayrollCompareUrl("gusto-vs-onpay") },
     { productName: "ADP", heading: "Best for scale and full-service", body: "ADP scales from small business to enterprise with custom pricing and dedicated support. Choose ADP when you want a traditional provider with strong compliance and hand-holding.", reviewHref: getPayrollReviewUrl("adp"), compareHref: getPayrollCompareUrl("gusto-vs-adp") },
     { productName: "Rippling", heading: "Best for payroll + HR + IT", body: "Rippling combines payroll with workforce management, HR, and IT in one platform. Fits growing companies that want one system for pay runs, onboarding, and device management. Pricing is typically quoted.", reviewHref: getPayrollReviewUrl("rippling"), compareHref: getPayrollCompareUrl("rippling-vs-gusto") },
     { productName: "Paychex", heading: "Best for traditional full-service", body: "Paychex offers full-service payroll and HR with strong support and compliance expertise. Custom pricing; good for established SMBs that prefer a partner over self-serve.", reviewHref: getPayrollReviewUrl("paychex"), compareHref: getPayrollCompareUrl("gusto-vs-paychex") },
@@ -112,8 +112,8 @@ const gustoPage: AlternativesTemplateProps = {
   ],
   relatedResources: defaultRelatedResources("Gusto", getPayrollReviewUrl("gusto")),
   faqItems: [
-    { q: "What is the best Gusto alternative?", a: "OnPay is the best value-focused alternative with flat pricing and similar ease of use. ADP and Paychex suit teams that want full-service. Rippling fits those who want payroll plus HR and IT in one platform." },
-    { q: "Is Gusto better than OnPay?", a: "Gusto offers more brand recognition and a larger feature set; OnPay offers flatter pricing and simpler plans. Choose Gusto for breadth; choose OnPay for value and predictability." },
+    { q: "What is the best Gusto payroll alternative?", a: "OnPay is the best value-focused alternative, with published base-plus-per-worker pricing and similar ease of use. ADP and Paychex suit teams that want full-service. Rippling fits those who want payroll plus HR and IT in one platform." },
+    { q: "Is Gusto better than OnPay?", a: "Gusto offers more brand recognition and a larger feature set; OnPay offers published base-plus-per-worker pricing on one plan. Choose Gusto for breadth; choose OnPay for value and predictability." },
     { q: "Which payroll software is cheaper than Gusto?", a: "OnPay often has more predictable total cost at similar headcounts. Wave is cheaper for micro businesses (free accounting + payroll add-on). ADP and Paychex use custom pricing—get a quote to compare." },
   ],
 };

@@ -43,7 +43,7 @@ function InventoryHowToChooseSection() {
         How to choose inventory management software
       </HubSectionTitle>
       <p className="mt-1 text-muted-foreground text-sm leading-relaxed max-w-3xl">
-        Inventory software sits between your shelves and your sales channels. This page is for{" "}
+        This directory is where you find inventory software reviews, comparisons, and buying guides. It covers{" "}
         <Link href="/inventory/best-for/small-business" className={linkGreen}>
           small businesses
         </Link>
@@ -341,8 +341,8 @@ const KEY_TAKEAWAYS = [
 export default function InventoryPage() {
   return (
     <HubPageTemplate
-      title="Inventory Management Software for Small Businesses (2026)"
-      intro="Compare inventory management tools that help small businesses, ecommerce brands, retailers, manufacturers, and warehouses track stock and orders accurately."
+      title="Inventory Management Software Reviews, Comparisons & Guides"
+      intro="Browse inventory software reviews, comparisons, and guides for stock tracking, purchasing, and orders across sales channels."
       breadcrumbLabel="Inventory Management"
       keyTakeaways={KEY_TAKEAWAYS}
       softwarePickCategory="inventory"
