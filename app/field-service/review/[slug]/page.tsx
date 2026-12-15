@@ -8,27 +8,6 @@ import { getFieldServiceAlternativesPage } from "@/lib/data/fieldServiceAlternat
 import type { Metadata } from "next";
 import { getFieldServiceReviewUrl, getFieldServiceAlternativeUrl } from "@/lib/routes";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-
-function softwareApplicationSchema(
-  slug: string,
-  data: NonNullable<ReturnType<typeof getFieldServiceReviewBySlug>>
-) {
-  const url = `${SITE_URL}${getFieldServiceReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "FieldServiceManagementApplication",
-    operatingSystem: "Web",
-    offers: {
-      "@type": "Offer",
-      price: data.startingPrice,
-      priceCurrency: "USD",
-      url,
-    },
-  };
-}
 
 export async function generateStaticParams() {
   const slugs = getFieldServiceReviewSlugs();
@@ -51,13 +30,6 @@ export default async function FieldServiceReviewPage({ params }: { params: Promi
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(softwareApplicationSchema(slug, data)),
-        }}
-      />
       <ReviewTemplate {...reviewProps} />
     </>
   );

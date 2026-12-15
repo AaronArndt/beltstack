@@ -8,27 +8,6 @@ import { getProjectManagementAlternativesPage } from "@/lib/data/projectManageme
 import type { Metadata } from "next";
 import { getProjectManagementReviewUrl, getProjectManagementAlternativeUrl } from "@/lib/routes";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-
-function softwareApplicationSchema(
-  slug: string,
-  data: NonNullable<ReturnType<typeof getProjectManagementReviewBySlug>>
-) {
-  const url = `${SITE_URL}${getProjectManagementReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "ProjectManagementApplication",
-    operatingSystem: "Web",
-    offers: {
-      "@type": "Offer",
-      price: data.startingPrice,
-      priceCurrency: "USD",
-      url,
-    },
-  };
-}
 
 export async function generateStaticParams() {
   const slugs = getProjectManagementReviewSlugs();
@@ -51,13 +30,6 @@ export default async function ProjectManagementReviewPage({ params }: { params: 
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(softwareApplicationSchema(slug, data)),
-        }}
-      />
       <ReviewTemplate {...reviewProps} />
     </>
   );

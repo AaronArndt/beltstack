@@ -3,25 +3,10 @@ import { getAccountingReviewBySlug, getAccountingReviewSlugs } from "@/lib/data/
 import { getAccountingAlternativesPage } from "@/lib/data/accountingAlternatives";
 import { getAccountingReviewUrl, getAccountingAlternativeUrl } from "@/lib/routes";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-import { StructuredData } from "@/components/StructuredData";
 import { ReviewPageClient } from "./ReviewPageClient";
 import type { Metadata } from "next";
 
 type Props = { params: Promise<{ slug: string }> };
-
-function softwareApplicationSchema(slug: string, data: NonNullable<ReturnType<typeof getAccountingReviewBySlug>>) {
-  const url = `${SITE_URL}${getAccountingReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    url,
-    ...(data.bestFor && { description: data.bestFor }),
-  };
-}
 
 export default async function AccountingReviewPage({ params }: Props) {
   const { slug } = await params;
@@ -37,7 +22,6 @@ export default async function AccountingReviewPage({ params }: Props) {
   };
   return (
     <>
-      <StructuredData data={softwareApplicationSchema(slug, data)} />
       <ReviewPageClient {...reviewProps} />
     </>
   );

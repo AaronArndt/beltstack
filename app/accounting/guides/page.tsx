@@ -4,6 +4,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { ACCOUNTING_GUIDES } from "@/lib/data/accountingGuides";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 // ——— Design (match payroll guides hub) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -40,6 +41,11 @@ export default function AccountingGuidesPage() {
         {/* ——— Hero ——— */}
         <section className="bg-background">
           <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
+            <BreadcrumbListJsonLd items={[
+              { label: "Home", href: "/" },
+              { label: "Accounting", href: "/accounting" },
+              { label: "Guides" },
+            ]} />
             <nav aria-label="Breadcrumb" className="mb-4">
               <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                 <li>

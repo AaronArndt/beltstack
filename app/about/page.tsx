@@ -4,6 +4,7 @@ import { SocialLinks } from "@/components/SocialLinks";
 import type { Metadata } from "next";
 import { siteMetadata } from "@/lib/seo/siteMetadata";
 import { AFFILIATE_DISCLOSURE } from "@/lib/editorial";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 export const metadata: Metadata = siteMetadata({
   path: "/about",
@@ -31,6 +32,10 @@ export default function AboutPage() {
       <main>
         <section className="bg-background">
           <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
+            <BreadcrumbListJsonLd items={[
+              { label: "Home", href: "/" },
+              { label: "About" },
+            ]} />
             <nav aria-label="Breadcrumb" className="mb-4">
               <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                 <li>

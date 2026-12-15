@@ -72,16 +72,20 @@ export function FaqAccordionItem({
           <path d="M6 9l6 6 6-6" />
         </svg>
       </button>
-      {isOpen && (
-        <div
-          id={panelId}
-          role="region"
-          aria-labelledby={buttonId}
-          className={`border-t border-stone-200/80 bg-white px-5 pb-5 pt-4 sm:px-6${isLast ? " rounded-b-lg" : ""}`}
-        >
-          <p className={answerClassName}>{answer}</p>
-        </div>
-      )}
+      <div
+        id={panelId}
+        role="region"
+        aria-labelledby={buttonId}
+        hidden={!isOpen}
+        inert={!isOpen}
+        className={
+          isOpen
+            ? `border-t border-stone-200/80 bg-white px-5 pb-5 pt-4 sm:px-6${isLast ? " rounded-b-lg" : ""}`
+            : undefined
+        }
+      >
+        <p className={answerClassName}>{answer}</p>
+      </div>
     </div>
   );
 }

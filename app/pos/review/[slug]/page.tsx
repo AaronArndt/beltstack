@@ -4,27 +4,9 @@ import { getPosReviewBySlug, getPosReviewSlugs } from "@/lib/data/posReviews";
 import { getPosAlternativesPage } from "@/lib/data/posAlternatives";
 import { getPosReviewUrl, getPosAlternativeUrl } from "@/lib/routes";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-import { StructuredData } from "@/components/StructuredData";
 import { ReviewPageClient } from "./ReviewPageClient";
 
 type Props = { params: Promise<{ slug: string }> };
-
-function softwareApplicationSchema(
-  slug: string,
-  data: NonNullable<ReturnType<typeof getPosReviewBySlug>>
-) {
-  const url = `${SITE_URL}${getPosReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    url,
-    ...(data.bestFor && { description: data.bestFor }),
-  };
-}
 
 export default async function PosReviewPage({ params }: Props) {
   const { slug } = await params;
@@ -40,7 +22,6 @@ export default async function PosReviewPage({ params }: Props) {
   };
   return (
     <>
-      <StructuredData data={softwareApplicationSchema(slug, data)} />
       <ReviewPageClient {...reviewProps} />
     </>
   );

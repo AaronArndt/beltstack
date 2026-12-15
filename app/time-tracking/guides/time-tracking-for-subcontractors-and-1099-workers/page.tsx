@@ -6,6 +6,7 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedTimeTrackingResources } from "@/components/guides/RelatedTimeTrackingResources";
 import { getTimeTrackingReviewUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -51,6 +52,12 @@ export default function TimeTrackingForSubcontractorsAnd1099WorkersPage() {
           <div className="grid grid-cols-1 gap-8 pb-16 lg:grid-cols-12 lg:gap-8">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px]">
+                <BreadcrumbListJsonLd items={[
+                  { label: "Home", href: "/" },
+                  { label: "Time Tracking", href: "/time-tracking" },
+                  { label: "Guides", href: "/time-tracking/guides" },
+                  { label: "1099 &amp; subcontractors" },
+                ]} />
                 <nav aria-label="Breadcrumb" className="pb-4 pt-8">
                   <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                     <li><Link href="/" className="text-gray-500 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">Home</Link></li>

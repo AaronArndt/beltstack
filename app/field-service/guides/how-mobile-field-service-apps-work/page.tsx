@@ -6,6 +6,7 @@ import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldSe
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -77,6 +78,12 @@ export default function HowMobileFieldServiceAppsWorkPage() {
           <div className="grid grid-cols-1 gap-8 pb-16 lg:grid-cols-12 lg:gap-8">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px]">
+                <BreadcrumbListJsonLd items={[
+                  { label: "Home", href: "/" },
+                  { label: "Field Service", href: "/field-service" },
+                  { label: "Guides", href: "/field-service/guides" },
+                  { label: "How Mobile Field Service Apps Work" },
+                ]} />
                 <nav aria-label="Breadcrumb" className="pb-4 pt-8">
                   <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                     <li>

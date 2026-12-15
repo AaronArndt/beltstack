@@ -6,6 +6,7 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { getReputationManagementReviewUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 const href = "/reputation-management/guides/google-reviews-vs-yelp-reviews";
 const PODIUM_LOGO = "/Logos/podium.jpeg";
@@ -28,7 +29,13 @@ export default function Page() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
           <article className="min-w-0 lg:col-span-8"><div className="max-w-[720px] pt-8 pb-16">
-            <nav aria-label="Breadcrumb" className="pb-4"><ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground"><li><Link href="/" className="text-gray-500 hover:text-gray-900">Home</Link></li><li aria-hidden>/</li><li><Link href="/reputation-management" className="text-gray-500 hover:text-gray-900">Reputation Management</Link></li><li aria-hidden>/</li><li><Link href="/reputation-management/guides" className="text-gray-500 hover:text-gray-900">Guides</Link></li><li aria-hidden>/</li><li className="text-gray-700 font-medium" aria-current="page">Google Reviews vs Yelp Reviews</li></ol></nav>
+<BreadcrumbListJsonLd items={[
+  { label: "Home", href: "/" },
+  { label: "Reputation Management", href: "/reputation-management" },
+  { label: "Guides", href: "/reputation-management/guides" },
+  { label: "Google Reviews vs Yelp Reviews" },
+]} />
+<nav aria-label="Breadcrumb" className="pb-4"><ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground"><li><Link href="/" className="text-gray-500 hover:text-gray-900">Home</Link></li><li aria-hidden>/</li><li><Link href="/reputation-management" className="text-gray-500 hover:text-gray-900">Reputation Management</Link></li><li aria-hidden>/</li><li><Link href="/reputation-management/guides" className="text-gray-500 hover:text-gray-900">Guides</Link></li><li aria-hidden>/</li><li className="text-gray-700 font-medium" aria-current="page">Google Reviews vs Yelp Reviews</li></ol></nav>
             <header className="pb-6 border-b border-neutral-200/60"><h1 className="text-brand text-3xl font-bold leading-tight tracking-tight sm:text-4xl">Google Reviews vs Yelp Reviews</h1><p className="mt-3 text-muted-foreground">Channel-by-channel guidance for local service businesses.</p><p className="mt-3 text-muted-foreground">Use this channel strategy with our <Link href="/reputation-management/best-reputation-management-software" className="font-semibold text-indigo hover:underline">best reputation management software roundup</Link>, then compare market fit in the <Link href={getReputationManagementReviewUrl("birdeye")} className="font-semibold text-indigo hover:underline">Birdeye</Link> and <Link href={getReputationManagementReviewUrl("yelp-for-business")} className="font-semibold text-indigo hover:underline">Yelp for Business</Link> reviews and choose execution depth via <Link href="/reputation-management/best-for/small-business" className="font-semibold text-indigo hover:underline">small business</Link> best-for recommendations.</p><GuideLastUpdated date="March 25, 2026" /></header>
             <div className="prose prose-neutral mt-8 max-w-none text-muted-foreground text-base leading-relaxed">
               <h2 className="text-brand text-xl font-bold">Google usually drives broader local influence</h2>

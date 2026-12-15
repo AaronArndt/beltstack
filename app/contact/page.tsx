@@ -5,6 +5,7 @@ import { siteMetadata } from "@/lib/seo/siteMetadata";
 import { SocialLinks } from "@/components/SocialLinks";
 import { sectionRuleAccent } from "@/lib/design-tokens";
 import { ContactEmailActions } from "./ContactEmailActions";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 export const metadata: Metadata = siteMetadata({
   path: "/contact",
@@ -78,6 +79,10 @@ export default function ContactPage() {
       <main>
         <section className="bg-background">
           <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
+            <BreadcrumbListJsonLd items={[
+              { label: "Home", href: "/" },
+              { label: "Contact" },
+            ]} />
             <nav aria-label="Breadcrumb">
               <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                 <li>

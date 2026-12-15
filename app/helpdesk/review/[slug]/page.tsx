@@ -4,27 +4,9 @@ import { getHelpdeskReviewBySlug, getHelpdeskReviewSlugs } from "@/lib/data/help
 import { getHelpdeskAlternativesPage } from "@/lib/data/helpdeskAlternatives";
 import { getHelpdeskReviewUrl, getHelpdeskAlternativeUrl } from "@/lib/routes";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-import { StructuredData } from "@/components/StructuredData";
 import { ReviewPageClient } from "./ReviewPageClient";
 
 type Props = { params: Promise<{ slug: string }> };
-
-function softwareApplicationSchema(
-  slug: string,
-  data: NonNullable<ReturnType<typeof getHelpdeskReviewBySlug>>
-) {
-  const url = `${SITE_URL}${getHelpdeskReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    url,
-    ...(data.bestFor && { description: data.bestFor }),
-  };
-}
 
 export default async function HelpdeskReviewPage({ params }: Props) {
   const { slug } = await params;
@@ -40,7 +22,6 @@ export default async function HelpdeskReviewPage({ params }: Props) {
   };
   return (
     <>
-      <StructuredData data={softwareApplicationSchema(slug, data)} />
       <ReviewPageClient {...reviewProps} />
     </>
   );

@@ -6,6 +6,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedLeadGenerationResources } from "@/components/guides/RelatedLeadGenerationResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 const FAQ = [
   { q: "Where should contractors start?", a: "Most teams pilot Thumbtack or Google Local Services Ads if eligible—then diversify after measuring booked-job CPA." },
@@ -29,6 +30,12 @@ export default function HowToGetLeadsForContractorsPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px]">
+            <BreadcrumbListJsonLd items={[
+              { label: "Home", href: "/" },
+              { label: "Lead Generation", href: "/lead-generation" },
+              { label: "Guides", href: "/lead-generation/guides" },
+              { label: "How to Get Leads for Contractors" },
+            ]} />
             <nav aria-label="Breadcrumb" className="pt-8 pb-4">
               <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                 <li><Link href="/" className="text-gray-500 hover:text-gray-900">Home</Link></li>

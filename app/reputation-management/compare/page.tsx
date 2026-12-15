@@ -7,6 +7,7 @@ import {
 } from "@/lib/data/reputationManagementComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(
   getReputationManagementComparisonSlugs,
@@ -60,6 +61,11 @@ export default function ReputationManagementCompareHubPage() {
       <main>
         <section className="bg-background">
           <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
+            <BreadcrumbListJsonLd items={[
+              { label: "Home", href: "/" },
+              { label: "Reputation Management", href: "/reputation-management" },
+              { label: "Comparisons" },
+            ]} />
             <nav aria-label="Breadcrumb" className="mb-4">
               <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                 <li><Link href="/" className="text-gray-500 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">Home</Link></li>

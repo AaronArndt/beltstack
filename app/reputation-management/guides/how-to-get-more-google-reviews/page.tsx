@@ -6,6 +6,7 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { getReputationManagementReviewUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 const href = "/reputation-management/guides/how-to-get-more-google-reviews";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -34,6 +35,12 @@ export default function Page() {
           <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px] pt-8 pb-16">
+                <BreadcrumbListJsonLd items={[
+                  { label: "Home", href: "/" },
+                  { label: "Reputation Management", href: "/reputation-management" },
+                  { label: "Guides", href: "/reputation-management/guides" },
+                  { label: "How to Get More Google Reviews" },
+                ]} />
                 <nav aria-label="Breadcrumb" className="pb-4">
                   <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                     <li><Link href="/" className="text-gray-500 hover:text-gray-900">Home</Link></li><li aria-hidden>/</li>

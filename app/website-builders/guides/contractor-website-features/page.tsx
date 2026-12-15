@@ -6,6 +6,7 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedWebsiteBuildersResources } from "@/components/guides/RelatedWebsiteBuildersResources";
 import { getWebsiteBuildersReviewUrl, getWebsiteBuildersCompareUrl, getWebsiteBuildersBestForUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -69,6 +70,12 @@ export default function ContractorWebsiteFeaturesGuidePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px]">
+                <BreadcrumbListJsonLd items={[
+                  { label: "Home", href: "/" },
+                  { label: "Website Builders", href: "/website-builders" },
+                  { label: "Guides", href: "/website-builders/guides" },
+                  { label: "Contractor Website Features" },
+                ]} />
                 <nav aria-label="Breadcrumb" className="pt-8 pb-4">
                   <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                     <li><Link href="/" className="text-gray-500 hover:text-gray-900">Home</Link></li><li aria-hidden>/</li>

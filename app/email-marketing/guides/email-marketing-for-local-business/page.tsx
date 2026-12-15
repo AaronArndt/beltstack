@@ -11,6 +11,7 @@ import {
   getEmailMarketingReviewUrl,
 } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 const href = "/email-marketing/guides/email-marketing-for-local-business";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -50,6 +51,12 @@ export default function EmailMarketingForLocalBusinessPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px] pt-8 pb-16">
+                <BreadcrumbListJsonLd items={[
+                  { label: "Home", href: "/" },
+                  { label: "Email Marketing", href: "/email-marketing" },
+                  { label: "Guides", href: "/email-marketing/guides" },
+                  { label: "Email Marketing for Local Business" },
+                ]} />
                 <nav aria-label="Breadcrumb" className="pb-4">
                   <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                     <li>

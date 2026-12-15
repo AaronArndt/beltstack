@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useId, useLayoutEffect, useRef, useState } from "react";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { RatingInfoTooltip } from "@/components/RatingInfoTooltip";
@@ -9,7 +10,11 @@ import { ReviewSectionNav } from "@/components/ReviewSectionNav";
 import { FaqAccordionItem } from "@/components/faq/FaqAccordionItem";
 import { sectionRuleAccent, vendorCtaButtonClass } from "@/lib/design-tokens";
 import { AFFILIATE_DISCLOSURE, formatEditorialDate, isFullIsoDate, vendorCtaRel } from "@/lib/editorial";
-import { SEO_YEAR } from "@/lib/seo/siteMetadata";
+import { softwareApplicationJsonLd } from "@/lib/editorial/softwareApplicationSchema";
+import { structuredOfferFromStartingPrice } from "@/lib/editorial/structuredOffer";
+import { absoluteCanonicalUrl, SEO_YEAR } from "@/lib/seo/siteMetadata";
+import { SITE_URL } from "@/lib/site";
+
 const btnPrimary =
   `rounded-md px-5 py-2.5 shadow-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo focus-visible:ring-offset-2 ${vendorCtaButtonClass}`;
 const btnSecondary =
@@ -476,48 +481,71 @@ function getSectionNavItems(
   return items;
 }
 
+/** Visible BeltStack score only. No fallback when the label is not a 1–5 rating. */
+function editorialRatingValue(rating: string): number | null {
+  const trimmed = rating.trim();
+  if (!/^\d+(?:\.\d+)?$/.test(trimmed)) return null;
+  const value = Number(trimmed);
+  if (!Number.isFinite(value) || value < 1 || value > 5) return null;
+  return value;
+}
+
 function ReviewJsonLd({
   toolName,
   category,
+  categoryHref,
   rating,
-  visitUrl,
+  startingPrice,
+  bestFor,
   lastReviewed,
 }: {
   toolName: string;
   category: string;
+  categoryHref: string;
   rating: string;
-  visitUrl?: string;
+  startingPrice: string;
+  bestFor: string;
   lastReviewed?: string;
 }) {
-  const ratingNum = parseFloat(rating) || 5;
+  const pathname = usePathname() || categoryHref;
+  const pageUrl = absoluteCanonicalUrl(pathname);
+  const softwareId = `${pageUrl}#software`;
+  const offer = structuredOfferFromStartingPrice(startingPrice);
+  const software = softwareApplicationJsonLd({
+    id: softwareId,
+    name: toolName,
+    url: pageUrl,
+    description: bestFor.trim() || undefined,
+    offers: offer ?? undefined,
+  });
+  delete software["@context"];
+  const reviewId = `${pageUrl}#review`;
+  software.review = { "@id": reviewId };
+  const ratingValue = editorialRatingValue(rating);
+  const review: Record<string, unknown> = {
+    "@type": "Review",
+    "@id": reviewId,
+    url: pageUrl,
+    author: { "@type": "Organization", name: "BeltStack", url: SITE_URL },
+    reviewBody: `${toolName} ${category} software review.`,
+  };
+  if (ratingValue != null) {
+    review.reviewRating = {
+      "@type": "Rating",
+      ratingValue,
+      bestRating: 5,
+      worstRating: 1,
+    };
+  }
+  if (lastReviewed && isFullIsoDate(lastReviewed)) review.dateModified = lastReviewed;
   const schema = {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Product",
-        name: toolName,
-        description: `${toolName} review and rating by BeltStack.`,
-        ...(visitUrl && { url: visitUrl }),
-      },
-      {
-        "@type": "Review",
-        itemReviewed: { "@type": "Product", name: toolName },
-        reviewRating: {
-          "@type": "Rating",
-          ratingValue: ratingNum,
-          bestRating: 5,
-          worstRating: 1,
-        },
-        author: { "@type": "Organization", name: "BeltStack" },
-        ...(lastReviewed && isFullIsoDate(lastReviewed) ? { dateModified: lastReviewed } : {}),
-        reviewBody: `${toolName} ${category} software review.`,
-      },
-    ],
+    "@graph": [software, review],
   };
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
     />
   );
 }
@@ -638,8 +666,10 @@ export function ReviewTemplate({
       <ReviewJsonLd
         toolName={toolName}
         category={category}
+        categoryHref={categoryHref}
         rating={rating}
-        visitUrl={visitUrl}
+        startingPrice={startingPrice}
+        bestFor={bestFor}
         lastReviewed={lastReviewed}
       />
       <main>

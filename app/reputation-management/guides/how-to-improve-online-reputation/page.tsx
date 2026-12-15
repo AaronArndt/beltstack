@@ -6,6 +6,7 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { getReputationManagementReviewUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 const href = "/reputation-management/guides/how-to-improve-online-reputation";
 const PODIUM_LOGO = "/Logos/podium.jpeg";
@@ -29,7 +30,13 @@ export default function Page() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
           <article className="min-w-0 lg:col-span-8"><div className="max-w-[720px] pt-8 pb-16">
-            <nav aria-label="Breadcrumb" className="pb-4"><ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground"><li><Link href="/" className="text-gray-500 hover:text-gray-900">Home</Link></li><li aria-hidden>/</li><li><Link href="/reputation-management" className="text-gray-500 hover:text-gray-900">Reputation Management</Link></li><li aria-hidden>/</li><li><Link href="/reputation-management/guides" className="text-gray-500 hover:text-gray-900">Guides</Link></li><li aria-hidden>/</li><li className="text-gray-700 font-medium" aria-current="page">How to Improve Online Reputation</li></ol></nav>
+<BreadcrumbListJsonLd items={[
+  { label: "Home", href: "/" },
+  { label: "Reputation Management", href: "/reputation-management" },
+  { label: "Guides", href: "/reputation-management/guides" },
+  { label: "How to Improve Online Reputation" },
+]} />
+<nav aria-label="Breadcrumb" className="pb-4"><ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground"><li><Link href="/" className="text-gray-500 hover:text-gray-900">Home</Link></li><li aria-hidden>/</li><li><Link href="/reputation-management" className="text-gray-500 hover:text-gray-900">Reputation Management</Link></li><li aria-hidden>/</li><li><Link href="/reputation-management/guides" className="text-gray-500 hover:text-gray-900">Guides</Link></li><li aria-hidden>/</li><li className="text-gray-700 font-medium" aria-current="page">How to Improve Online Reputation</li></ol></nav>
             <header className="pb-6 border-b border-neutral-200/60"><h1 className="text-brand text-3xl font-bold leading-tight tracking-tight sm:text-4xl">How to Improve Online Reputation</h1><p className="mt-3 text-muted-foreground">A practical 90-day framework for local service businesses.</p><p className="mt-3 text-muted-foreground">After building this operating plan, shortlist tools in our <Link href="/reputation-management/best-reputation-management-software" className="font-semibold text-indigo hover:underline">best reputation management software roundup</Link>, then compare implementation trade-offs in the <Link href={getReputationManagementReviewUrl("podium")} className="font-semibold text-indigo hover:underline">Podium</Link> and <Link href={getReputationManagementReviewUrl("nicejob")} className="font-semibold text-indigo hover:underline">NiceJob</Link> reviews and choose rollout fit on the <Link href="/reputation-management/best-for/contractors" className="font-semibold text-indigo hover:underline">contractors best-for page</Link>.</p><GuideLastUpdated date="March 25, 2026" /></header>
             <div className="prose prose-neutral mt-8 max-w-none text-muted-foreground text-base leading-relaxed">
               <h2 className="text-brand text-xl font-bold">Phase 1: Build request consistency</h2>

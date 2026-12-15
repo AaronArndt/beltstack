@@ -3,25 +3,10 @@ import { getPayrollReviewBySlug, getPayrollReviewSlugs } from "@/lib/data/payrol
 import { getPayrollAlternativesPage } from "@/lib/data/payrollAlternatives";
 import { getPayrollReviewUrl, getPayrollAlternativeUrl } from "@/lib/routes";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-import { StructuredData } from "@/components/StructuredData";
 import { ReviewPageClient } from "./ReviewPageClient";
 import type { Metadata } from "next";
 
 type Props = { params: Promise<{ slug: string }> };
-
-function softwareApplicationSchema(slug: string, data: NonNullable<ReturnType<typeof getPayrollReviewBySlug>>) {
-  const url = `${SITE_URL}${getPayrollReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    url,
-    ...(data.bestFor && { description: data.bestFor }),
-  };
-}
 
 export default async function PayrollReviewPage({ params }: Props) {
   const { slug } = await params;
@@ -37,7 +22,6 @@ export default async function PayrollReviewPage({ params }: Props) {
   };
   return (
     <>
-      <StructuredData data={softwareApplicationSchema(slug, data)} />
       <ReviewPageClient {...reviewProps} />
     </>
   );

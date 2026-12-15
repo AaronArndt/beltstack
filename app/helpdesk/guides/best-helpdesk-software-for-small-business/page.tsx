@@ -7,6 +7,7 @@ import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskRes
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
 import { HELPDESK_LOGOS } from "@/lib/data/helpdeskHubData";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -64,6 +65,12 @@ export default function BestHelpdeskForSmallBusinessPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px]">
+                <BreadcrumbListJsonLd items={[
+                  { label: "Home", href: "/" },
+                  { label: "Helpdesk", href: "/helpdesk" },
+                  { label: "Guides", href: "/helpdesk/guides" },
+                  { label: "Best Helpdesk Software for Small Business" },
+                ]} />
                 <nav aria-label="Breadcrumb" className="pt-8 pb-4">
                   <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                     <li><Link href="/" className="text-gray-500 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">Home</Link></li>

@@ -6,6 +6,7 @@ import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResou
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl, getPayrollBestForUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 // ——— Design (match review template / compare hub) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -83,6 +84,12 @@ export default function PayrollForContractorsPage() {
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px]">
                 {/* ——— Breadcrumb ——— */}
+                <BreadcrumbListJsonLd items={[
+                  { label: "Home", href: "/" },
+                  { label: "Payroll", href: "/payroll" },
+                  { label: "Guides", href: "/payroll/guides" },
+                  { label: "Payroll for Contractors" },
+                ]} />
                 <nav aria-label="Breadcrumb" className="pt-8 pb-4">
                   <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                     <li>

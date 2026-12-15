@@ -1,4 +1,5 @@
 "use client";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -54,6 +55,11 @@ export default function BestFieldServiceSoftwarePage() {
         {/* ——— 1) Hero ——— */}
         <section className="bg-background">
           <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
+            <BreadcrumbListJsonLd items={[
+              { label: "Home", href: "/" },
+              { label: "Field Service", href: "/field-service" },
+              { label: "Best Field Service Management Software" },
+            ]} />
             <nav aria-label="Breadcrumb" className="mb-4">
               <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                 <li>

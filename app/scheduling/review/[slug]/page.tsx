@@ -8,27 +8,6 @@ import { getSchedulingAlternativesPage } from "@/lib/data/schedulingAlternatives
 import type { Metadata } from "next";
 import { getSchedulingReviewUrl, getSchedulingAlternativeUrl } from "@/lib/routes";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-
-function softwareApplicationSchema(
-  slug: string,
-  data: NonNullable<ReturnType<typeof getSchedulingReviewBySlug>>
-) {
-  const url = `${SITE_URL}${getSchedulingReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    offers: {
-      "@type": "Offer",
-      price: data.startingPrice,
-      priceCurrency: "USD",
-      url,
-    },
-  };
-}
 
 export async function generateStaticParams() {
   const slugs = getSchedulingReviewSlugs();
@@ -51,13 +30,6 @@ export default async function SchedulingReviewPage({ params }: { params: Promise
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(softwareApplicationSchema(slug, data)),
-        }}
-      />
       <ReviewTemplate {...reviewProps} />
     </>
   );

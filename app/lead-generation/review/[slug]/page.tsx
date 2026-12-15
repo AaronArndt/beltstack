@@ -1,27 +1,12 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-import { StructuredData } from "@/components/StructuredData";
 import { getLeadGenerationReviewBySlug, getLeadGenerationReviewSlugs } from "@/lib/data/leadGenerationReviews";
 import { getLeadGenerationAlternativesPage } from "@/lib/data/leadGenerationAlternatives";
 import { getLeadGenerationAlternativeUrl, getLeadGenerationReviewUrl } from "@/lib/routes";
 import { ReviewPageClient } from "./ReviewPageClient";
 
 type Props = { params: Promise<{ slug: string }> };
-
-function softwareApplicationSchema(slug: string, data: NonNullable<ReturnType<typeof getLeadGenerationReviewBySlug>>) {
-  const url = `${SITE_URL}${getLeadGenerationReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    url,
-    ...(data.bestFor && { description: data.bestFor }),
-  };
-}
 
 export default async function LeadGenerationReviewPage({ params }: Props) {
   const { slug } = await params;
@@ -37,7 +22,6 @@ export default async function LeadGenerationReviewPage({ params }: Props) {
   };
   return (
     <>
-      <StructuredData data={softwareApplicationSchema(slug, data)} />
       <ReviewPageClient {...reviewProps} />
     </>
   );

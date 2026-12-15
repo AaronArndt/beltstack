@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { breadcrumbListJsonLd } from "@/lib/seo/breadcrumbList";
 
 export type BreadcrumbItem = {
   label: string;
@@ -21,7 +23,18 @@ type BreadcrumbProps = {
  * Use for all breadcrumb navs (hubs, reviews, compare, guides, best-for).
  */
 export function Breadcrumb({ items, className = "" }: BreadcrumbProps) {
+  const pathname = usePathname() || "/";
+  const breadcrumbSchema = breadcrumbListJsonLd(items, pathname);
   return (
+    <>
+      {breadcrumbSchema ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c"),
+          }}
+        />
+      ) : null}
     <nav aria-label="Breadcrumb" className={className}>
       <ol className="flex flex-wrap items-center gap-x-2 text-sm text-gray-500">
         {items.map((item, i) => (
@@ -40,5 +53,6 @@ export function Breadcrumb({ items, className = "" }: BreadcrumbProps) {
         ))}
       </ol>
     </nav>
+    </>
   );
 }

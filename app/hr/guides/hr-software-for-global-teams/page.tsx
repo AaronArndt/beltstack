@@ -6,6 +6,7 @@ import { RelatedHrResources } from "@/components/guides/RelatedHrResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getHrReviewUrl, getHrCompareUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -91,6 +92,12 @@ export default function HrSoftwareForGlobalTeamsGuidePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px]">
+                <BreadcrumbListJsonLd items={[
+                  { label: "Home", href: "/" },
+                  { label: "HR", href: "/hr" },
+                  { label: "Guides", href: "/hr/guides" },
+                  { label: "HR Software for Global Teams" },
+                ]} />
                 <nav aria-label="Breadcrumb" className="pt-8 pb-4">
                   <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                     <li>

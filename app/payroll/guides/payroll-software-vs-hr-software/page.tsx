@@ -6,6 +6,7 @@ import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResou
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl, getHrReviewUrl, getHrCompareUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -72,6 +73,12 @@ export default function PayrollSoftwareVsHrSoftwarePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px]">
+                <BreadcrumbListJsonLd items={[
+                  { label: "Home", href: "/" },
+                  { label: "Payroll", href: "/payroll" },
+                  { label: "Guides", href: "/payroll/guides" },
+                  { label: "Payroll Software vs HR Software" },
+                ]} />
                 <nav aria-label="Breadcrumb" className="pt-8 pb-4">
                   <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                     <li>

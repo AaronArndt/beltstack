@@ -3,25 +3,10 @@ import { getCrmReviewBySlug, getCrmReviewSlugs } from "@/lib/data/crmReviews";
 import { getCrmAlternativesPage } from "@/lib/data/crmAlternatives";
 import { getCrmReviewUrl, getCrmAlternativeUrl } from "@/lib/routes";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-import { StructuredData } from "@/components/StructuredData";
 import { ReviewPageClient } from "./ReviewPageClient";
 import type { Metadata } from "next";
 
 type Props = { params: Promise<{ slug: string }> };
-
-function softwareApplicationSchema(slug: string, data: NonNullable<ReturnType<typeof getCrmReviewBySlug>>) {
-  const url = `${SITE_URL}${getCrmReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    url,
-    ...(data.bestFor && { description: data.bestFor }),
-  };
-}
 
 export default async function CrmReviewPage({ params }: Props) {
   const { slug } = await params;
@@ -37,7 +22,6 @@ export default async function CrmReviewPage({ params }: Props) {
   };
   return (
     <>
-      <StructuredData data={softwareApplicationSchema(slug, data)} />
       <ReviewPageClient {...reviewProps} />
     </>
   );

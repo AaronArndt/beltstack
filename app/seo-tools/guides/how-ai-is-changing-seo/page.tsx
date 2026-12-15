@@ -6,6 +6,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -73,6 +74,12 @@ export default function HowAiIsChangingSeoPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px]">
+            <BreadcrumbListJsonLd items={[
+              { label: "Home", href: "/" },
+              { label: "SEO Tools", href: "/seo-tools" },
+              { label: "Guides", href: "/seo-tools/guides" },
+              { label: "How AI Is Changing SEO" },
+            ]} />
             <nav aria-label="Breadcrumb" className="pt-8 pb-4">
               <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                 <li>

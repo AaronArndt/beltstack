@@ -5,27 +5,6 @@ import { getHrAlternativesPage } from "@/lib/data/hrAlternatives";
 import type { Metadata } from "next";
 import { getHrReviewUrl, getHrAlternativeUrl } from "@/lib/routes";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-
-function softwareApplicationSchema(
-  slug: string,
-  data: NonNullable<ReturnType<typeof getHrReviewBySlug>>
-) {
-  const url = `${SITE_URL}${getHrReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    offers: {
-      "@type": "Offer",
-      price: data.startingPrice,
-      priceCurrency: "USD",
-      url,
-    },
-  };
-}
 
 export async function generateStaticParams() {
   const slugs = getHrReviewSlugs();
@@ -48,13 +27,6 @@ export default async function HrReviewPage({ params }: { params: Promise<{ slug:
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(softwareApplicationSchema(slug, data)),
-        }}
-      />
       <ReviewTemplate {...reviewProps} />
     </>
   );

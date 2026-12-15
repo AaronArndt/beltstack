@@ -1,8 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { SEO_YEAR, siteMetadata } from "@/lib/seo/siteMetadata";
-import { SITE_URL } from "@/lib/site";
-import { StructuredData } from "@/components/StructuredData";
 import {
   getReputationManagementReviewBySlug,
   getReputationManagementReviewSlugs,
@@ -12,22 +10,6 @@ import { getReputationManagementAlternativeUrl, getReputationManagementReviewUrl
 import { ReviewPageClient } from "./ReviewPageClient";
 
 type Props = { params: Promise<{ slug: string }> };
-
-function softwareApplicationSchema(
-  slug: string,
-  data: NonNullable<ReturnType<typeof getReputationManagementReviewBySlug>>
-) {
-  const url = `${SITE_URL}${getReputationManagementReviewUrl(slug)}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: data.toolName,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    url,
-    ...(data.bestFor && { description: data.bestFor }),
-  };
-}
 
 export default async function ReputationManagementReviewPage({ params }: Props) {
   const { slug } = await params;
@@ -43,7 +25,6 @@ export default async function ReputationManagementReviewPage({ params }: Props) 
   };
   return (
     <>
-      <StructuredData data={softwareApplicationSchema(slug, data)} />
       <ReviewPageClient {...reviewProps} />
     </>
   );

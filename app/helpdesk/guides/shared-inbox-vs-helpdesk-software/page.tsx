@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskResources";
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -39,6 +40,12 @@ export default function SharedInboxVsHelpdeskPage() {
       <main>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <article className="max-w-[720px]">
+            <BreadcrumbListJsonLd items={[
+              { label: "Home", href: "/" },
+              { label: "Helpdesk", href: "/helpdesk" },
+              { label: "Guides", href: "/helpdesk/guides" },
+              { label: "Shared Inbox vs Helpdesk Software" },
+            ]} />
             <nav aria-label="Breadcrumb" className="pt-8 pb-4">
               <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                 <li><Link href="/" className="text-gray-500 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded">Home</Link></li>

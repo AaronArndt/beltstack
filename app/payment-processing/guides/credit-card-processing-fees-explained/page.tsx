@@ -11,6 +11,7 @@ import {
   getPaymentProcessingReviewUrl,
 } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 const href = "/payment-processing/guides/credit-card-processing-fees-explained";
 
@@ -77,6 +78,12 @@ export default function CreditCardProcessingFeesExplainedPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-8 lg:pb-16">
             <article className="min-w-0 lg:col-span-8">
               <div className="max-w-[720px]">
+                <BreadcrumbListJsonLd items={[
+                  { label: "Home", href: "/" },
+                  { label: "Payment Processing", href: "/payment-processing" },
+                  { label: "Guides", href: "/payment-processing/guides" },
+                  { label: "Credit Card Processing Fees Explained" },
+                ]} />
                 <nav aria-label="Breadcrumb" className="pt-8 pb-4">
                   <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                     <li>

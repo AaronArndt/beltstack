@@ -5,6 +5,7 @@ import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsRes
 import { SEO_TOOLS_GUIDES } from "@/lib/data/seoToolsGuides";
 import { getSeoToolsBestForUrl, getSeoToolsReviewUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -35,6 +36,11 @@ export default function SeoToolsGuidesPage() {
       <main>
         <section className="bg-background">
           <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
+            <BreadcrumbListJsonLd items={[
+              { label: "Home", href: "/" },
+              { label: "SEO Tools", href: "/seo-tools" },
+              { label: "Guides" },
+            ]} />
             <nav aria-label="Breadcrumb" className="mb-4">
               <ol className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
                 <li>
