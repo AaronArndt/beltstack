@@ -10,6 +10,7 @@ import type {
 import { getCallTrackingCompareUrl, getCallTrackingReviewUrl } from "@/lib/routes";
 import { buildBestForMetaTitle } from "@/lib/seo/bestForTitles";
 import { useCasePhraseFromBestForTitle } from "@/lib/bestFor/useCasePhrase";
+import { CALL_TRACKING_FALLBACK_EDITORIAL } from "@/lib/data/callTrackingBestForFallbackEditorial";
 
 const GUIDES = "/call-tracking/guides";
 
@@ -370,6 +371,7 @@ const TRADE_CONFIGS: TradeConfig[] = [
 ];
 
 const TRADE_DEEP_OVERRIDES: Partial<Record<string, TradeDeepOverride>> = {
+  ...CALL_TRACKING_FALLBACK_EDITORIAL,
   "appliance-repair": {
     editorialGuidance: [
       { heading: "Tie calls to booked truck rolls", body: "Tag outcomes in CRM—warranty recall versus paid repair—so Google LSA and branded search are not given false credit for parts-delay frustration calls." },
