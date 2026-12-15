@@ -68,10 +68,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   const productA = data.productA.name;
   const productB = data.productB.name;
+  const title =
+    comparison === "adp-vs-gusto"
+      ? `ADP Workforce Now vs Gusto (${SEO_YEAR}): HR Features & Fit | BeltStack`
+      : `${productA} vs ${productB} (${SEO_YEAR}): Which Is Better? | BeltStack`;
+  const description =
+    comparison === "adp-vs-gusto"
+      ? "Compare ADP Workforce Now and Gusto by HR features, payroll capabilities, pricing models, and suitability for growing businesses."
+      : `Compare ${productA} vs ${productB} on pricing, features, ease of use, pros and cons, and ideal business fit for small businesses.`;
   return siteMetadata({
     path: getHrCompareUrlFromSlug(comparison),
-    title: `${productA} vs ${productB} (${SEO_YEAR}): Which Is Better? | BeltStack`,
-    description: `Compare ${productA} vs ${productB} on pricing, features, ease of use, pros and cons, and ideal business fit for small businesses.`,
+    title,
+    description,
   });
 }
 

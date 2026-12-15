@@ -89,7 +89,7 @@ function alt(slug: string, description: string) {
 type ReputationReviewEditorial = {
   bestFor: string;
   quickVerdict: string;
-  quickVerdictParagraphs: string[];
+  quickVerdictParagraphs: NonNullable<ReviewTemplateProps["quickVerdictParagraphs"]>;
   pros: string[];
   cons: string[];
   bestForEditorial: string;
@@ -248,6 +248,14 @@ const reviews: Record<string, ReputationManagementReviewData> = {
     quickVerdict:
       "Birdeye is BeltStack’s all-in-one reputation suite pick: it usually wins when you need one system across many locations, listings, and response workflows—not when you want the lightest owner-led tool.",
     quickVerdictParagraphs: [
+      {
+        before:
+          "Birdeye's pricing page does not display a dollar amount. Each bundle is shown as a per-location monthly price, and you request customized pricing with a business email on",
+        href: "https://birdeye.com/pricing/",
+        label: "Birdeye's pricing page",
+        after:
+          ". The page groups products into Jay, Myna, and Robin bundles and lists add-ons such as marketing automation, referrals, surveys, insights, competitors, ticketing, mass texting, and payments.",
+      },
       "BeltStack ranks Birdeye as the best all-in-one reputation suite and the hub’s “best all-in-one scale” pick. Best-for copy describes reputation, listings, and response management for scaling operations, with location-level review and response as the standout.",
       "Comparisons already spell out the tradeoffs: versus Podium, Birdeye is the broader multi-location option; versus NiceJob, it usually wins on feature breadth at scale while NiceJob wins on simplicity; versus Reputation.com, Birdeye is the common balance of breadth and usability; versus Grade.us, Birdeye is often better for in-house multi-location teams.",
       "The roundup’s own cons are that Birdeye can feel heavyweight and needs process ownership to realize value. If your bottleneck is SMS speed, start with the Podium comparison. If your bottleneck is enterprise policy and legal reporting, start with Reputation.com vs Birdeye.",
@@ -266,9 +274,9 @@ const reviews: Record<string, ReputationManagementReviewData> = {
     whoShouldAvoid:
       "Owner-led shops that want the easiest onboarding and a narrower review-growth tool. BeltStack consistently points those buyers to NiceJob or Broadly instead of a full suite.",
     pricingSummary:
-      "BeltStack lists Birdeye as Custom / quote. Quotes vary by footprint and modules; the roundup tells buyers to compare per-location economics rather than a headline monthly number.",
+      "Birdeye's pricing page does not show a dollar amount. The displayed unit is per location per month, and customized pricing is requested with a business email.",
     pricingTiers:
-      "BeltStack does not publish Birdeye plan names or dollar amounts. Treat pricing as a quote exercise by locations and modules.",
+      "The page presents three bundles: Jay for marketing, Myna for front desk, and Robin for customer experience. Add-ons listed there include marketing automation, referrals, surveys, insights, competitors, ticketing, mass texting, and payments. Confirm which bundle and add-ons a quote includes.",
     costVsCompetitors:
       "Podium is also quote-based; the documented difference is SMS-first communication versus suite breadth. NiceJob publishes a starting price (from ~$75/mo) and is the simpler, cheaper-looking alternative on paper. Reputation.com is enterprise / custom when governance leads the decision.",
     keyFeatures: [
@@ -324,7 +332,7 @@ const reviews: Record<string, ReputationManagementReviewData> = {
       },
       {
         q: "Why is Birdeye quote-priced?",
-        a: "BeltStack only records Custom / quote. Footprint and modules change the number; get a per-location quote rather than assuming a list price.",
+        a: "The official pricing page shows a per-location monthly unit and no dollar amount. Request customized pricing there, then confirm the bundle and add-ons in the quote.",
       },
     ],
     compareLinks: [

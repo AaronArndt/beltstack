@@ -365,7 +365,10 @@ export type ReviewTemplateProps = {
   /** Single paragraph (legacy) or use quickVerdictParagraphs for editorial */
   quickVerdict: string;
   /** Multi-paragraph quick verdict for editorial layout; overrides quickVerdict when set */
-  quickVerdictParagraphs?: string[];
+  quickVerdictParagraphs?: Array<
+    | string
+    | { before: string; href: string; label: string; after: string }
+  >;
   /** Category scores with explanations (Features, Pricing, Ease of Use, Support, Integrations) */
   ratingBreakdown?: RatingBreakdownItem[];
   pros: string[];
@@ -758,7 +761,24 @@ export function ReviewTemplate({
                 <div className="rounded-lg border border-stone-200/80 bg-white p-6 sm:p-8">
                   <div className="space-y-5 text-[15px] leading-relaxed text-neutral-700">
                     {verdictParagraphs.map((p, i) => (
-                      <p key={i}>{p}</p>
+                      <p key={i}>
+                        {typeof p === "string" ? (
+                          p
+                        ) : (
+                          <>
+                            {p.before}{" "}
+                            <a
+                              href={p.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo focus-visible:ring-offset-2 rounded"
+                            >
+                              {p.label}
+                            </a>
+                            {p.after}
+                          </>
+                        )}
+                      </p>
                     ))}
                   </div>
                 </div>

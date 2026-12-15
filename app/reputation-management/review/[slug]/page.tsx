@@ -35,10 +35,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const data = getReputationManagementReviewBySlug(slug);
   if (!data) return { title: "Reputation Management Software Reviews | BeltStack" };
   const name = data.toolName;
+  const title =
+    slug === "birdeye"
+      ? `Birdeye Review (${SEO_YEAR}): How Custom Pricing Works | BeltStack`
+      : `${name} Review (${SEO_YEAR}): Pricing, Features, Pros & Cons | BeltStack`;
+  const description =
+    slug === "birdeye"
+      ? "Learn how Birdeye's custom pricing works, what affects software costs, and whether its reputation management tools fit your business."
+      : `Read our ${name} review covering pricing, features, pros and cons, best use cases, and whether it’s worth it for small businesses.`;
   return siteMetadata({
     path: getReputationManagementReviewUrl(slug),
-    title: `${name} Review (${SEO_YEAR}): Pricing, Features, Pros & Cons | BeltStack`,
-    description: `Read our ${name} review covering pricing, features, pros and cons, best use cases, and whether it’s worth it for small businesses.`,
+    title,
+    description,
   });
 }
 

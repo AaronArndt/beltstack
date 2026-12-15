@@ -43,6 +43,9 @@ function bestAccountingSoftwareItemListSchema() {
 
 export const metadata: Metadata = siteMetadata({
   ...getBestSoftwareRoundupMeta("accounting"),
+  title: "Best Accounting Software (2026): Compare Costs & Features | BeltStack",
+  description:
+    "Compare QuickBooks Online, Xero, FreshBooks, Zoho Books, and Wave on pricing, invoicing, and reporting for service businesses.",
 });
 
 export default function BestAccountingSoftwareLayout({
