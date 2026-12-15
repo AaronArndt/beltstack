@@ -4,6 +4,13 @@ import { SocialLinks } from "@/components/SocialLinks";
 import type { Metadata } from "next";
 import { siteMetadata } from "@/lib/seo/siteMetadata";
 import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
+import {
+  formatUsd,
+  getPricingStudyPublication,
+  PRICING_STUDY_CSV_PATH,
+  PRICING_STUDY_PATH,
+} from "@/lib/research/pricing/publication";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = siteMetadata({
   path: "/media-kit",
@@ -28,6 +35,11 @@ function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: stri
 }
 
 export default function MediaKitPage() {
+  const study = getPricingStudyPublication();
+  const studyUrl = `${SITE_URL}${PRICING_STUDY_PATH}`;
+  const fsmSmaller = study.fsmMedians.smaller.median != null ? formatUsd(study.fsmMedians.smaller.median) : "n/a";
+  const fsmLarger = study.fsmMedians.larger.median != null ? formatUsd(study.fsmMedians.larger.median) : "n/a";
+  const citation = `BeltStack. "2026 Advertised vs. Usable Pricing Study." ${study.products} products BeltStack reviews across six software categories. Prices verified ${study.verifiedDisplay}. ${studyUrl}`;
   return (
     <div className="min-h-screen bg-background">
       <main>
@@ -176,6 +188,45 @@ export default function MediaKitPage() {
               <Link href="/privacy" className={linkClass}>
                 Privacy Policy
               </Link>
+              .
+            </p>
+          </div>
+        </section>
+
+        <section id="for-journalists" className="scroll-mt-section border-t border-stone-200/80 bg-white py-8 sm:py-11">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <SectionTitle sub="How to cite the pricing study.">For journalists and publishers</SectionTitle>
+            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+              BeltStack&apos;s advertised-versus-usable software pricing study compares the lowest public ongoing price with the cost of a frozen small-team workflow. The sample is {study.products} products BeltStack reviews across {study.categories} software categories. Prices were verified {study.verifiedDisplay}. It is a reviewed-product snapshot, not a market census.
+            </p>
+            <ul className="mt-4 max-w-3xl list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted-foreground sm:text-base">
+              <li>
+                <Link href={PRICING_STUDY_PATH} className={linkClass}>
+                  Complete research report
+                </Link>
+              </li>
+              <li>
+                <a href={PRICING_STUDY_CSV_PATH} className={linkClass} download>
+                  Download the dataset (CSV)
+                </a>
+              </li>
+              <li>
+                <Link href={`${PRICING_STUDY_PATH}#download`} className={linkClass}>
+                  Download publication graphics (SVG)
+                </Link>
+              </li>
+            </ul>
+            <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+              Cite the study as: {citation}
+            </p>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+              Keep the sample size, the {study.verifiedDisplay} verification date, and the denominator with any figure you quote. The field-service medians of {fsmSmaller} and {fsmLarger} use {study.fsmMedians.smaller.numericN} of {study.fsmMedians.smaller.n} products with a public usable dollar value. They are not a typical industry cost.
+            </p>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+              For questions or a correction, email{" "}
+              <a href={`mailto:${EMAIL}?subject=${encodeURIComponent("Pricing study inquiry")}`} className={linkClass}>
+                {EMAIL}
+              </a>
               .
             </p>
           </div>

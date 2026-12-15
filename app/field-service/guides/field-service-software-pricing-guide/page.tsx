@@ -6,6 +6,11 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
 import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+import {
+  formatUsd,
+  getPricingStudyPublication,
+  PRICING_STUDY_PATH,
+} from "@/lib/research/pricing/publication";
 import { BreadcrumbListJsonLd } from "@/components/BreadcrumbListJsonLd";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -23,8 +28,8 @@ const linkGreen =
 
 const FAQ_ITEMS = [
   {
-    q: "How much does field service software usually cost?",
-    a: "Most SMB-focused FSM tools start around $30–$100 per month for a small team, with per-user or per-tech pricing as you add office staff and technicians. Enterprise tools like ServiceTitan cost more and are usually sold via custom quotes.",
+    q: "Does an advertised field-service price cover the workflow?",
+    a: "Not always. An advertised entry price is the lowest public ongoing plan. A usable price is the plan that covers the workflow you need, such as scheduling, dispatch, a mobile app, invoicing, and payments. Some vendors publish the first number and require a higher plan or a quote for the second. The pricing study linked in this guide records that difference for products BeltStack reviews and does not turn the small public-price subset into a typical industry cost.",
   },
   {
     q: "What drives FSM pricing up or down?",
@@ -68,6 +73,9 @@ const SIDEBAR_ITEMS: GuideSidebarItem[] = [
 ];
 
 export default function FieldServiceSoftwarePricingGuidePage() {
+  const study = getPricingStudyPublication();
+  const fsmSmaller = study.fsmMedians.smaller.median != null ? formatUsd(study.fsmMedians.smaller.median) : "n/a";
+  const fsmLarger = study.fsmMedians.larger.median != null ? formatUsd(study.fsmMedians.larger.median) : "n/a";
   return (
     <div className="min-h-screen bg-white">
       <main>
@@ -134,6 +142,20 @@ export default function FieldServiceSoftwarePricingGuidePage() {
                       you expect fewer scheduling mistakes, faster invoicing, and better visibility into jobs and
                       technicians. But pricing pages can be confusing—especially when some vendors publish prices and
                       others only sell via demo and quote.
+                    </p>
+                    <p>
+                      An advertised entry price and a usable price answer different questions. The advertised price is
+                      the lowest public ongoing plan. The usable price is the plan that supports a defined workflow,
+                      such as scheduling, dispatch, mobile access, invoicing, and taking payment. In BeltStack&apos;s{" "}
+                      <Link href={PRICING_STUDY_PATH} className={linkGreen}>
+                        advertised vs. usable pricing study
+                      </Link>
+                      , prices verified {study.verifiedDisplay}, {study.fsmQuote.numerator} of {study.fsmQuote.denominator}{" "}
+                      reviewed field-service products required a quote for that usable workflow. Only{" "}
+                      {study.fsmVisibility.public} of {study.fsmQuote.denominator} had a public usable dollar value.
+                      Medians from that public subset ({fsmSmaller} and {fsmLarger}) describe {study.fsmMedians.smaller.numericN}{" "}
+                      of {study.fsmMedians.smaller.n} products. They are not a typical industry cost, and this guide does
+                      not use them as one.
                     </p>
                     <p>
                       This guide breaks down common FSM pricing models and where tools like{" "}

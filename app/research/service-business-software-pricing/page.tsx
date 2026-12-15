@@ -708,6 +708,26 @@ export default function ServiceBusinessSoftwarePricingPage() {
               </a>
               <span className="ml-2 text-sm text-muted-foreground">{study.csv.filename}</span>
             </p>
+            <Prose>
+              Three publication graphics use the same figures as this page, including sample denominators, the {study.verifiedDisplay} verification date, and the field-service limitation. The public-price medians are labeled as {study.fsmMedians.smaller.numericN} of {study.fsmMedians.smaller.n} products, not as a typical industry cost.
+            </Prose>
+            <ul className="mt-4 space-y-2 text-sm">
+              <li>
+                <a href={`${PATH}/graphics/key-findings`} className={linkClass} download>
+                  Download key findings (SVG)
+                </a>
+              </li>
+              <li>
+                <a href={`${PATH}/graphics/field-service-visibility`} className={linkClass} download>
+                  Download field-service visibility (SVG)
+                </a>
+              </li>
+              <li>
+                <a href={`${PATH}/graphics/category-snapshots`} className={linkClass} download>
+                  Download category snapshots (SVG)
+                </a>
+              </li>
+            </ul>
           </div>
         </section>
 
