@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { getReputationManagementReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/reputation-management/guides/reputation-management-for-contractors";
 const PODIUM_LOGO = "/Logos/podium.jpeg";
@@ -62,4 +63,5 @@ export default function Page() {
   );
 }
 
-export function generateMetadata() { return { title: "Reputation Management for Contractors | BeltStack", description: "Contractor-focused review workflows to improve trust and local conversion." }; }
+export function generateMetadata() { return {
+    ...canonicalMetadata("/reputation-management/guides/reputation-management-for-contractors"), title: "Reputation Management for Contractors | BeltStack", description: "Contractor-focused review workflows to improve trust and local conversion." }; }

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -156,6 +157,7 @@ export default function CrmVsErpPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/crm-vs-erp"),
     title: "CRM vs ERP: What's the Difference? | BeltStack Guide",
     description:
       "Learn how CRM and ERP differ in scope, when businesses need each, and how sales pipeline software integrates with finance and operations systems.",

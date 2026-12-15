@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCallTrackingResources } from "@/components/guides/RelatedCallTrackingResources";
 import { getCallTrackingBestForUrl, getCallTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/call-tracking/guides/call-tracking-vs-google-analytics";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -117,6 +118,7 @@ export default function CallTrackingVsGoogleAnalyticsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/call-tracking/guides/call-tracking-vs-google-analytics"),
     title: "Call Tracking vs Google Analytics | BeltStack",
     description: "When GA4 is enough, when you need call tracking, and how to avoid double-counting phone conversions.",
   };

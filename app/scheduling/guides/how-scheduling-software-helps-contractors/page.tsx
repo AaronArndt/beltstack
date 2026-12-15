@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getFieldServiceReviewUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -238,6 +239,7 @@ export default function HowSchedulingSoftwareHelpsContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-scheduling-software-helps-contractors"),
     title: "How Scheduling Software Helps Contractors | BeltStack Guide",
     description:
       "How general contractors and trade pros use scheduling for estimates, site visits, and reminders—and when to adopt field service management for crew dispatch.",

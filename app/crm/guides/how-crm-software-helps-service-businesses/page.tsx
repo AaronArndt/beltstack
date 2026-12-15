@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -127,6 +128,7 @@ export default function HowCrmSoftwareHelpsServiceBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-crm-software-helps-service-businesses"),
     title: "How CRM Software Helps Service Businesses | BeltStack Guide",
     description:
       "Learn how CRM helps service businesses with estimates, repeat customers, and sales follow-up—and how it pairs with field service software.",

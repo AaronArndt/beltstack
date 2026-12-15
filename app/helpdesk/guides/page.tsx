@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskResources";
 import { HELPDESK_GUIDES } from "@/lib/data/helpdeskGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -113,6 +114,7 @@ export default function HelpdeskGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/helpdesk/guides"),
     title: "Helpdesk Software Guides | BeltStack",
     description:
       "Learn how helpdesk software works, who it's for, and how to choose the right platform for small businesses, startups, ecommerce, and SaaS support teams.",

@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -245,6 +246,7 @@ export default function WhatAreThe4TypesOfInventoryManagementPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/what-are-the-4-types-of-inventory-management"),
     title: "4 Types of Inventory Management Explained | BeltStack Guide",
     description:
       "Learn the four types of inventory management—periodic, perpetual, JIT, and MRP—and how to choose the right approach and software for your business.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/can-you-keep-using-quicken-without-a-subscription";
 
@@ -156,6 +157,7 @@ export default function CanYouKeepUsingQuickenWithoutASubscriptionPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/can-you-keep-using-quicken-without-a-subscription"),
     title: "Can You Keep Using Quicken Without a Subscription? | BeltStack Guide",
     description:
       "What happens when your Quicken subscription ends: Simplifi vs Desktop access, export steps before canceling, and alternatives if you stop paying in 2026.",

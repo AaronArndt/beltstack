@@ -1,4 +1,5 @@
 import { BestForHubTemplate } from "@/components/best/BestForHubTemplate";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const SCENARIOS = [
   {
@@ -196,6 +197,7 @@ export default function TimeTrackingBestForIndexPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/time-tracking/best-for"),
     title: "Best Time Tracking Software by Use Case | BeltStack",
     description:
       "Browse our best time tracking software picks by use case, including freelancers, agencies, consultants, small businesses, and remote teams.",

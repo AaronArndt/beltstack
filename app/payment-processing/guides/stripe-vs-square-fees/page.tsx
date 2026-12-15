@@ -10,6 +10,7 @@ import {
   getPaymentProcessingCompareUrl,
   getPaymentProcessingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/payment-processing/guides/stripe-vs-square-fees";
 
@@ -213,6 +214,7 @@ export default function StripeVsSquareFeesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payment-processing/guides/stripe-vs-square-fees"),
     title: "Stripe vs Square Fees | BeltStack",
     description: "Fee scenarios for contractors: card-present vs online, average ticket effects, and how to compute effective rate.",
   };

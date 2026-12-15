@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -247,6 +248,7 @@ export default function WhenBusinessesOutgrowSpreadsheetsForFieldServicePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/when-businesses-outgrow-spreadsheets-for-field-service"),
     title: "When Businesses Outgrow Spreadsheets for Field Service | BeltStack Guide",
     description:
       "Learn when spreadsheets stop working for field service: dispatch conflicts, mobile gaps, slow invoicing, migration sequencing, and how to choose FSM software without a painful rollout.",

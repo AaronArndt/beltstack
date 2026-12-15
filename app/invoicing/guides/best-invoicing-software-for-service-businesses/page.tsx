@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -172,6 +173,7 @@ export default function BestInvoicingSoftwareForServiceBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/best-invoicing-software-for-service-businesses"),
     title: "Best Invoicing Software for Service Businesses (2026) | BeltStack Guide",
     description:
       "Compare the best invoicing software for service businesses: FreshBooks, QuickBooks, and Wave for mobile billing, online payments, reminders, recurring plans, and accounting sync.",

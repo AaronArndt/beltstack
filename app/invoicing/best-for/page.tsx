@@ -4,6 +4,7 @@ import {
   getInvoicingBestForHubTradeLinks,
   INVOICING_BEST_FOR_ROUNDUP_HUB_LINK,
 } from "@/lib/data/invoicingBestForHub";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 export default function InvoicingBestForPage() {
   return (
@@ -34,6 +35,7 @@ export default function InvoicingBestForPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/best-for"),
     title: "Best Invoicing Software by Use Case | BeltStack",
     description:
       "Browse best invoicing software by use case and trade: freelancers, small business, agencies, contractors, consultants, HVAC, plumbing, electricians, construction, and more.",

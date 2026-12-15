@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -221,6 +222,7 @@ export default function InventoryForecastingExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/inventory-forecasting-explained"),
     title: "Inventory Forecasting Explained | BeltStack Guide",
     description:
       "Learn inventory forecasting—demand methods, safety stock, AI-assisted planning, turnover benchmarks, and ecommerce-specific forecasting with inventory software.",

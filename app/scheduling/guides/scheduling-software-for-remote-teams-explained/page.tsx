@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -174,6 +175,7 @@ export default function SchedulingSoftwareForRemoteTeamsExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/scheduling-software-for-remote-teams-explained"),
     title: "Scheduling Software for Remote Teams Explained | BeltStack Guide",
     description:
       "Learn how remote teams evaluate scheduling software for timezone coordination, coverage planning, and integration with CRM, payroll, and time tracking.",

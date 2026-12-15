@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { getReputationManagementReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/reputation-management/guides/how-to-get-more-google-reviews";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -89,5 +90,6 @@ export default function Page() {
 }
 
 export function generateMetadata() {
-  return { title: "How to Get More Google Reviews | BeltStack", description: "Review request systems for local service businesses that improve Google review velocity." };
+  return {
+    ...canonicalMetadata("/reputation-management/guides/how-to-get-more-google-reviews"), title: "How to Get More Google Reviews | BeltStack", description: "Review request systems for local service businesses that improve Google review velocity." };
 }

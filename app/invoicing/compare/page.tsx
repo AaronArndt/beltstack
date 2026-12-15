@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/invoicingComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getInvoicingComparisonSlugs, getInvoicingComparisonBySlug);
 
@@ -226,6 +227,7 @@ export default function InvoicingCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/invoicing/compare"),
   title: "Compare Invoicing Software (2026)",
   description:
     "Compare invoicing software side-by-side including FreshBooks, QuickBooks, Wave, Zoho Invoice, Xero, and more.",

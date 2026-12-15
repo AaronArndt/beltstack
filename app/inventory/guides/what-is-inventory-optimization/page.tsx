@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -230,6 +231,7 @@ export default function WhatIsInventoryOptimizationPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/what-is-inventory-optimization"),
     title: "What Is Inventory Optimization? | BeltStack Guide",
     description:
       "Learn inventory optimization—balancing service levels and carrying cost with forecasting, ABC analysis, replenishment rules, and inventory software.",

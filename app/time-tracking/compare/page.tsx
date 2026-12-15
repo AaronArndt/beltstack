@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/timeTrackingComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getTimeTrackingComparisonSlugs, getTimeTrackingComparison);
 
@@ -283,6 +284,7 @@ export default function TimeTrackingCompareHubPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/time-tracking/compare"),
     title: "Time Tracking Software Comparisons | BeltStack",
     description:
       "Compare time tracking tools side by side: Toggl vs Harvest, Clockify vs Toggl, Hubstaff vs Time Doctor, monitoring vs lightweight trackers, and AI timesheets vs invoicing-first apps.",

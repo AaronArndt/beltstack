@@ -1,4 +1,5 @@
 import { BestForHubTemplate } from "@/components/best/BestForHubTemplate";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const SCENARIOS = [
   {
@@ -202,6 +203,7 @@ export default function HrBestForIndexPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/hr/best-for"),
     title: "Best HR Software by Use Case | BeltStack",
     description:
       "Browse our best HR software picks by use case, including freelancers, small businesses, startups, agencies, and global teams.",

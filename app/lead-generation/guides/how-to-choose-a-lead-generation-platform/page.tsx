@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedLeadGenerationResources } from "@/components/guides/RelatedLeadGenerationResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -116,5 +117,6 @@ export default function HowToChooseLeadGenPlatformPage() {
 }
 
 export function generateMetadata() {
-  return { title: "How to Choose a Lead Generation Platform | BeltStack", description: "Evaluate lead vendors using economics and operations—not marketing hype." };
+  return {
+    ...canonicalMetadata("/lead-generation/guides/how-to-choose-a-lead-generation-platform"), title: "How to Choose a Lead Generation Platform | BeltStack", description: "Evaluate lead vendors using economics and operations—not marketing hype." };
 }

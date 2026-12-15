@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -245,6 +246,7 @@ export default function HowBusinessesReduceSchedulingConflictsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-businesses-reduce-scheduling-conflicts"),
     title: "How Businesses Reduce Scheduling Conflicts | BeltStack Guide",
     description:
       "Learn how businesses reduce scheduling conflicts with calendar sync, buffers, team routing, and audits—practical steps to stop double bookings and overlapping staff.",

@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedEmailMarketingResources } from "@/components/guides/RelatedEmailMarketingResources";
 import { EMAIL_MARKETING_GUIDE_SIDEBAR_ITEMS } from "@/lib/data/emailMarketingGuideSidebar";
 import { getEmailMarketingCompareUrl, getEmailMarketingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/email-marketing/guides/email-deliverability-spf-dkim-dmarc";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -77,6 +78,7 @@ export default function EmailDeliverabilitySpfDkimDmarcPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/email-marketing/guides/email-deliverability-spf-dkim-dmarc"),
     title: "Email Deliverability: SPF, DKIM & DMARC Explained | BeltStack",
     description:
       "Learn SPF, DKIM, and DMARC for small business email—what DNS records do, how ESPs use them, and how to validate setup without breaking mail.",

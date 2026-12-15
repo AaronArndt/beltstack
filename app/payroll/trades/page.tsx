@@ -1,4 +1,7 @@
 import Link from "next/link";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+
+export const metadata = canonicalMetadata("/payroll/trades");
 
 export default function TradesPage() {
   return (

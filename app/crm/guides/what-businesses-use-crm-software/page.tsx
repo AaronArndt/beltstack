@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -149,6 +150,7 @@ export default function WhatBusinessesUseCrmSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/what-businesses-use-crm-software"),
     title: "What Businesses Use CRM Software? | BeltStack Guide",
     description:
       "Learn which industries, team types, and company sizes use CRM software—from startups and agencies to enterprise sales organizations.",

@@ -1,5 +1,6 @@
 import { BestForHubRelatedLinks, BestForHubTemplate } from "@/components/best/BestForHubTemplate";
 import { getHelpdeskBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const SCENARIOS = [
   {
@@ -179,6 +180,7 @@ export default function HelpdeskBestForIndexPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/helpdesk/best-for"),
     title: "Best Helpdesk Software by Use Case | BeltStack",
     description:
       "Browse our best helpdesk software picks by trade and business type, including HVAC, plumbing, electrical, roofing, and other field-service teams.",

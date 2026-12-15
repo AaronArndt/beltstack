@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedTimeTrackingResources } from "@/components/guides/RelatedTimeTrackingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getTimeTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -80,6 +81,7 @@ export default function TrackingBillableHoursPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/time-tracking/guides/tracking-billable-hours"),
     title: "Tracking Billable Hours | BeltStack Guide",
     description: "Best practices for tracking billable vs non-billable time, setting hourly rates, and avoiding missed revenue.",
   };

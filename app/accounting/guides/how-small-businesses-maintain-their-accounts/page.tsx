@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/how-small-businesses-maintain-their-accounts";
 
@@ -183,6 +184,7 @@ export default function HowSmallBusinessesMaintainTheirAccountsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/how-small-businesses-maintain-their-accounts"),
     title: "How Small Businesses Maintain Their Accounts | BeltStack Guide",
     description:
       "How small businesses maintain accounts: monthly close steps, reconciliation habits, and software that keeps books tax-ready year-round.",

@@ -10,6 +10,7 @@ import {
   getPaymentProcessingCompareUrl,
   getPaymentProcessingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/payment-processing/guides/how-to-choose-a-payment-processor";
 
@@ -232,6 +233,7 @@ export default function HowToChooseAPaymentProcessorPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payment-processing/guides/how-to-choose-a-payment-processor"),
     title: "How to Choose a Payment Processor | BeltStack",
     description:
       "Checklist for contractors: channels, hardware, reserves, accounting sync, and effective rate when choosing payment processing.",

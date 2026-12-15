@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -369,6 +370,7 @@ export default function HowRouteOptimizationSoftwareWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-route-optimization-software-works"),
     title: "How Route Optimization Software Works | BeltStack Guide",
     description:
       "Learn how route optimization software works: inputs, optimization runs, dispatch handoffs, mobile execution, and how to evaluate routing in FSM tools.",

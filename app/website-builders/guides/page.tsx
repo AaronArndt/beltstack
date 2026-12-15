@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { WEBSITE_BUILDERS_GUIDES } from "@/lib/data/websiteBuildersGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -66,6 +67,7 @@ export default function WebsiteBuildersGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/website-builders/guides"),
     title: "Website Builder Guides | BeltStack",
     description:
       "Learn how service businesses should evaluate website builders, local SEO fit, and conversion-focused website strategy.",

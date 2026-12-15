@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -182,6 +183,7 @@ export default function HowInvoiceRemindersWorkPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-invoice-reminders-work"),
     title: "How Invoice Reminders Work | BeltStack Guide",
     description:
       "How invoice reminders work: pre-due and overdue types, recommended cadence, message best practices, when to pause automation, and links to tracking and payment guides.",

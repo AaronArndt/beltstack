@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -186,6 +187,7 @@ export default function HowBusinessesTrackUnpaidInvoicesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-businesses-track-unpaid-invoices"),
     title: "How Businesses Track Unpaid Invoices | BeltStack Guide",
     description:
       "Learn how businesses track unpaid invoices with status workflows, A/R aging reports, key metrics, and collections ownership—plus when to pair tracking with reminders and reconciliation.",

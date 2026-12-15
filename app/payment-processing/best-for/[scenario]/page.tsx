@@ -5,6 +5,7 @@ import {
   getPaymentProcessingBestForSeoMeta,
   getPaymentProcessingBestForSlugs,
 } from "@/lib/data/paymentProcessingBestForPages";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 type Props = { params: Promise<{ scenario: string }> };
 
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: Props) {
   if (!props) return { title: "Best Payment Processing" };
   const seo = getPaymentProcessingBestForSeoMeta(scenario);
   return {
+    ...canonicalMetadata(`/payment-processing/best-for/${scenario}`),
     title: `${props.title} | BeltStack`,
     description: seo?.description ?? props.subtitle,
     ...(seo?.keywords?.length ? { keywords: seo.keywords } : {}),

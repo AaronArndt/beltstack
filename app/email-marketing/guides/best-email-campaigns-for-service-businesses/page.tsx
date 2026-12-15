@@ -10,6 +10,7 @@ import {
   getEmailMarketingCompareUrl,
   getEmailMarketingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/email-marketing/guides/best-email-campaigns-for-service-businesses";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -166,6 +167,7 @@ export default function BestEmailCampaignsForServiceBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/email-marketing/guides/best-email-campaigns-for-service-businesses"),
     title: "Best Email Campaigns for Service Businesses | BeltStack",
     description: "Campaign types that work for trades and local services—post-job flows, nurture, seasonal pushes, win-backs, and referrals.",
   };

@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -279,6 +280,7 @@ export default function HowToRankInGoogleMapsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-to-rank-in-google-maps"),
     title: "How to Rank in Google Maps (2026) | Local Pack SEO for Service Businesses | BeltStack",
     description:
       "What affects Google Maps rankings: relevance, distance, prominence, GBP optimization, reviews, citations, and tools (BrightLocal, Whitespark). No gimmicks—what works for contractors and local services.",

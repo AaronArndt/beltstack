@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -281,6 +282,7 @@ export default function CommonProblemsFieldServiceSoftwareSolvesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/common-problems-field-service-software-solves"),
     title: "Common Problems Field Service Software Solves | BeltStack Guide",
     description:
       "Learn the operational problems field service software solves: scheduling chaos, dispatch visibility, missing field docs, and slow invoicing.",

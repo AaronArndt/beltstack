@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -161,6 +162,7 @@ export default function WhatIsCollaborativeCrmPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/what-is-collaborative-crm"),
     title: "What Is Collaborative CRM? | BeltStack Guide",
     description:
       "What is collaborative CRM? Sharing customer context across sales, marketing, support, and partners—mechanisms, benefits, and tools for coherent handoffs in 2026.",

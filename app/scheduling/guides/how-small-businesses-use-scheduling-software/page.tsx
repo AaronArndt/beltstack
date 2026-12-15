@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -262,6 +263,7 @@ export default function HowSmallBusinessesUseSchedulingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-small-businesses-use-scheduling-software"),
     title: "How Small Businesses Use Scheduling Software | BeltStack Guide",
     description:
       "Learn how small businesses use scheduling software: solo launch, team growth, common workflows, and when to upgrade from free to paid booking tools.",

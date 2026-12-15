@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { getReputationManagementReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/reputation-management/guides/google-reviews-vs-yelp-reviews";
 const PODIUM_LOGO = "/Logos/podium.jpeg";
@@ -63,4 +64,5 @@ export default function Page() {
   );
 }
 
-export function generateMetadata() { return { title: "Google Reviews vs Yelp Reviews | BeltStack", description: "How local service businesses should prioritize Google and Yelp review channels." }; }
+export function generateMetadata() { return {
+    ...canonicalMetadata("/reputation-management/guides/google-reviews-vs-yelp-reviews"), title: "Google Reviews vs Yelp Reviews | BeltStack", description: "How local service businesses should prioritize Google and Yelp review channels." }; }

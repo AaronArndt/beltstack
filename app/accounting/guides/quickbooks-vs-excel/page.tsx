@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/quickbooks-vs-excel";
 
@@ -177,6 +178,7 @@ export default function QuickBooksVsExcelPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/quickbooks-vs-excel"),
     title: "QuickBooks vs Excel: Which Is Better? (2026) | BeltStack",
     description:
       "Compare QuickBooks vs Excel for small business—reconciliation, invoicing, CPA handoffs, when to migrate from spreadsheets, and using Excel for models only.",

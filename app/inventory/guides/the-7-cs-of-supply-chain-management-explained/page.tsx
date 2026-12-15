@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -245,6 +246,7 @@ export default function The7CsOfSupplyChainManagementExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/the-7-cs-of-supply-chain-management-explained"),
     title: "The 7 Cs of Supply Chain Management | BeltStack Guide",
     description:
       "Learn the seven Cs of supply chain management—cash, cost, consistency, control, customer, communication, and commitment—and how inventory software supports each.",

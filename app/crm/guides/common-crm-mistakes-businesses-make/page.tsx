@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -138,6 +139,7 @@ export default function CommonCrmMistakesBusinessesMakePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/common-crm-mistakes-businesses-make"),
     title: "Common CRM Mistakes Businesses Make | BeltStack Guide",
     description:
       "Avoid common CRM mistakes: overbuying features, poor data hygiene, weak adoption, bad pipeline design, and leadership gaps that undermine ROI.",

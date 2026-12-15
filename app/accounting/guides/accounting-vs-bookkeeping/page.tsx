@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match payroll guide pages) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -272,6 +273,7 @@ export default function AccountingVsBookkeepingGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/accounting-vs-bookkeeping"),
     title: "Accounting vs Bookkeeping | BeltStack Guide",
     description:
       "Learn the difference between accounting and bookkeeping, where accounting software fits, and which roles your business may need as you grow.",

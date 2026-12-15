@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { BestForPageWithStructuredData } from "@/components/best/BestForPageWithStructuredData";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 import {
   ACCOUNTING_TRADE_BEST_FOR_BY_SLUG,
   getAccountingTradeMetaKeywords,
@@ -36,6 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const keywords = getAccountingTradeMetaKeywords(scenario);
 
   return {
+    ...canonicalMetadata(`/accounting/best-for/${scenario}`),
     title: `${pageProps.title} | BeltStack`,
     description: pageProps.subtitle,
     ...(keywords?.length ? { keywords } : {}),

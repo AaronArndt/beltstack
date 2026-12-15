@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -170,6 +171,7 @@ export default function HowSchedulingSoftwareIntegratesWithCrmSystemsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-scheduling-software-integrates-with-crm-systems"),
     title: "How Scheduling Software Integrates With CRM Systems | BeltStack Guide",
     description:
       "Learn how businesses connect scheduling software with CRM systems to improve lead follow-up, pipeline visibility, and customer lifecycle workflows.",

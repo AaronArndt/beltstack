@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -179,6 +180,7 @@ export default function CommonInvoiceMistakesGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/common-invoice-mistakes-small-businesses-make"),
     title: "Common Invoice Mistakes Small Businesses Make | BeltStack Guide",
     description:
       "Common invoice mistakes small businesses make—late sends, missing POs, weak terms—and practical controls to fix them, cut disputes, and get paid faster.",

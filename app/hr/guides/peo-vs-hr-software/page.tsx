@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHrResources } from "@/components/guides/RelatedHrResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getHrReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -318,6 +319,7 @@ export default function PeoVsHrSoftwareGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/hr/guides/peo-vs-hr-software"),
     title: "PEO vs HR Software | BeltStack Guide",
     description:
       "Understand the differences between PEOs and HR software, including costs, responsibilities, and when each approach fits.",

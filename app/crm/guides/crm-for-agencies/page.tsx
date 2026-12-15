@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -121,5 +122,6 @@ export default function CrmForAgenciesPage() {
 }
 
 export function generateMetadata() {
-  return { title: "CRM for Agencies | BeltStack Guide", description: "How agencies use CRM to manage multiple clients, pipelines, reporting, and team collaboration—with recommendations for HubSpot, Monday, and more." };
+  return {
+    ...canonicalMetadata("/crm/guides/crm-for-agencies"), title: "CRM for Agencies | BeltStack Guide", description: "How agencies use CRM to manage multiple clients, pipelines, reporting, and team collaboration—with recommendations for HubSpot, Monday, and more." };
 }

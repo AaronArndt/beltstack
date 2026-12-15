@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -249,6 +250,7 @@ export default function CommonSchedulingMistakesBusinessesMakePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/common-scheduling-mistakes-businesses-make"),
     title: "Common Scheduling Mistakes Businesses Make | BeltStack Guide",
     description:
       "Avoid common scheduling mistakes: tool sprawl, wrong durations, weak reminders, and buying appointment vs shift vs field service tools for the wrong workflow.",

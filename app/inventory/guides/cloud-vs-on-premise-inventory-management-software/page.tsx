@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -231,6 +232,7 @@ export default function CloudVsOnPremiseInventoryManagementSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/cloud-vs-on-premise-inventory-management-software"),
     title: "Cloud vs On-Premise Inventory Software | BeltStack Guide",
     description:
       "Compare cloud and on-premise inventory management software on deployment speed, integrations, mobile access, security, and total cost of ownership.",

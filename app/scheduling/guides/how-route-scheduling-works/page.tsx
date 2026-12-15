@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -225,6 +226,7 @@ export default function HowRouteSchedulingWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-route-scheduling-works"),
     title: "How Route Scheduling Works | BeltStack Guide",
     description:
       "Learn how route scheduling assigns and sequences mobile service stops, how it differs from appointment booking, and when to add route optimization.",

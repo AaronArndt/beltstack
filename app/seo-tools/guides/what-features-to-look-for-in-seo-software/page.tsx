@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -264,6 +265,7 @@ export default function WhatFeaturesToLookForInSeoSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/what-features-to-look-for-in-seo-software"),
     title: "What Features to Look for in SEO Software (2026) | Buying Checklist | BeltStack",
     description:
       "SEO software features that matter for SMBs—audits, keywords, rank tracking, local grids, quotas, and trial checklist—plus when Semrush, Ahrefs, BrightLocal, or SE Ranking fit.",

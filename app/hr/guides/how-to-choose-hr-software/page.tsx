@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHrResources } from "@/components/guides/RelatedHrResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getHrReviewUrl, getHrCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -413,6 +414,7 @@ export default function HowToChooseHrSoftwareGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/hr/guides/how-to-choose-hr-software"),
     title: "How to Choose HR Software | BeltStack Guide",
     description:
       "Key factors when comparing HR platforms, plus a practical process for shortlisting and testing HR software.",

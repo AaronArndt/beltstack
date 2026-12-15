@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -116,6 +117,7 @@ export default function RecurringInvoicingExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/recurring-invoicing-explained"),
     title: "Recurring Invoicing Explained | BeltStack Guide",
     description:
       "What recurring invoicing is, when businesses use it, and how tools automate subscriptions, retainers, and billing schedules.",

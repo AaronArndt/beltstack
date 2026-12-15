@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedPosResources } from "@/components/guides/RelatedPosResources";
 import { POS_GUIDE_SIDEBAR_ITEMS, POS_GUIDE_RELATED_ITEMS } from "@/lib/data/posGuides";
 import { getPosReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -131,6 +132,7 @@ export default function PosVsPaymentProcessorGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/pos/guides/pos-vs-payment-processor"),
     title: "POS vs Payment Processor | BeltStack Guide",
     description: "The difference between POS software and payment gateways—and when you need each.",
   };

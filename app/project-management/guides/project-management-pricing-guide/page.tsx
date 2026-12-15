@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedProjectManagementResources } from "@/components/guides/RelatedProjectManagementResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getProjectManagementReviewUrl, getProjectManagementCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -156,6 +157,7 @@ export default function ProjectManagementPricingGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/project-management/guides/project-management-pricing-guide"),
     title: "Project Management Software Pricing Guide | BeltStack Guide",
     description: "Understand how project management tools are priced: free tiers, per-user plans, and what to expect at your team size.",
   };

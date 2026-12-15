@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -140,6 +141,7 @@ export default function HowBusinessesMigrateToANewCrmPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-businesses-migrate-to-a-new-crm"),
     title: "How Businesses Migrate to a New CRM | BeltStack Guide",
     description:
       "Learn how to migrate to a new CRM: data cleanup, field mapping, import, integrations, training, and cutover without losing pipeline.",

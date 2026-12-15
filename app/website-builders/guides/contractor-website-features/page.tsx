@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedWebsiteBuildersResources } from "@/components/guides/RelatedWebsiteBuildersResources";
 import { getWebsiteBuildersReviewUrl, getWebsiteBuildersCompareUrl, getWebsiteBuildersBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -159,6 +160,7 @@ export default function ContractorWebsiteFeaturesGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/website-builders/guides/contractor-website-features"),
     title: "Contractor Website Features | BeltStack Guide",
     description:
       "Contractor website feature checklist for local SEO and lead conversion: service pages, trust signals, forms, CTAs, and mobile-first structure.",

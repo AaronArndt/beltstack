@@ -6,6 +6,7 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskResources";
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
 import { HELPDESK_LOGOS } from "@/lib/data/helpdeskHubData";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -112,6 +113,7 @@ export default function HelpdeskForEcommercePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/helpdesk/guides/helpdesk-software-for-ecommerce"),
     title: "Helpdesk Software for Ecommerce | BeltStack Guide",
     description: "Order-related support, customer history, store integrations, and handling high volume. Top picks: Gorgias, Zendesk, Freshdesk for ecommerce teams.",
   };

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -347,6 +348,7 @@ export default function ExamplesOfFieldServiceBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/examples-of-field-service-businesses"),
     title: "Examples of Field Service Businesses | BeltStack Guide",
     description:
       "See examples of field service businesses—HVAC, plumbing, landscaping, pest control, and commercial maintenance—and how workflows differ.",

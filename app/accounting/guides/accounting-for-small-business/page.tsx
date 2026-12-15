@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match payroll guide pages) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -280,6 +281,7 @@ export default function AccountingForSmallBusinessGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/accounting-for-small-business"),
     title: "Accounting for Small Business | BeltStack Guide",
     description:
       "Learn why small businesses use accounting software, which features matter most, and how to choose a platform that fits your size and workflow.",

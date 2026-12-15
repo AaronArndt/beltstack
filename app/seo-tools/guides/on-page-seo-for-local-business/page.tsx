@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -264,6 +265,7 @@ export default function OnPageSeoForLocalBusinessPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/on-page-seo-for-local-business"),
     title: "On-Page SEO for Local Business (2026) | Service Pages & Titles | BeltStack",
     description:
       "On-page SEO for local companies: service and city pages, title tags, internal links, schema basics, and tools (Search Console, Semrush, Ahrefs, SE Ranking) sized for service businesses.",

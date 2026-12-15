@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/callTrackingComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getCallTrackingComparisonSlugs, getCallTrackingComparisonBySlug);
 
@@ -187,6 +188,7 @@ export default function CallTrackingCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/call-tracking/compare"),
   title: "Call Tracking Software Comparisons (2026)",
   description: "Compare CallRail, CallTrackingMetrics, WhatConverts, Ringba, Invoca, and more for local service businesses.",
 };

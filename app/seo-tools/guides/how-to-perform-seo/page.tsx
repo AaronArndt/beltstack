@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -255,6 +256,7 @@ export default function HowToPerformSeoPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-to-perform-seo"),
     title: "How to Perform SEO (2026) | 5-Step Execution Playbook | BeltStack",
     description:
       "Step-by-step SEO execution: diagnose with Search Console, research intent, on-page and local fixes, citation and GBP work, monthly measurement, and when to add Semrush, Ahrefs, or BrightLocal.",

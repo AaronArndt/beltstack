@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -238,6 +239,7 @@ export default function WhatFeaturesToLookForInInventoryManagementSoftwarePage()
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/what-features-to-look-for-in-inventory-management-software"),
     title: "What Features to Look for in Inventory Management Software | BeltStack Guide",
     description:
       "Inventory software feature checklist: core tracking, barcode and warehouse workflows, integrations, reporting—and how to pair it with a structured vendor evaluation.",

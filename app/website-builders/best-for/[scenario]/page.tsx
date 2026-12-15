@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 import { BestForPageWithStructuredData } from "@/components/best/BestForPageWithStructuredData";
 import {
   WEBSITE_BUILDERS_BEST_FOR_METADATA_BY_SLUG,
@@ -28,6 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
   return {
+    ...canonicalMetadata(`/website-builders/best-for/${scenario}`),
     title: meta?.title ?? `${pageProps.title} | BeltStack`,
     description: meta?.description ?? pageProps.subtitle,
     keywords: meta?.keywords,

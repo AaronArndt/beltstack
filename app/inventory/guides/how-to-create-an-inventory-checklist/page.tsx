@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -221,6 +222,7 @@ export default function HowToCreateAnInventoryChecklistPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/how-to-create-an-inventory-checklist"),
     title: "How to Create an Inventory Checklist | BeltStack Guide",
     description:
       "Create inventory checklists for receiving, put-away, picking, and cycle counts—with ABC schedules, accuracy practices, and software that digitizes workflows.",

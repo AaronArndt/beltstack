@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -227,6 +228,7 @@ export default function WhatsAGoodInventoryTurnoverRatioPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/whats-a-good-inventory-turnover-ratio"),
     title: "What's a Good Inventory Turnover Ratio? | BeltStack Guide",
     description:
       "Learn how to calculate inventory turnover ratio, industry benchmarks, when higher turnover helps or hurts, and how software tracks stock efficiency.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingCompareUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/does-google-have-something-like-quickbooks";
 
@@ -176,6 +177,7 @@ export default function DoesGoogleHaveSomethingLikeQuickBooksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/does-google-have-something-like-quickbooks"),
     title: "Does Google Have Something Like QuickBooks? | BeltStack Guide",
     description:
       "No Google QuickBooks equivalent exists—compare Workspace vs real accounting software, see QuickBooks-style alternatives, and learn how owners pair Gmail with QBO.",

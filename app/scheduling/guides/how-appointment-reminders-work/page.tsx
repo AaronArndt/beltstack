@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -229,6 +230,7 @@ export default function HowAppointmentRemindersWorkPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-appointment-reminders-work"),
     title: "How Appointment Reminders Work | BeltStack Guide",
     description:
       "Learn how scheduling software sends confirmations and timed email or SMS reminders, plus reschedule links and policies that reduce no-shows.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -178,6 +179,7 @@ export default function ContactManagementVsCrmExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/contact-management-vs-crm-explained"),
     title: "Contact Management vs CRM Explained | BeltStack Guide",
     description:
       "Contact management vs CRM explained: what each does, side-by-side differences, when to upgrade, and best tools that bridge contacts and pipeline in 2026.",

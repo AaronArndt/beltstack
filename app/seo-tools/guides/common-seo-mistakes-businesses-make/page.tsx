@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -274,6 +275,7 @@ export default function CommonSeoMistakesBusinessesMakePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/common-seo-mistakes-businesses-make"),
     title: "Common SEO Mistakes Businesses Make (2026) | Fixes & Prevention | BeltStack",
     description:
       "Frequent SEO errors for SMBs—indexing neglect, GBP drift, thin city pages, tool overlap, and bad measurement—with recovery order and Search Console, Semrush, BrightLocal fixes.",

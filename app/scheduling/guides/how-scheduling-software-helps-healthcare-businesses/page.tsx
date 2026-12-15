@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -212,6 +213,7 @@ export default function HowSchedulingSoftwareHelpsHealthcareBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-scheduling-software-helps-healthcare-businesses"),
     title: "How Scheduling Software Helps Healthcare Businesses | BeltStack Guide",
     description:
       "How clinics and healthcare practices use scheduling software for patient booking, intake, and reminders—with HIPAA, BAA, and vendor due diligence for SMB buyers.",

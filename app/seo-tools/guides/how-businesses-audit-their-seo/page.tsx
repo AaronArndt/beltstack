@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -244,6 +245,7 @@ export default function HowBusinessesAuditTheirSeoPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-businesses-audit-their-seo"),
     title: "How Businesses Audit Their SEO (2026) | Search Console & Crawls | BeltStack",
     description:
       "How businesses audit SEO: technical indexing, query fit, local GBP and citations, prioritized fix lists, and when to add Semrush, Ahrefs, or reporting tools.",

@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedProjectManagementResources } from "@/components/guides/RelatedProjectManagementResources";
 import { PROJECT_MANAGEMENT_GUIDES } from "@/lib/data/projectManagementGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -112,6 +113,7 @@ export default function ProjectManagementGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/project-management/guides"),
     title: "Project Management Software Guides | BeltStack",
     description:
       "Learn what project management software is, how businesses use it, and how to choose the right project management tools for your team, agency, or remote workforce.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedWebsiteBuildersResources } from "@/components/guides/RelatedWebsiteBuildersResources";
 import { getWebsiteBuildersReviewUrl, getWebsiteBuildersCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -101,6 +102,7 @@ export default function WebsiteBuilderPricingHiddenCostsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/website-builders/guides/website-builder-pricing-and-hidden-costs"),
     title: "Website Builder Pricing & Hidden Costs (ecommerce, apps, domains) | BeltStack",
     description:
       "Budget website builders realistically: domains, email, templates, apps, booking widgets, and payment fees—before you lock in a year of subscription.",

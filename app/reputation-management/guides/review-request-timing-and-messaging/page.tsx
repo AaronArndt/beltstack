@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -90,6 +91,7 @@ export default function ReviewRequestTimingAndMessagingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/reputation-management/guides/review-request-timing-and-messaging"),
     title: "Review Request Timing & Messaging (Google, SMS, email) | BeltStack",
     description:
       "When to ask for reviews after jobs, how to word requests safely, and SMS vs email—practical guidance for local service brands.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -126,6 +127,7 @@ export default function HowCrmSoftwareHelpsRealEstateBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-crm-software-helps-real-estate-businesses"),
     title: "How CRM Software Helps Real Estate Businesses | BeltStack Guide",
     description:
       "Learn how CRM software helps real estate agents and teams with lead nurture, transaction pipeline, referrals, and long-cycle client relationships.",

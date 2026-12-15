@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/hrComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getHrComparisonSlugs, getHrComparisonBySlug);
 
@@ -295,6 +296,7 @@ export default function HrCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/hr/compare"),
   title: "HR Software Comparisons (2026) | BeltStack",
   description:
     "Compare HR software: Gusto vs BambooHR, BambooHR vs Rippling, Deel, ADP, Paychex, TriNet, Justworks, Zenefits, PEO vs software, and global vs domestic payroll.",

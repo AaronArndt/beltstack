@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -228,6 +229,7 @@ export default function ErpVsInventoryManagementSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/erp-vs-inventory-management-software"),
     title: "ERP vs Inventory Management Software | BeltStack Guide",
     description:
       "Compare ERP and dedicated inventory management software—scope, when to start with inventory tools, integration patterns, and how to evaluate both layers.",

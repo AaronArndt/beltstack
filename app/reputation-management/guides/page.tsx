@@ -4,6 +4,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { REPUTATION_MANAGEMENT_GUIDES } from "@/lib/data/reputationManagementGuides";
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { getReputationManagementReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -74,6 +75,7 @@ export default function ReputationManagementGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/reputation-management/guides"),
     title: "Reputation Management Guides | BeltStack",
     description: "Guides on review growth, negative review responses, and local reputation systems for service businesses.",
   };

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -166,6 +167,7 @@ export default function HowBusinessesCleanCrmDataPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-businesses-clean-crm-data"),
     title: "How Businesses Clean CRM Data | BeltStack Guide",
     description:
       "How businesses clean CRM data in 2026: deduplication, stale deals, field standards, integration drift, and habits for trustworthy pipeline reporting and ROI.",

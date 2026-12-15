@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -141,6 +142,7 @@ export default function CloudVsOnPremiseCrmSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/cloud-vs-on-premise-crm-software"),
     title: "Cloud vs On-Premise CRM Software | BeltStack Guide",
     description:
       "Compare cloud and on-premise CRM: deployment models, security, cost, maintenance, and which fits your business.",

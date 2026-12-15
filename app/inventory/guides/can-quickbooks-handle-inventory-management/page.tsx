@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -233,6 +234,7 @@ export default function CanQuickbooksHandleInventoryManagementPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/can-quickbooks-handle-inventory-management"),
     title: "Can QuickBooks Handle Inventory Management? | BeltStack Guide",
     description:
       "Learn what QuickBooks inventory covers, when QuickBooks Commerce or Fishbowl fits, and how accounting-first stock tracking compares to dedicated inventory software.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -259,6 +260,7 @@ export default function FreeVsPaidSchedulingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/free-vs-paid-scheduling-software"),
     title: "Free vs Paid Scheduling Software | BeltStack Guide",
     description:
       "Compare free and paid scheduling software for small businesses: plan limits, upgrade triggers, and when paid booking features beat manual calendar work.",

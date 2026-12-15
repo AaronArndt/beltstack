@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -236,6 +237,7 @@ export default function TheMostPopularWmsSoftwareComparedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/the-most-popular-wms-software-compared"),
     title: "Popular WMS Software Compared | BeltStack Guide",
     description:
       "Compare popular WMS software—SAP EWM, Oracle, Manhattan, Blue Yonder, and cloud mid-market options—for fit, ERP integration, and warehouse execution needs.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -212,6 +213,7 @@ export default function InvoicesPaymentsAndAccountingClosePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/invoices-payments-and-accounting-close"),
     title: "Invoices, Payments & Accounting Close | BeltStack Guide",
     description:
       "Learn how invoices and customer payments flow into accounts receivable, bank deposits, and reconciliation in accounting software—plus month-end checks for small businesses.",

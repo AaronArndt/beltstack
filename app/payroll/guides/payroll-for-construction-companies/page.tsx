@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl, getPayrollBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match review template / compare hub) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -344,6 +345,7 @@ export default function PayrollForConstructionCompaniesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/payroll-for-construction-companies"),
     title: "Payroll for Construction Companies | BeltStack",
     description:
       "Learn how construction companies manage payroll for employees and subcontractors and how to choose payroll software for job costing, tax filing, and labor tracking.",

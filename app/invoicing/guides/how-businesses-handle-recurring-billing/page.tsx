@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -180,6 +181,7 @@ export default function HowBusinessesHandleRecurringBillingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-businesses-handle-recurring-billing"),
     title: "How Businesses Handle Recurring Billing | BeltStack Guide",
     description:
       "How businesses handle recurring billing: fixed and usage models, subscription lifecycle, dunning for failed payments, setup checklist, and reconciliation for retainers and plans.",

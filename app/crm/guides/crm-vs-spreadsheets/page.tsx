@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -118,5 +119,6 @@ export default function CrmVsSpreadsheetsPage() {
 }
 
 export function generateMetadata() {
-  return { title: "CRM vs Spreadsheets | BeltStack Guide", description: "When to move from spreadsheets to CRM and what you gain: visibility, automation, collaboration, and reporting without manual updates." };
+  return {
+    ...canonicalMetadata("/crm/guides/crm-vs-spreadsheets"), title: "CRM vs Spreadsheets | BeltStack Guide", description: "When to move from spreadsheets to CRM and what you gain: visibility, automation, collaboration, and reporting without manual updates." };
 }

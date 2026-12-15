@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingCompareUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/when-should-a-business-stop-using-quickbooks";
 
@@ -186,6 +187,7 @@ export default function WhenShouldABusinessStopUsingQuickBooksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/when-should-a-business-stop-using-quickbooks"),
     title: "When Should a Business Stop Using QuickBooks? (2026) | BeltStack",
     description:
       "Learn when to leave QuickBooks—cost, fit, adoption, and complexity—with a decision checklist, migration timeline, and links to Xero, Wave, and FreshBooks.",

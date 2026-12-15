@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { BestForHubTemplate } from "@/components/best/BestForHubTemplate";
 import { getReputationManagementBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+
+export const metadata = canonicalMetadata("/reputation-management/best-for");
 
 const LINKS = [
   {

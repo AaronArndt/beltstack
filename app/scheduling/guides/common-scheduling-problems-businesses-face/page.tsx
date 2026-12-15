@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -224,6 +225,7 @@ export default function CommonSchedulingProblemsBusinessesFacePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/common-scheduling-problems-businesses-face"),
     title: "Common Scheduling Problems Businesses Face | BeltStack Guide",
     description:
       "Double booking, time zones, no-shows, team routing, and outgrowing spreadsheets—common scheduling problems and how the right software and process fix them.",

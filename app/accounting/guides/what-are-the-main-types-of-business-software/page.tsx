@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/what-are-the-main-types-of-business-software";
 
@@ -170,6 +171,7 @@ export default function WhatAreTheMainTypesOfBusinessSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/what-are-the-main-types-of-business-software"),
     title: "What Are the Main Types of Business Software? | BeltStack Guide",
     description:
       "Four main types of business software for SMBs—financial, customer, workforce, operations—and which bucket to buy first.",

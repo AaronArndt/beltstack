@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHrResources } from "@/components/guides/RelatedHrResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getHrReviewUrl, getHrCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -414,6 +415,7 @@ export default function HrSoftwareForStartupsGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/hr/guides/hr-software-for-startups"),
     title: "HR Software for Startups | BeltStack Guide",
     description:
       "How startups choose HR software that can keep up with growth, multi-state or global hiring, and limited HR headcount.",

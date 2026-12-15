@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedWebsiteBuildersResources } from "@/components/guides/RelatedWebsiteBuildersResources";
 import { getWebsiteBuildersReviewUrl, getWebsiteBuildersBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -121,6 +122,7 @@ export default function HowToBuildServiceBusinessWebsiteGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/website-builders/guides/how-to-build-a-service-business-website"),
     title: "How to Build a Service Business Website | BeltStack Guide",
     description:
       "Step-by-step service business website blueprint for local SEO and lead conversion: page architecture, trust content, and publishing workflow.",

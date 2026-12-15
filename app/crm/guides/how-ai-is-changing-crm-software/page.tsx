@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -161,6 +162,7 @@ export default function HowAiIsChangingCrmSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-ai-is-changing-crm-software"),
     title: "How AI Is Changing CRM Software | BeltStack Guide",
     description:
       "How AI is changing CRM software in 2026: scoring, drafting, summaries, forecasting, buying guardrails, and what small businesses should verify before paying for AI tiers.",

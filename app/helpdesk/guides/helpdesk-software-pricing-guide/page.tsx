@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskResources";
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -100,6 +101,7 @@ export default function HelpdeskPricingGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/helpdesk/guides/helpdesk-software-pricing-guide"),
     title: "Helpdesk Software Pricing Guide | BeltStack Guide",
     description: "Helpdesk pricing tiers, per-agent costs, automation and add-ons, hidden costs, and when advanced platforms make sense.",
   };

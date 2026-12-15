@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -161,6 +162,7 @@ export default function DifferentTypesOfCrmSystemsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/different-types-of-crm-systems"),
     title: "Different Types of CRM Systems | BeltStack Guide",
     description:
       "Different types of CRM systems explained: operational, analytical, and collaborative CRM—and how modern platforms combine them for SMB and enterprise buyers in 2026.",

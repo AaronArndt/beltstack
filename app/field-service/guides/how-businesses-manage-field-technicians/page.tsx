@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -399,6 +400,7 @@ export default function HowBusinessesManageFieldTechniciansPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-businesses-manage-field-technicians"),
     title: "How Businesses Manage Field Technicians | BeltStack Guide",
     description:
       "Learn how businesses manage field technicians with daily operating rhythms, mobile job standards, performance metrics, and FSM software evaluation.",

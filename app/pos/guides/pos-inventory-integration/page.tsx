@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedPosResources } from "@/components/guides/RelatedPosResources";
 import { POS_GUIDE_SIDEBAR_ITEMS, POS_GUIDE_RELATED_ITEMS } from "@/lib/data/posGuides";
 import { getPosReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -139,6 +140,7 @@ export default function PosInventoryIntegrationGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/pos/guides/pos-inventory-integration"),
     title: "POS Inventory Integration | BeltStack Guide",
     description: "How POS integrates with inventory management systems and why it matters for accurate stock and reporting.",
   };

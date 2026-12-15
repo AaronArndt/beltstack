@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -191,6 +192,7 @@ export default function HowBusinessesTrackSchedulingKpisPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-businesses-track-scheduling-kpis"),
     title: "How Businesses Track Scheduling KPIs | BeltStack Guide",
     description:
       "Learn which scheduling KPIs matter most, how to review them, and how to connect scheduling data with payroll, CRM, and time tracking for better decisions.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -141,6 +142,7 @@ export default function HowCrmAutomationWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-crm-automation-works"),
     title: "How CRM Automation Works | BeltStack Guide",
     description:
       "Learn how CRM automation works: workflows, triggers, email sequences, lead routing, and best practices for sales teams.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -279,6 +280,7 @@ export default function CmmsVsFsmSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/cmms-vs-fsm-software"),
     title: "CMMS vs FSM Software | BeltStack Guide",
     description:
       "Compare CMMS and field service management software: asset maintenance vs customer dispatch, overlap risks, and when service businesses need one or both.",

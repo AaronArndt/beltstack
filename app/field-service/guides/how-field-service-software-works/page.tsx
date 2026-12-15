@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -326,6 +327,7 @@ export default function HowFieldServiceSoftwareWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-field-service-software-works"),
     title: "How Field Service Software Works | BeltStack Guide",
     description:
       "Learn how field service software works from job intake through dispatch, mobile execution, invoicing, and reporting.",

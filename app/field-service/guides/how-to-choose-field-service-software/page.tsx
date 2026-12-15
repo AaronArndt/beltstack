@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -262,6 +263,7 @@ export default function HowToChooseFieldServiceSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-to-choose-field-service-software"),
     title: "How to Choose Field Service Management Software | BeltStack Guide",
     description:
       "Key factors when comparing field service platforms: scheduling, dispatch, mobile apps, invoicing, customer management, and pricing.",

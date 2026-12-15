@@ -6,6 +6,7 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskResources";
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
 import { HELPDESK_LOGOS } from "@/lib/data/helpdeskHubData";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -112,6 +113,7 @@ export default function HelpdeskForStartupsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/helpdesk/guides/helpdesk-software-for-startups"),
     title: "Helpdesk Software for Startups | BeltStack Guide",
     description: "How startups choose helpdesk software: flexibility, low cost, scalability, and ease of setup. Top picks: Freshdesk, Help Scout, Intercom.",
   };

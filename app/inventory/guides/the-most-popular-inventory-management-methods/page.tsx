@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -237,6 +238,7 @@ export default function TheMostPopularInventoryManagementMethodsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/the-most-popular-inventory-management-methods"),
     title: "Popular Inventory Management Methods | BeltStack Guide",
     description:
       "Learn the most popular inventory management methods—FIFO, perpetual tracking, ABC analysis, reorder points, JIT—and how inventory software supports each.",

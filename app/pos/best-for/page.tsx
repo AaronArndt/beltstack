@@ -1,6 +1,7 @@
 import { BestForHubTemplate } from "@/components/best/BestForHubTemplate";
 import { getPosBestForUrl } from "@/lib/routes";
 import { getPosTradeBestForHubCards } from "@/lib/data/posBestForTrades";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const ROUNDUP = {
   label: "Best POS software overall",
@@ -60,6 +61,7 @@ export default function PosBestForIndexPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/pos/best-for"),
     title: "Best POS Software by Use Case | BeltStack",
     description:
       "Browse POS software picks by use case and trade: small business, retail, restaurants, ecommerce, multi-location, HVAC, plumbing, construction, property management, appliance repair, garage door, locksmith, flooring, auto repair, mobile mechanics, cleaning franchises, event services, home inspectors, and more.",

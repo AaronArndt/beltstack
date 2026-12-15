@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -187,6 +188,7 @@ export default function ManualInvoicingVsAutomatedInvoicingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/manual-invoicing-vs-automated-invoicing"),
     title: "Manual Invoicing vs Automated Invoicing | BeltStack Guide",
     description:
       "Manual vs automated invoicing: pros and cons, hybrid billing models, decision signals for when to automate, and links to software selection and reminder workflows.",

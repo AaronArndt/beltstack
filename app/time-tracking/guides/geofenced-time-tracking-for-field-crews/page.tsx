@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedTimeTrackingResources } from "@/components/guides/RelatedTimeTrackingResources";
 import { getTimeTrackingCompareUrl, getTimeTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -158,6 +159,7 @@ export default function GeofencedTimeTrackingForFieldCrewsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/time-tracking/guides/geofenced-time-tracking-for-field-crews"),
     title: "Geofenced Time Tracking for Field Crews | BeltStack Guide",
     description:
       "Evaluate GPS and geofenced time clocks for contractors: compliance, trust, payroll alignment, and when simpler timers beat location tracking.",

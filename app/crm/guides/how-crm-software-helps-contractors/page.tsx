@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -127,6 +128,7 @@ export default function HowCrmSoftwareHelpsContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-crm-software-helps-contractors"),
     title: "How CRM Software Helps Contractors | BeltStack Guide",
     description:
       "Learn how contractors use CRM for bids, builder relationships, and sales follow-up alongside field service and project management tools.",

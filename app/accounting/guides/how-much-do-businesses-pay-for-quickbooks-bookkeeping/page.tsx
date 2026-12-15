@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/how-much-do-businesses-pay-for-quickbooks-bookkeeping";
 
@@ -181,6 +182,7 @@ export default function HowMuchDoBusinessesPayForQuickBooksBookkeepingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/how-much-do-businesses-pay-for-quickbooks-bookkeeping"),
     title: "How Much Do Businesses Pay for QuickBooks Bookkeeping? (2026) | BeltStack",
     description:
       "Typical QuickBooks bookkeeping and CPA costs for small businesses, hybrid DIY models, questions to ask bookkeepers, and what drives pricing up or down.",

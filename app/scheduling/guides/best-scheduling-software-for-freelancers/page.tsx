@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -132,6 +133,7 @@ export default function BestSchedulingSoftwareForFreelancersPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/best-scheduling-software-for-freelancers"),
     title: "Best Scheduling Software for Freelancers | BeltStack Guide",
     description: "How freelancers choose scheduling software: free tiers, calendar sync, reminders, and tools like Calendly, Setmore, and Acuity.",
   };

@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -238,6 +239,7 @@ export default function FreeVsPaidInventoryManagementSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/free-vs-paid-inventory-management-software"),
     title: "Free vs Paid Inventory Management Software | BeltStack Guide",
     description:
       "Compare free and paid inventory management software: plan limits, upgrade triggers, total cost, and when paid sync beats spreadsheets or free-tier caps.",

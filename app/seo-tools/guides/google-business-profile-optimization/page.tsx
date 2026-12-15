@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -248,6 +249,7 @@ export default function GoogleBusinessProfileOptimizationPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/google-business-profile-optimization"),
     title: "Google Business Profile Optimization (2026) | GBP Guide for Local Services | BeltStack",
     description:
       "Optimize Google Business Profile for local service businesses: categories, service areas, photos, services, reviews, and tools like BrightLocal and Whitespark—without risky keyword stuffing.",

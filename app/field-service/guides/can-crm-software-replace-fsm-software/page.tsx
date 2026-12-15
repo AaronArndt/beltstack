@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -417,6 +418,7 @@ export default function CanCrmSoftwareReplaceFsmSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/can-crm-software-replace-fsm-software"),
     title: "Can CRM Software Replace FSM Software? | BeltStack Guide",
     description:
       "Learn when CRM software can replace field service management tools, where FSM still wins for dispatch and mobile workflows, and how to run CRM plus FSM together.",

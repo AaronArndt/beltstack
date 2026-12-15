@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -422,6 +423,7 @@ export default function HowServiceBusinessesManageWorkOrdersPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-service-businesses-manage-work-orders"),
     title: "How Service Businesses Manage Work Orders | BeltStack Guide",
     description:
       "Learn how service businesses manage work orders from intake through field execution, recurring maintenance, documentation, and billing handoff.",

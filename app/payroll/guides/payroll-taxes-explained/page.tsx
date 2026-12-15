@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match review template / compare hub) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -330,6 +331,7 @@ export default function PayrollTaxesExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/payroll-taxes-explained"),
     title: "Payroll Taxes Explained | BeltStack",
     description:
       "Learn how payroll taxes work, what employers must pay, and how payroll software helps businesses calculate and file payroll taxes automatically.",

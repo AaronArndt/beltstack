@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { BestForHubTemplate } from "@/components/best/BestForHubTemplate";
 import { getPayrollBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const SCENARIOS = [
   {
@@ -252,6 +253,7 @@ export default function PayrollBestForPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/best-for"),
     title: "Best Payroll Software by Use Case | BeltStack",
     description:
       "Browse our best payroll software picks by use case: small business, contractors, trades, appliance repair, garage door, locksmith, flooring, fence and deck, glass and window, concrete, excavation, auto repair, mobile mechanics, cleaning franchises, event services, home inspectors, restaurants, retail, nonprofits, and more.",

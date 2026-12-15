@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -350,6 +351,7 @@ export default function WhatIsFieldServiceSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/what-is-field-service-software"),
     title: "What Is Field Service Software? | BeltStack Guide",
     description:
       "Learn what field service software is, core capabilities, who uses it, when to adopt FSM, and how it differs from scheduling tools and CRM.",

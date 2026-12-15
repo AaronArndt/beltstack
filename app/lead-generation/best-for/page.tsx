@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { BestForHubTemplate } from "@/components/best/BestForHubTemplate";
 import { getLeadGenerationBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const LINKS = [
   {
@@ -180,6 +181,7 @@ export default function LeadGenerationBestForHubPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/lead-generation/best-for"),
     title: "Best Lead Generation Tools by Use Case | BeltStack",
     description: "Find lead generation tools for contractors, HVAC, plumbing, home services, and more.",
   };

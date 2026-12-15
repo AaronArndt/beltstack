@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -289,6 +290,7 @@ export default function DifferenceBetweenErpCrmAndFsmPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/difference-between-erp-crm-and-fsm"),
     title: "Difference Between ERP, CRM, and FSM | BeltStack Guide",
     description:
       "ERP vs CRM vs FSM explained: finance, sales pipeline, and field execution roles--plus how service businesses integrate all three without duplicate entry.",

@@ -4,6 +4,7 @@ import {
   getCrmBestForHubGeneralLinks,
   getCrmBestForHubTradeLinks,
 } from "@/lib/data/crmBestForHub";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 export default function CrmBestForIndexPage() {
   return (
@@ -34,6 +35,7 @@ export default function CrmBestForIndexPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/best-for"),
     title: "Best CRM Software by Use Case | BeltStack",
     description:
       "Browse our best CRM software picks by use case: freelancers, small business, startups, agencies, sales teams, and industry-specific guides for HVAC, construction, automotive, appliance repair, event services, home inspectors, and more.",

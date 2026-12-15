@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -231,6 +232,7 @@ export default function RfidVsBarcodeInventoryTrackingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/rfid-vs-barcode-inventory-tracking"),
     title: "RFID vs Barcode Inventory Tracking | BeltStack Guide",
     description:
       "Compare RFID and barcode inventory tracking on cost, accuracy, workflows, and ROI—with guidance on hybrid rollouts and software fit.",

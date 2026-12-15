@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedProjectManagementResources } from "@/components/guides/RelatedProjectManagementResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getProjectManagementReviewUrl, getProjectManagementCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -287,6 +288,7 @@ export default function ProjectManagementForConstructionAndContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/project-management/guides/project-management-for-construction-and-contractors"),
     title: "Project Management for Construction & Contractors | BeltStack Guide",
     description:
       "Learn how construction and trade businesses use project management software for jobs, crews, and handoffs—and how PM fits with field service and time tracking.",

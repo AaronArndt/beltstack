@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -257,6 +258,7 @@ export default function IsGoogleAnalyticsAnSeoToolPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/is-google-analytics-an-seo-tool"),
     title: "Is Google Analytics an SEO Tool? (2026) | GA4 vs Search Console | BeltStack",
     description:
       "Google Analytics measures on-site behavior, not rankings or indexing. How GA4 complements Search Console, what it cannot replace, and when to add Semrush, BrightLocal, or Whitespark.",

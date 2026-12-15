@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -115,6 +116,7 @@ export default function BestSchedulingSoftwareForConsultantsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/best-scheduling-software-for-consultants"),
     title: "Best Scheduling Software for Consultants | BeltStack Guide",
     description: "What consultants should look for in scheduling tools: intake forms, packages, payment at booking, and how Acuity and Calendly compare.",
   };

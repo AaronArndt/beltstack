@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/does-google-have-a-bookkeeping-program";
 
@@ -177,6 +178,7 @@ export default function DoesGoogleHaveABookkeepingProgramPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/does-google-have-a-bookkeeping-program"),
     title: "Does Google Have a Bookkeeping Program? | BeltStack Guide",
     description:
       "Google has no dedicated bookkeeping app—learn what Workspace covers, when Sheets falls short, and which accounting tools (QuickBooks, Wave, Xero) owners use instead.",

@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -258,6 +259,7 @@ export default function HowSeoWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-seo-works"),
     title: "How SEO Works (2026) | Crawling, Indexing, Ranking & Local | BeltStack",
     description:
       "How search engines crawl, index, and rank pages; ranking signals you control; local Maps mechanics; measurement beyond vanity rankings; and where Semrush, Ahrefs, and BrightLocal fit.",

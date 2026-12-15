@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -266,6 +267,7 @@ export default function LocalSeoForServiceBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/local-seo-for-service-businesses"),
     title: "Local SEO for Service Businesses (2026) | Maps, Citations & On-Site | BeltStack",
     description:
       "What local SEO is, how Google Business Profile, citations, reviews, and your website work together, and when to use BrightLocal, Whitespark, Semrush, or Ahrefs for service companies.",

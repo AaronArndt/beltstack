@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -294,6 +295,7 @@ export default function HowTechnicianSchedulingSoftwareWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-technician-scheduling-software-works"),
     title: "How Technician Scheduling Software Works | BeltStack Guide",
     description:
       "Learn how technician scheduling software works: calendars, recurring routes, skills matching, conflict detection, and handoff to dispatch and mobile.",

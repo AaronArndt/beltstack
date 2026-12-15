@@ -38,6 +38,14 @@ const nextConfig: NextConfig = {
       { source: "/website-builders/review/wordpress-com/", destination: "/website-builders/review/wordpress", permanent: true },
       { source: "/payment-processing/best-for/plumbers", destination: "/payment-processing/best-for/plumbing", permanent: true },
       { source: "/payment-processing/best-for/plumbers/", destination: "/payment-processing/best-for/plumbing", permanent: true },
+      { source: "/call-tracking/best-for/plumbers", destination: "/call-tracking/best-for/plumbing", permanent: true },
+      { source: "/call-tracking/best-for/plumbers/", destination: "/call-tracking/best-for/plumbing", permanent: true },
+      { source: "/call-tracking/best-for/roofers", destination: "/call-tracking/best-for/roofing", permanent: true },
+      { source: "/call-tracking/best-for/roofers/", destination: "/call-tracking/best-for/roofing", permanent: true },
+      { source: "/call-tracking/best-for/landscapers", destination: "/call-tracking/best-for/landscaping", permanent: true },
+      { source: "/call-tracking/best-for/landscapers/", destination: "/call-tracking/best-for/landscaping", permanent: true },
+      { source: "/call-tracking/best-for/painters", destination: "/call-tracking/best-for/painting", permanent: true },
+      { source: "/call-tracking/best-for/painters/", destination: "/call-tracking/best-for/painting", permanent: true },
     ];
   },
 };

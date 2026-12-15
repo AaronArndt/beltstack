@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match review template / compare hub) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -336,6 +337,7 @@ export default function HowToSwitchPayrollProvidersPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/how-to-switch-payroll-providers"),
     title: "How to Switch Payroll Providers | BeltStack",
     description:
       "Learn how to switch payroll providers safely, including what records to prepare, when to switch, and how to compare payroll software before moving.",

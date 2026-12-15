@@ -8,6 +8,7 @@ import {
   getEmailMarketingCompareUrl,
   getEmailMarketingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -148,6 +149,7 @@ export default function EmailMarketingGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/email-marketing/guides"),
     title: "Email Marketing Guides | BeltStack",
     description: "Guides on email marketing for contractors, local businesses, SMS pairing, list building, and service-industry campaigns.",
   };

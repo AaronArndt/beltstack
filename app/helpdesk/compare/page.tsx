@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/helpdeskComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getHelpdeskComparisonSlugs, getHelpdeskComparison);
 
@@ -228,6 +229,7 @@ export default function HelpdeskCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/helpdesk/compare"),
   title: "Compare Helpdesk Software (2026) | BeltStack",
   description:
     "Side-by-side comparisons of the most popular helpdesk tools: Zendesk, Freshdesk, Help Scout, Intercom, Zoho Desk, Gorgias, and more for support teams.",

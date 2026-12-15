@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/emailMarketingComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getEmailMarketingComparisonSlugs, getEmailMarketingComparisonBySlug);
 
@@ -195,6 +196,7 @@ export default function EmailMarketingCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/email-marketing/compare"),
   title: "Email Marketing Software Comparisons (2026)",
   description: "Compare Mailchimp, ActiveCampaign, Klaviyo, Constant Contact, Kit, Brevo, and more for local service businesses.",
 };

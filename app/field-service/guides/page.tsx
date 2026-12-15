@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { FIELD_SERVICE_GUIDES } from "@/lib/data/fieldServiceGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -106,6 +107,7 @@ export default function FieldServiceGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides"),
     title: "Field Service Management Software Guides | BeltStack",
     description:
       "Learn what field service management software is, how contractors and service companies use it, and how to choose the right FSM platform for your business.",

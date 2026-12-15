@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -272,6 +273,7 @@ export default function MicrosoftDynamicsFieldServiceReviewPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/microsoft-dynamics-field-service-review"),
     title: "Microsoft Dynamics Field Service Review | BeltStack Guide",
     description:
       "Educational review of Microsoft Dynamics 365 Field Service: enterprise strengths, limitations, Microsoft ecosystem fit, and evaluation guidance for service organizations.",

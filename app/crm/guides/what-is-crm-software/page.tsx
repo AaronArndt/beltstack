@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -148,6 +149,7 @@ export default function WhatIsCrmSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/what-is-crm-software"),
     title: "What is CRM Software | BeltStack Guide",
     description: "Learn what CRM software is, who uses it, and how it helps businesses manage contacts, leads, and sales pipelines.",
   };

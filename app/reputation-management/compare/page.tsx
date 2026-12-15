@@ -6,6 +6,7 @@ import {
   getReputationManagementComparisonSlugs,
 } from "@/lib/data/reputationManagementComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(
   getReputationManagementComparisonSlugs,
@@ -126,6 +127,7 @@ export default function ReputationManagementCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/reputation-management/compare"),
   title: "Reputation Management Software Comparisons (2026)",
   description: "Compare Podium, Birdeye, NiceJob, Reputation.com, Broadly, and Grade.us for local service businesses.",
 };

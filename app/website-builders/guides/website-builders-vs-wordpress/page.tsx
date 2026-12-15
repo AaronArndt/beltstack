@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedWebsiteBuildersResources } from "@/components/guides/RelatedWebsiteBuildersResources";
 import { getWebsiteBuildersReviewUrl, getWebsiteBuildersCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -107,6 +108,7 @@ export default function WebsiteBuildersVsWordpressGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/website-builders/guides/website-builders-vs-wordpress"),
     title: "Website Builders vs WordPress | BeltStack Guide",
     description:
       "Compare hosted website builders and WordPress for service businesses across maintenance, flexibility, SEO, and conversion workflows.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl, getFieldServiceReviewUrl, getFieldServiceCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -145,6 +146,7 @@ export default function CrmVsFieldServiceSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/crm-vs-field-service-software"),
     title: "CRM vs Field Service Software | BeltStack Guide",
     description:
       "Learn how CRM and field service management software differ, when trades and service businesses need each, and how to connect sales pipeline with job operations.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedWebsiteBuildersResources } from "@/components/guides/RelatedWebsiteBuildersResources";
 import { getWebsiteBuildersReviewUrl, getWebsiteBuildersCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -129,6 +130,7 @@ export default function HowToChooseWebsiteBuilderGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/website-builders/guides/how-to-choose-a-website-builder"),
     title: "How to Choose a Website Builder | BeltStack Guide",
     description: "How contractors and service businesses should evaluate website builders for leads, local SEO, and long-term maintainability.",
   };

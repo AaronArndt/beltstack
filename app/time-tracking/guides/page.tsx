@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { TIME_TRACKING_GUIDES } from "@/lib/data/timeTrackingGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -123,6 +124,7 @@ export default function TimeTrackingGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/time-tracking/guides"),
     title: "Time Tracking Software Guides | BeltStack",
     description:
       "Learn how time tracking software works, how to track billable hours, and how to choose the right time tracking tool for your business.",

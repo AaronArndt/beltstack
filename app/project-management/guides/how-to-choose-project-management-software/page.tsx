@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedProjectManagementResources } from "@/components/guides/RelatedProjectManagementResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getProjectManagementReviewUrl, getProjectManagementCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -229,6 +230,7 @@ export default function HowToChooseProjectManagementSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/project-management/guides/how-to-choose-project-management-software"),
     title: "How to Choose Project Management Software | BeltStack Guide",
     description:
       "Key factors when comparing project management platforms: team size, views, automation, pricing, and how to avoid common mistakes.",

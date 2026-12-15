@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -241,6 +242,7 @@ export default function WhatFeaturesToLookForInSchedulingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/what-features-to-look-for-in-scheduling-software"),
     title: "What Features to Look for in Scheduling Software | BeltStack Guide",
     description:
       "Scheduling software feature checklist: calendar sync, booking links, reminders, team routing, payments, integrations, and how to score tools in a trial.",

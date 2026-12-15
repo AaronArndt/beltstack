@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -252,6 +253,7 @@ export default function CanYouDoSeoYourselfPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/can-you-do-seo-yourself"),
     title: "Can You Do SEO Yourself? (2026) | DIY Guide for Small Business | BeltStack",
     description:
       "What business owners can handle in-house for SEO—GBP, service pages, Search Console—and when to outsource, plus a 30-day DIY plan and tool choices.",

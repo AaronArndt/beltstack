@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -112,6 +113,7 @@ export default function SchedulingToolsForSmallBusinessPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/scheduling-tools-for-small-business"),
     title: "Scheduling Tools for Small Business | BeltStack Guide",
     description: "How small businesses choose scheduling software: free tiers, team features, and when to upgrade. Compare Calendly, Setmore, SimplyBook.me.",
   };

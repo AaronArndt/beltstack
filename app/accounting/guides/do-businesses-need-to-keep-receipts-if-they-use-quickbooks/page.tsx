@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/do-businesses-need-to-keep-receipts-if-they-use-quickbooks";
 
@@ -179,6 +180,7 @@ export default function DoBusinessesNeedToKeepReceiptsIfTheyUseQuickBooksPage() 
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/do-businesses-need-to-keep-receipts-if-they-use-quickbooks"),
     title: "Do Businesses Need Receipts if They Use QuickBooks? (2026) | BeltStack",
     description:
       "Yes—QuickBooks does not replace receipt retention. Why supporting documents matter, best attachment habits, audit prep, and how to organize proof in QuickBooks.",

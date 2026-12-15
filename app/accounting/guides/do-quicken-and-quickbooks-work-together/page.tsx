@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/do-quicken-and-quickbooks-work-together";
 
@@ -159,6 +160,7 @@ export default function DoQuickenAndQuickBooksWorkTogetherPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/do-quicken-and-quickbooks-work-together"),
     title: "Do Quicken and QuickBooks Work Together? | BeltStack Guide",
     description:
       "Do Quicken and QuickBooks work together? No native sync—learn dual-tool workflows, separate bank accounts, migration steps, and TurboTax handoffs for 2026.",

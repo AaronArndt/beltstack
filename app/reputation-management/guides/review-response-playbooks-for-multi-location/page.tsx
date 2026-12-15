@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -92,6 +93,7 @@ export default function ReviewResponsePlaybooksMultiLocationPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/reputation-management/guides/review-response-playbooks-for-multi-location"),
     title: "Review Response Playbooks for Multi-Location Brands | BeltStack",
     description:
       "Scale Google and directory review responses across locations: approvals, templates, SLAs, and QA—without robotic copy-paste.",

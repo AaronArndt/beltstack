@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -255,6 +256,7 @@ export default function HowToBecomeAFieldServiceTechnicianPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-to-become-a-field-service-technician"),
     title: "How to Become a Field Service Technician | BeltStack Guide",
     description:
       "Learn how to become a field service technician: trade school vs apprenticeship, licensing steps, certifications, and how to land a first employer that trains well.",

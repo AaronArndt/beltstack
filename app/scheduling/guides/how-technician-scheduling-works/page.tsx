@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -236,6 +237,7 @@ export default function HowTechnicianSchedulingWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-technician-scheduling-works"),
     title: "How Technician Scheduling Works | BeltStack Guide",
     description:
       "Learn how technician scheduling assigns field jobs by skills, territories, and capacity—and how it differs from shift planning and appointment booking.",

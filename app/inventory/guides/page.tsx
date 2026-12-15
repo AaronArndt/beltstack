@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { INVENTORY_GUIDES } from "@/lib/data/inventoryGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -177,6 +178,7 @@ export default function InventoryGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides"),
     title: "Inventory Management Software Guides | BeltStack",
     description:
       "Learn what inventory management software is, how it works for ecommerce, retail, manufacturing, and warehouses, and how to choose the right inventory tools for your business.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl, getPayrollBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match review template / compare hub) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -365,6 +366,7 @@ export default function PayrollSoftwarePricingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/payroll-software-pricing"),
     title: "Payroll Software Pricing Guide | BeltStack",
     description:
       "Learn how payroll software pricing works, what small businesses typically pay, and how to compare payroll providers by cost and features.",

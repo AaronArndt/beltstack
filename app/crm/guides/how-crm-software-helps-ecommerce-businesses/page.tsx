@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getHelpdeskReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -131,6 +132,7 @@ export default function HowCrmSoftwareHelpsEcommerceBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-crm-software-helps-ecommerce-businesses"),
     title: "How CRM Software Helps Ecommerce Businesses | BeltStack Guide",
     description:
       "Learn when ecommerce businesses need CRM for B2B, wholesale, and high-touch sales—and how CRM fits with store, helpdesk, and marketing tools.",

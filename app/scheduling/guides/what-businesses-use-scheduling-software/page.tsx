@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -221,6 +222,7 @@ export default function WhatBusinessesUseSchedulingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/what-businesses-use-scheduling-software"),
     title: "What Businesses Use Scheduling Software? | BeltStack Guide",
     description:
       "Industries and workflows that use scheduling software—consultants, salons, clinics, agencies—and when businesses need field service instead of booking tools.",

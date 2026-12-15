@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -156,6 +157,7 @@ export default function WhatDoesCrmStandForPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/what-does-crm-stand-for"),
     title: "What Does CRM Stand For? | BeltStack Guide",
     description:
       "CRM stands for customer relationship management. Learn what the acronym means, how businesses use CRM in practice, and how it relates to CRM software.",

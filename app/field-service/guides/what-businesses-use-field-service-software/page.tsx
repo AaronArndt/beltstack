@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -344,6 +345,7 @@ export default function WhatBusinessesUseFieldServiceSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/what-businesses-use-field-service-software"),
     title: "What Businesses Use Field Service Software? | BeltStack Guide",
     description:
       "Learn which types of businesses use field service software, when FSM platforms pay off, and how team size shapes adoption.",

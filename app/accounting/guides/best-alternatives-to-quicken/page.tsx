@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/best-alternatives-to-quicken";
 
@@ -173,6 +174,7 @@ export default function BestAlternativesToQuickenPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/best-alternatives-to-quicken"),
     title: "Best Alternatives to Quicken (2026) | BeltStack Guide",
     description:
       "Compare the best Quicken alternatives in 2026: Simplifi, Monarch, YNAB for personal finance; QuickBooks, Xero, FreshBooks, and Wave for business—plus how to evaluate and migrate.",

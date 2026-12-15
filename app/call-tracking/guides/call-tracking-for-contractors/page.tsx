@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCallTrackingResources } from "@/components/guides/RelatedCallTrackingResources";
 import { getCallTrackingBestForUrl, getCallTrackingCompareUrl, getCallTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/call-tracking/guides/call-tracking-for-contractors";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -118,6 +119,7 @@ export default function CallTrackingForContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/call-tracking/guides/call-tracking-for-contractors"),
     title: "Call Tracking for Contractors | BeltStack",
     description: "How trades use call tracking with LSA, PPC, and SEO—plus CRM habits that make attribution honest.",
   };

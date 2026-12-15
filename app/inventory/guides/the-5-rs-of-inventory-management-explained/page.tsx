@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -235,6 +236,7 @@ export default function The5RsOfInventoryManagementExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/the-5-rs-of-inventory-management-explained"),
     title: "The 5 Rs of Inventory Management | BeltStack Guide",
     description:
       "Learn the five Rs of inventory management—right product, place, time, quantity, and condition—and how to diagnose stock failures and improve fill rates.",

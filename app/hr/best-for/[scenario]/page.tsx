@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { BestForPageWithStructuredData } from "@/components/best/BestForPageWithStructuredData";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 import type { BestForTemplateProps } from "@/components/best/BestForTemplate";
 import {
   FREELANCERS_PAGE_PROPS,
@@ -49,6 +50,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
+    ...canonicalMetadata(`/hr/best-for/${scenario}`),
     title: tradeMeta?.title ?? `${pageProps.title} | BeltStack`,
     description: tradeMeta?.description ?? pageProps.subtitle,
     keywords: tradeMeta?.keywords,

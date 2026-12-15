@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -115,5 +116,6 @@ export default function CrmForConsultantsPage() {
 }
 
 export function generateMetadata() {
-  return { title: "CRM for Consultants | BeltStack Guide", description: "How consultants use CRM to manage clients, projects, and follow-up—with picks like HubSpot, Pipedrive, and Keap—without overpaying for enterprise tools." };
+  return {
+    ...canonicalMetadata("/crm/guides/crm-for-consultants"), title: "CRM for Consultants | BeltStack Guide", description: "How consultants use CRM to manage clients, projects, and follow-up—with picks like HubSpot, Pipedrive, and Keap—without overpaying for enterprise tools." };
 }

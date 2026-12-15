@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl, getPayrollReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/how-should-an-llc-pay-themselves-in-quickbooks";
 
@@ -171,6 +172,7 @@ export default function HowShouldAnLLCPayThemselvesInQuickBooksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/how-should-an-llc-pay-themselves-in-quickbooks"),
     title: "How Should an LLC Pay Themselves in QuickBooks? (2026) | BeltStack",
     description:
       "Owner draws, payroll, and distributions for LLCs in QuickBooks—how tax classification affects setup, monthly pay rhythm, and what to confirm with your CPA.",

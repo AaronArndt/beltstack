@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedTimeTrackingResources } from "@/components/guides/RelatedTimeTrackingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getTimeTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -80,6 +81,7 @@ export default function TimeTrackingVsTimesheetsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/time-tracking/guides/time-tracking-vs-timesheets"),
     title: "Time Tracking vs Timesheets | BeltStack Guide",
     description: "Understand the difference between modern time tracking tools and traditional timesheets, and when each makes sense.",
   };

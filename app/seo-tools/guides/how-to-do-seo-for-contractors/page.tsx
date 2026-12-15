@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -297,6 +298,7 @@ export default function HowToDoSeoForContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-to-do-seo-for-contractors"),
     title: "How to Do SEO for Contractors (2026) | Local SEO Playbook | BeltStack",
     description:
       "Step-by-step contractor SEO: Google Business Profile, Search Console, service pages, reviews, and when to add Semrush, Ahrefs, or local SEO tools. Built for trades and home services.",

@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCallTrackingResources } from "@/components/guides/RelatedCallTrackingResources";
 import { getCallTrackingBestForUrl, getCallTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/call-tracking/guides/how-call-tracking-works";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -120,6 +121,7 @@ export default function HowCallTrackingWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/call-tracking/guides/how-call-tracking-works"),
     title: "How Call Tracking Works | BeltStack",
     description: "How DNI, number pools, and CRM integrations produce trustworthy call attribution for local businesses.",
   };

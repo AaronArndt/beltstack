@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { ACCOUNTING_GUIDES } from "@/lib/data/accountingGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match payroll guides hub) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -126,6 +127,7 @@ export default function AccountingGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides"),
     title: "Accounting Software Guides | BeltStack",
     description:
       "Learn how accounting software works, how much it costs, and how to choose the right accounting software for your business.",

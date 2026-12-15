@@ -5,6 +5,9 @@ import {
   getPaymentProcessingBestForHubScenarioLinks,
   PAYMENT_PROCESSING_BEST_FOR_ROUNDUP_HUB_LINK,
 } from "@/lib/data/paymentProcessingBestForPages";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+
+export const metadata = canonicalMetadata("/payment-processing/best-for");
 
 export default function PaymentProcessingBestForHubPage() {
   return (

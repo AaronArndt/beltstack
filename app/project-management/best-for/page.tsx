@@ -5,6 +5,7 @@ import {
   getProjectManagementBestForHubTradeLinks,
   PROJECT_MANAGEMENT_BEST_FOR_ROUNDUP_HUB_LINK,
 } from "@/lib/data/projectManagementBestForHub";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 export default function ProjectManagementBestForHubPage() {
   return (
@@ -35,6 +36,7 @@ export default function ProjectManagementBestForHubPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/project-management/best-for"),
     title: "Best Project Management Software by Use Case | BeltStack",
     description:
       "Find project management tools by scenario: freelancers, small business, startups, agencies, remote teams, and trades from HVAC to construction and property management.",

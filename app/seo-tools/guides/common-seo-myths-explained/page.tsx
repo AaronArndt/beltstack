@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -250,6 +251,7 @@ export default function CommonSeoMythsExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/common-seo-myths-explained"),
     title: "Common SEO Myths Explained (2026) | Facts vs Fiction | BeltStack",
     description:
       "Common SEO myths for small businesses: AI obsolescence, tool guarantees, keyword density, instant rankings—and how to verify advice with Search Console and audits.",

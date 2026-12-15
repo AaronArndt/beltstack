@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedLeadGenerationResources } from "@/components/guides/RelatedLeadGenerationResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -120,5 +121,6 @@ export default function LeadGenerationStrategiesPage() {
 }
 
 export function generateMetadata() {
-  return { title: "Lead Generation Strategies for Local Business | BeltStack", description: "How local operators should balance paid leads with owned marketing." };
+  return {
+    ...canonicalMetadata("/lead-generation/guides/lead-generation-strategies-for-local-business"), title: "Lead Generation Strategies for Local Business | BeltStack", description: "How local operators should balance paid leads with owned marketing." };
 }

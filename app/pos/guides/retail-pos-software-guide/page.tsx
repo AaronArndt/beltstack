@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedPosResources } from "@/components/guides/RelatedPosResources";
 import { POS_GUIDE_SIDEBAR_ITEMS, POS_GUIDE_RELATED_ITEMS } from "@/lib/data/posGuides";
 import { getPosReviewUrl, getPosCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -131,6 +132,7 @@ export default function RetailPosSoftwareGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/pos/guides/retail-pos-software-guide"),
     title: "Retail POS Software Guide | BeltStack",
     description: "How retail POS systems handle inventory, reporting, and customer tracking—and which platforms fit single-location and multi-store retailers.",
   };

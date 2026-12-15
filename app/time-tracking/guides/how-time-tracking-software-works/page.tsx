@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedTimeTrackingResources } from "@/components/guides/RelatedTimeTrackingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getTimeTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -115,6 +116,7 @@ export default function HowTimeTrackingSoftwareWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/time-tracking/guides/how-time-tracking-software-works"),
     title: "How Time Tracking Software Works | BeltStack Guide",
     description:
       "Learn what time tracking software does, from timers and timesheets to reporting, approvals, and billing.",

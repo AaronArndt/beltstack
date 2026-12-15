@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 import { BestForPageWithStructuredData } from "@/components/best/BestForPageWithStructuredData";
 import {
   TIME_TRACKING_TRADE_BEST_FOR_BY_SLUG,
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
+    ...canonicalMetadata(`/time-tracking/best-for/${scenario}`),
     title: meta.title,
     description: meta.description,
     keywords: meta.keywords,

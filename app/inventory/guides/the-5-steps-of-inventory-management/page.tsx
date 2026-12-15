@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -226,6 +227,7 @@ export default function The5StepsOfInventoryManagementPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/the-5-steps-of-inventory-management"),
     title: "5 Steps of Inventory Management | BeltStack Guide",
     description:
       "Learn the five steps of inventory management—plan, procure, receive, store, fulfill, and reconcile—with cycle counting, methods, and software for each stage.",

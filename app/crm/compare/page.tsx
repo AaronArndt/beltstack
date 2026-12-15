@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/crmComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getCrmComparisonSlugs, getCrmComparisonBySlug);
 
@@ -223,6 +224,7 @@ export default function CrmCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/crm/compare"),
   title: "Compare CRM Software (2026) | BeltStack",
   description:
     "Side-by-side comparisons of the most popular CRM tools: HubSpot, Salesforce, Zoho CRM, Pipedrive, Monday, and more for small businesses and sales teams.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -269,6 +270,7 @@ export default function WmsVsScmExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/wms-vs-scm-explained"),
     title: "WMS vs SCM Explained | BeltStack Guide",
     description:
       "WMS vs SCM: warehouse execution vs supply chain planning, integration handoffs, and what field service and parts operations need at each layer.",

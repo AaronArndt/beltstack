@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmBestForUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -128,6 +129,7 @@ export default function HowCrmSoftwareHelpsMarketingAgenciesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-crm-software-helps-marketing-agencies"),
     title: "How CRM Software Helps Marketing Agencies | BeltStack Guide",
     description:
       "Learn how marketing agencies use CRM for new business pipeline, client relationships, and handoffs to project delivery teams.",

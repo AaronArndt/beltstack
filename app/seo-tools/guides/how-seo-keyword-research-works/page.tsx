@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -244,6 +245,7 @@ export default function HowSeoKeywordResearchWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-seo-keyword-research-works"),
     title: "How SEO Keyword Research Works (2026) | Intent, Sources & Pages | BeltStack",
     description:
       "Learn SEO keyword research: search intent, data sources from Search Console to Semrush and Ahrefs, local modifiers, and mapping phrases to the right page types.",

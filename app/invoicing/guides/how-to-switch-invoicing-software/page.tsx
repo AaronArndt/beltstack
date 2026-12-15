@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -118,6 +119,7 @@ export default function HowToSwitchInvoicingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-to-switch-invoicing-software"),
     title: "How to Switch Invoicing Software | BeltStack Guide",
     description:
       "Why businesses switch invoicing platforms, how to export history and migrate contacts, and how to avoid disruption when changing tools.",

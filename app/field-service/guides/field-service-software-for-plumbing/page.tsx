@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { getFieldServiceReviewUrl, getFieldServiceCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -260,6 +261,7 @@ export default function FieldServiceSoftwareForPlumbingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/field-service-software-for-plumbing"),
     title: "Field Service Software for Plumbing Businesses | BeltStack Guide",
     description:
       "See how plumbing companies use field service management software for scheduling, dispatch, mobile job updates, and invoicing—and how to choose tools that fit smaller plumbing teams.",

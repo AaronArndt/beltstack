@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingBestForUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/can-i-use-quickbooks-for-my-llc";
 
@@ -182,6 +183,7 @@ export default function CanIUseQuickBooksForMyLLCPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/can-i-use-quickbooks-for-my-llc"),
     title: "Can I Use QuickBooks for My LLC? (2026 Guide) | BeltStack",
     description:
       "Yes—LLCs can use QuickBooks for business accounting. Setup steps, tax classification effects, common mistakes, and how owner pay works with your CPA.",

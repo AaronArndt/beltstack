@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -126,6 +127,7 @@ export default function HowCrmSoftwareHelpsCustomerRetentionPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-crm-software-helps-customer-retention"),
     title: "How CRM Software Helps Customer Retention | BeltStack Guide",
     description:
       "Learn how CRM software supports customer retention: account history, renewals, expansion, proactive follow-up, and integration with support tools.",

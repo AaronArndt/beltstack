@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/best-selling-platform-for-small-businesses";
 
@@ -171,6 +172,7 @@ export default function BestSellingPlatformForSmallBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/best-selling-platform-for-small-businesses"),
     title: "What Is the Best Selling Platform for Small Businesses? | BeltStack Guide",
     description:
       "Best-selling SMB platforms by category—QuickBooks, Shopify, Square, HubSpot—and when market leaders are (or aren’t) the right pick.",

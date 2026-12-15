@@ -9,6 +9,7 @@ import {
   getSchedulingCompareUrl,
   getSchedulingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -281,6 +282,7 @@ export default function RealTimeSchedulingExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/real-time-scheduling-explained"),
     title: "Real-Time Scheduling Explained | BeltStack Guide",
     description:
       "Learn how real-time scheduling keeps live availability accurate across booking pages and dispatch boards—and how it supports same-day and emergency service workflows.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -273,6 +274,7 @@ export default function SalesforceFieldServiceReviewPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/salesforce-field-service-review"),
     title: "Salesforce Field Service Review | BeltStack Guide",
     description:
       "Educational review of Salesforce Field Service (Field Service Lightning): CRM-native dispatch, enterprise strengths, trade contractor gaps, and evaluation guidance.",

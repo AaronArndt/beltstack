@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl, getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -258,6 +259,7 @@ export default function CrmVsHelpdeskSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/crm-vs-helpdesk-software"),
     title: "CRM vs Helpdesk Software: What’s the Difference? | BeltStack",
     description:
       "Learn how CRM and customer support helpdesk software differ, when to implement each or both, and how to connect sales and support for a consistent customer record.",

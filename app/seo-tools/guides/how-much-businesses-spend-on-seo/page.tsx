@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -245,6 +246,7 @@ export default function HowMuchBusinessesSpendOnSeoPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-much-businesses-spend-on-seo"),
     title: "How Much Businesses Spend on SEO (2026) | DIY, Tools & Agency | BeltStack",
     description:
       "Realistic SEO spend ranges for SMBs—free Search Console stacks, Semrush and Ahrefs subscriptions, agency retainers, and what drives cost in competitive local markets.",

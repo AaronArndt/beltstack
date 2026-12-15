@@ -5,6 +5,7 @@ import {
   getCallTrackingBestForPageProps,
   getCallTrackingBestForSlugs,
 } from "@/lib/data/callTrackingBestForPages";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 type Props = { params: Promise<{ scenario: string }> };
 
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: Props) {
   const meta = CALL_TRACKING_BEST_FOR_METADATA_BY_SLUG[scenario];
   if (!props) return { title: "Best Call Tracking" };
   return {
+    ...canonicalMetadata(`/call-tracking/best-for/${scenario}`),
     title: meta?.title ?? `${props.title} | BeltStack`,
     description: meta?.description ?? props.subtitle,
     keywords: meta?.keywords,

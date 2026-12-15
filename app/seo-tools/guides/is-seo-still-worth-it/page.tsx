@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -257,6 +258,7 @@ export default function IsSeoStillWorthItPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/is-seo-still-worth-it"),
     title: "Is SEO Still Worth It? (2026) | ROI, AI & Local Search | BeltStack",
     description:
       "Whether SEO is still worth it in 2026—what changed with AI SERPs, when to invest, local service business fit, ROI framework, and BrightLocal, Whitespark, or Semrush.",

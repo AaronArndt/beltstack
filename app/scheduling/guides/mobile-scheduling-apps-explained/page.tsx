@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -194,6 +195,7 @@ export default function MobileSchedulingAppsExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/mobile-scheduling-apps-explained"),
     title: "Mobile Scheduling Apps Explained | BeltStack Guide",
     description:
       "Understand mobile scheduling apps for business teams, including core features, integrations, security requirements, and rollout best practices.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -196,6 +197,7 @@ export default function WhatIsAnInvoiceGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/what-is-an-invoice"),
     title: "What Is an Invoice? | BeltStack Guide",
     description:
       "What is an invoice? Learn how invoices work, how they differ from receipts and quotes, and why they matter for payment collection, A/R, and accounting.",

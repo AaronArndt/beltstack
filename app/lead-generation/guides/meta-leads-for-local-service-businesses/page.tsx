@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedLeadGenerationResources } from "@/components/guides/RelatedLeadGenerationResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -101,6 +102,7 @@ export default function MetaLeadsForLocalServicePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/lead-generation/guides/meta-leads-for-local-service-businesses"),
     title: "Meta (Facebook & Instagram) Leads for Local Service | BeltStack",
     description:
       "Evaluate Meta lead ads for home and local service: forms vs landers, CRM routing, creative proof, and how to compare against search and marketplaces.",

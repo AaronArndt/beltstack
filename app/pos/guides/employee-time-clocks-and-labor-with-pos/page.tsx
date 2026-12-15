@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedPosResources } from "@/components/guides/RelatedPosResources";
 import { POS_GUIDE_SIDEBAR_ITEMS, POS_GUIDE_RELATED_ITEMS } from "@/lib/data/posGuides";
 import { getPosReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -202,6 +203,7 @@ export default function EmployeeTimeClocksAndLaborWithPosPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/pos/guides/employee-time-clocks-and-labor-with-pos"),
     title: "Employee Time Clocks & Labor with POS | BeltStack Guide",
     description:
       "Learn how retail and restaurant POS systems handle time clocks, tips, and labor data—and how to connect POS hours to payroll and scheduling without duplicate entry.",

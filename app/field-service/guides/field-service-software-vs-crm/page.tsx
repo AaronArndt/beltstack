@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -254,6 +255,7 @@ export default function FieldServiceSoftwareVsCrmPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/field-service-software-vs-crm"),
     title: "Field Service Software vs CRM | BeltStack Guide",
     description:
       "Understand the difference between field service management (FSM) tools and CRM, where they overlap, and how service businesses use both to manage jobs and customer relationships.",

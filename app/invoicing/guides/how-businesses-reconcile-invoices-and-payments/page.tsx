@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -186,6 +187,7 @@ export default function HowBusinessesReconcileInvoicesAndPaymentsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-businesses-reconcile-invoices-and-payments"),
     title: "How Businesses Reconcile Invoices & Payments | BeltStack Guide",
     description:
       "Reconcile invoices and payments: step-by-step workflow, common mismatches and unapplied cash, close controls, weekly rhythm, and how invoicing and accounting tools work together.",

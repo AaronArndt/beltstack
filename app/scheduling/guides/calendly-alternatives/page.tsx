@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -117,6 +118,7 @@ export default function CalendlyAlternativesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/calendly-alternatives"),
     title: "Calendly Alternatives | BeltStack Guide",
     description: "Alternatives to Calendly: Acuity, YouCanBook.me, Setmore, and SimplyBook.me for customization, teams, and value.",
   };

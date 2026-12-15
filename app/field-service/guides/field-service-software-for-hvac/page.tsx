@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { getFieldServiceReviewUrl, getFieldServiceCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -285,6 +286,7 @@ export default function FieldServiceSoftwareForHvacPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/field-service-software-for-hvac"),
     title: "Field Service Software for HVAC Companies | BeltStack Guide",
     description:
       "See how HVAC contractors use field service management software for dispatching, maintenance agreements, installs, and growth—from small teams to larger operations.",

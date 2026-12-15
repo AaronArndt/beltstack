@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl, getProjectManagementReviewUrl, getProjectManagementCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -153,6 +154,7 @@ export default function CrmVsProjectManagementSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/crm-vs-project-management-software"),
     title: "CRM vs Project Management Software | BeltStack Guide",
     description:
       "Learn how CRM and project management software differ, when agencies and teams need both, and how sales pipeline tools connect to task and delivery workflows.",

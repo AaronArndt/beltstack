@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedLeadGenerationResources } from "@/components/guides/RelatedLeadGenerationResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const FAQ = [
   { q: "Where should contractors start?", a: "Most teams pilot Thumbtack or Google Local Services Ads if eligible—then diversify after measuring booked-job CPA." },
@@ -105,6 +106,7 @@ export default function HowToGetLeadsForContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/lead-generation/guides/how-to-get-leads-for-contractors"),
     title: "How to Get Leads for Contractors | BeltStack Guide",
     description: "How contractors should evaluate paid lead marketplaces, Google LSA, and follow-up before scaling spend.",
   };

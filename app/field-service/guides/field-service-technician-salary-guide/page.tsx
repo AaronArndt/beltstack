@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -263,6 +264,7 @@ export default function FieldServiceTechnicianSalaryGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/field-service-technician-salary-guide"),
     title: "Field Service Technician Salary Guide | BeltStack Guide",
     description:
       "Typical U.S. salary ranges for field service technicians by trade and experience—entry-level through senior roles, with educational benchmarks not guaranteed figures.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl, getPayrollReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/can-you-run-payroll-in-quicken";
 
@@ -167,6 +168,7 @@ export default function CanYouRunPayrollInQuickenPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/can-you-run-payroll-in-quicken"),
     title: "Can You Run Payroll in Quicken? | BeltStack Guide",
     description:
       "No—Quicken cannot run compliant business payroll. See what to use instead (Gusto, OnPay, QuickBooks) and how payroll syncs to accounting.",

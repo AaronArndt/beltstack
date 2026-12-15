@@ -10,6 +10,7 @@ import {
   getEmailMarketingCompareUrl,
   getEmailMarketingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/email-marketing/guides/email-marketing-for-local-business";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -166,6 +167,7 @@ export default function EmailMarketingForLocalBusinessPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/email-marketing/guides/email-marketing-for-local-business"),
     title: "Email Marketing for Local Business | BeltStack",
     description: "How local service businesses build ethical lists, write neighbor-friendly cadences, and connect email to CRM and website capture.",
   };

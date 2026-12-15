@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -222,6 +223,7 @@ export default function HowSchedulingSoftwareHelpsCustomerServiceBusinessesPage(
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-scheduling-software-helps-customer-service-businesses"),
     title: "How Scheduling Software Helps Customer Service Businesses | BeltStack Guide",
     description:
       "How support and success teams use scheduling software for callbacks, round-robin routing, reminders, and help desk integration—without replacing tickets.",

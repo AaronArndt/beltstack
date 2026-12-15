@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl, getHrReviewUrl, getHrCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -218,6 +219,7 @@ export default function PayrollSoftwareVsHrSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/payroll-software-vs-hr-software"),
     title: "Payroll Software vs HR Software: What’s the Difference? | BeltStack",
     description:
       "Learn how payroll systems differ from HR / HRIS platforms, when all-in-one tools make sense, and how to integrate payroll, HR, and time data without duplicate records.",

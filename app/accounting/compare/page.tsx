@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/accountingComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getAccountingComparisonSlugs, getAccountingComparisonBySlug);
 
@@ -249,6 +250,7 @@ export default function AccountingCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/accounting/compare"),
   title: "Accounting Software Comparisons (2026)",
   description:
     "Compare accounting software side-by-side including QuickBooks Online, Xero, FreshBooks, Zoho Books, and Wave.",

@@ -21,16 +21,31 @@ type SiteMetadataInput = {
   robots?: Metadata["robots"];
 };
 
+/** Preferred absolute canonical. Homepage has no trailing slash. Query and hash are dropped. */
+export function absoluteCanonicalUrl(path: string): string {
+  const withLeadingSlash = path.startsWith("/") ? path : `/${path}`;
+  const withoutSuffix = withLeadingSlash.split("#")[0]?.split("?")[0] ?? withLeadingSlash;
+  const trimmed = withoutSuffix.length > 1 ? withoutSuffix.replace(/\/+$/, "") : withoutSuffix;
+  if (trimmed === "/") return SITE_URL;
+  return `${SITE_URL}${trimmed}`;
+}
+
+/** Self-canonical for one indexable URL. Does not replace title, description, or robots. */
+export function canonicalMetadata(path: string): Metadata {
+  return {
+    alternates: {
+      canonical: absoluteCanonicalUrl(path),
+    },
+  };
+}
+
 /**
  * Consistent BeltStack metadata: title/description, optional self-canonical URL,
  * Open Graph, and Twitter (`summary_large_image`).
  */
 export function siteMetadata(input: SiteMetadataInput): Metadata {
   const { title, description, path, robots } = input;
-  const absoluteUrl =
-    path != null
-      ? `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`
-      : undefined;
+  const absoluteUrl = path != null ? absoluteCanonicalUrl(path) : undefined;
 
   const result: Metadata = {
     title,

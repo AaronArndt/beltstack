@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getPayrollCompareUrl, getPayrollComparisonBySlug, getPayrollComparisonSlugs } from "@/lib/data/payrollComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getPayrollComparisonSlugs, getPayrollComparisonBySlug);
 
@@ -236,6 +237,7 @@ export default function PayrollCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/payroll/compare"),
   title: "Payroll Software Comparisons (2026)",
   description:
     "Compare payroll software platforms side-by-side including Gusto, QuickBooks Payroll, ADP, Paychex, and OnPay.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { getFieldServiceCompareUrl, getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -234,6 +235,7 @@ export default function DispatchAndCapacityPlanningForFieldServicePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/dispatch-and-capacity-planning-for-field-service"),
     title: "Dispatch & Capacity Planning for Field Service | BeltStack Guide",
     description:
       "Evaluate FSM dispatch boards: skills, zones, travel time, capacity, and same-day work. How dispatch ties to technician mobile updates and customer promises.",

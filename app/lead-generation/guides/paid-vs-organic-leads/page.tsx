@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { RelatedLeadGenerationResources } from "@/components/guides/RelatedLeadGenerationResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -116,5 +117,6 @@ export default function PaidVsOrganicLeadsPage() {
 }
 
 export function generateMetadata() {
-  return { title: "Paid vs Organic Leads | BeltStack Guide", description: "Trade-offs between marketplace and ad leads versus inbound marketing for local businesses." };
+  return {
+    ...canonicalMetadata("/lead-generation/guides/paid-vs-organic-leads"), title: "Paid vs Organic Leads | BeltStack Guide", description: "Trade-offs between marketplace and ad leads versus inbound marketing for local businesses." };
 }

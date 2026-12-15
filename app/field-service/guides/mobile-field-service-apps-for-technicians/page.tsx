@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { getFieldServiceCompareUrl, getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -236,6 +237,7 @@ export default function MobileFieldServiceAppsForTechniciansPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/mobile-field-service-apps-for-technicians"),
     title: "Mobile Field Service Apps for Technicians | BeltStack Guide",
     description:
       "Evaluate FSM mobile apps for real technician adoption: offline sync, job clarity, photos, signatures, and data the office can trust for dispatch and invoicing.",

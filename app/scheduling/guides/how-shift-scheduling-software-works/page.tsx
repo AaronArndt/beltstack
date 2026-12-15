@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -222,6 +223,7 @@ export default function HowShiftSchedulingSoftwareWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-shift-scheduling-software-works"),
     title: "How Shift Scheduling Software Works | BeltStack Guide",
     description:
       "Learn how shift scheduling software plans employee work blocks, handles swaps and coverage rules, and differs from customer appointment booking tools.",

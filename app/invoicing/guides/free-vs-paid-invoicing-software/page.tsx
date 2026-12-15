@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -189,6 +190,7 @@ export default function FreeVsPaidInvoicingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/free-vs-paid-invoicing-software"),
     title: "Free vs Paid Invoicing Software (2026) | BeltStack Guide",
     description:
       "Compare free and paid invoicing software: Wave and Zoho Invoice limits, FreshBooks upgrade paths, processing fees, automation ROI, and when paid plans improve collections for small businesses.",

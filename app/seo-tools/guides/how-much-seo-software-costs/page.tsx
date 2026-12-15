@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -266,6 +267,7 @@ export default function HowMuchSeoSoftwareCostsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-much-seo-software-costs"),
     title: "How Much SEO Software Costs (2026) | Tiers & Cost Drivers | BeltStack",
     description:
       "What drives SEO software cost: seats, keywords, crawls, local grids, free vs mid-market vs flagship suites, and how to budget without stale price quotes—Semrush, Ahrefs, SE Ranking, BrightLocal.",

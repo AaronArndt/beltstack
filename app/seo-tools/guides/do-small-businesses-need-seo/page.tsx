@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -242,6 +243,7 @@ export default function DoSmallBusinessesNeedSeoPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/do-small-businesses-need-seo"),
     title: "Do Small Businesses Need SEO? (2026) | When It Matters | BeltStack",
     description:
       "Whether SMBs need SEO, when to start light vs invest heavily, minimum viable steps, SEO vs ads, and when BrightLocal, Whitespark, or Semrush justify cost.",

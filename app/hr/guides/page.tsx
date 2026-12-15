@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHrResources } from "@/components/guides/RelatedHrResources";
 import { HR_GUIDES } from "@/lib/data/hrGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -99,6 +100,7 @@ export default function HrGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/hr/guides"),
     title: "HR Software Guides | BeltStack",
     description:
       "Learn how HR software works, how much HR tools cost, and how to choose the right HR platform for payroll, benefits, hiring, and compliance.",

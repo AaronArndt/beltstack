@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -134,6 +135,7 @@ export default function HowSalesPipelineManagementWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-sales-pipeline-management-works"),
     title: "How Sales Pipeline Management Works | BeltStack Guide",
     description:
       "Learn how sales pipeline management works in CRM: stages, deal tracking, activities, forecasting, and pipeline reviews.",

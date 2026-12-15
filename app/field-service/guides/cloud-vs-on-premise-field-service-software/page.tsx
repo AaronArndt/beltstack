@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -244,6 +245,7 @@ export default function CloudVsOnPremiseFieldServiceSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/cloud-vs-on-premise-field-service-software"),
     title: "Cloud vs On-Premise Field Service Software | BeltStack Guide",
     description:
       "Compare cloud vs on-premise field service software: SaaS deployment, mobile and VPN access, IT ownership, security, total cost, and a decision framework for dispatch-heavy service teams.",

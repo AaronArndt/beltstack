@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedCallTrackingResources } from "@/components/guides/RelatedCallTrackingResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -99,6 +100,7 @@ export default function CallTrackingWithGoogleAdsAndLsaPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/call-tracking/guides/call-tracking-with-google-ads-and-lsa"),
     title: "Call Tracking with Google Ads & Local Services Ads | BeltStack",
     description:
       "Integrate call tracking with Google Ads and LSA: forwarding numbers, deduping conversions, CRM handoffs, and GA4 boundaries.",

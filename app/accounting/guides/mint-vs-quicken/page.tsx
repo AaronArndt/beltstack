@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/mint-vs-quicken";
 
@@ -160,6 +161,7 @@ export default function MintVsQuickenPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/mint-vs-quicken"),
     title: "Mint vs Quicken: What Is the Difference? | BeltStack Guide",
     description:
       "Mint vs Quicken explained: pricing, features, Mint shutdown in 2024, Credit Karma limits, and the best personal and business finance alternatives in 2026.",

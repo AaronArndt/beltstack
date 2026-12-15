@@ -6,6 +6,7 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskResources";
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
 import { HELPDESK_LOGOS } from "@/lib/data/helpdeskHubData";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -119,6 +120,7 @@ export default function HowToChooseHelpdeskSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/helpdesk/guides/how-to-choose-helpdesk-software"),
     title: "How to Choose Helpdesk Software | BeltStack Guide",
     description: "Key factors when comparing helpdesk platforms: company size, support volume, channels, automation, reporting, integrations, and budget.",
   };

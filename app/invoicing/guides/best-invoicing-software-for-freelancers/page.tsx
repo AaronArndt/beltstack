@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -122,6 +123,7 @@ export default function BestInvoicingSoftwareForFreelancersPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/best-invoicing-software-for-freelancers"),
     title: "Best Invoicing Software for Freelancers | BeltStack Guide",
     description:
       "Compare the best invoicing software for freelancers: simple invoicing, payment collection, recurring billing, and tools that work for solo businesses.",

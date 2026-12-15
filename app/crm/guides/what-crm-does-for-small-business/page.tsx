@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -141,6 +142,7 @@ export default function WhatCrmDoesForSmallBusinessPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/what-crm-does-for-small-business"),
     title: "What CRM Actually Does for Small Businesses | BeltStack Guide",
     description:
       "Learn what CRM software does for small businesses day to day: shared contacts, pipeline visibility, follow-up reminders, and simple reporting.",

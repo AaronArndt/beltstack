@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCallTrackingResources } from "@/components/guides/RelatedCallTrackingResources";
 import { getCallTrackingBestForUrl, getCallTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/call-tracking/guides/how-to-track-phone-call-conversions";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -119,6 +120,7 @@ export default function HowToTrackPhoneCallConversionsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/call-tracking/guides/how-to-track-phone-call-conversions"),
     title: "How to Track Phone Call Conversions | BeltStack",
     description: "Define call conversions, sync CRM outcomes, and report marketing ROI for service businesses.",
   };

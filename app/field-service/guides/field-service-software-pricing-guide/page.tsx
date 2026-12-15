@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -283,6 +284,7 @@ export default function FieldServiceSoftwarePricingGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/field-service-software-pricing-guide"),
     title: "Field Service Software Pricing Guide | BeltStack",
     description:
       "Understand how field service management software is priced, what drives cost, and when more expensive FSM platforms like ServiceTitan make sense compared to SMB tools like Jobber, Housecall Pro, and Kickserv.",

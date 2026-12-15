@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -255,6 +256,7 @@ export default function FreeVsPaidFieldServiceSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/free-vs-paid-field-service-software"),
     title: "Free vs Paid Field Service Software | BeltStack Guide",
     description:
       "Compare free vs paid field service software: plan limits, dispatch and mobile upgrade triggers, total cost including processing fees, and when paid FSM beats spreadsheet workarounds for growing crews.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -188,6 +189,7 @@ export default function InvoiceTermsExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/invoice-terms-explained"),
     title: "Invoice Terms Explained (Net 30, Due on Receipt, etc.) | BeltStack Guide",
     description:
       "Invoice terms explained: Net 30, Due on Receipt, EOM, late fees, and early-pay discounts—how to choose payment terms that improve cash flow and collections.",

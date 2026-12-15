@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -269,6 +270,7 @@ export default function ServicenowFieldServiceReviewPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/servicenow-field-service-review"),
     title: "ServiceNow Field Service Review | BeltStack Guide",
     description:
       "Educational review of ServiceNow Field Service Management: Now Platform workflows, enterprise SLA strengths, billing gaps, and when IT-led teams choose it over CRM-native FSM.",

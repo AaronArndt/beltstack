@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -256,6 +257,7 @@ export default function WhatIsSchedulingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/what-is-scheduling-software"),
     title: "What Is Scheduling Software? | BeltStack Guide",
     description:
       "Learn what scheduling software is, core capabilities, who uses it, and how it differs from calendar apps and field service management for small businesses.",

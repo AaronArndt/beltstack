@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -218,6 +219,7 @@ export default function HowCertifiedPayrollWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/how-certified-payroll-works"),
     title: "How Certified Payroll Works | BeltStack",
     description:
       "Learn how certified payroll works, what WH-347 requires, and how contractors manage compliant weekly reporting on public works jobs.",

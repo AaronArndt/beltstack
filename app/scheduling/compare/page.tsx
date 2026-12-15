@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/schedulingComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getSchedulingComparisonSlugs, getSchedulingComparisonBySlug);
 
@@ -287,6 +288,7 @@ export default function SchedulingCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/scheduling/compare"),
   title: "Scheduling Software Comparisons (2026) | BeltStack",
   description:
     "Compare scheduling software side by side. See matchups like Calendly vs Acuity Scheduling, Calendly vs YouCanBook.me, Acuity vs Setmore, SimplyBook.me vs Setmore, and Square Appointments vs Acuity.",

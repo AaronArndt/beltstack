@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { POS_GUIDES } from "@/lib/data/posGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -175,6 +176,7 @@ export default function PosGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/pos/guides"),
     title: "POS Software Guides | BeltStack",
     description:
       "Learn how POS systems work for retail, restaurants, and ecommerce. Guides on choosing a POS, pricing, integrations, and comparing top platforms.",

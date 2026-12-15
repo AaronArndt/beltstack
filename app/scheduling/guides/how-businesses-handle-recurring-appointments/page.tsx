@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -242,6 +243,7 @@ export default function HowBusinessesHandleRecurringAppointmentsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-businesses-handle-recurring-appointments"),
     title: "How Businesses Handle Recurring Appointments | BeltStack Guide",
     description:
       "Learn how businesses handle recurring appointments with repeat rules, per-visit reminders, packages, exceptions, and when field service tools replace scheduling software.",

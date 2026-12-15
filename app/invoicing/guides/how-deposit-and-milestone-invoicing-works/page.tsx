@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -181,6 +182,7 @@ export default function HowDepositAndMilestoneInvoicingWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-deposit-and-milestone-invoicing-works"),
     title: "How Deposit & Milestone Invoicing Works | BeltStack Guide",
     description:
       "Deposit and milestone invoicing for projects: how upfront and phase billing work, contract schedules, acceptance criteria, cash flow control, and reconciliation with partial payments.",

@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/projectManagementComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getProjectManagementComparisonSlugs, getProjectManagementComparison);
 
@@ -281,6 +282,7 @@ export default function ProjectManagementCompareHubPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/project-management/compare"),
     title: "Project Management Software Comparisons | BeltStack",
     description:
       "Compare project management tools side-by-side. See matchups like Asana vs ClickUp, Asana vs Monday, ClickUp vs Trello, Notion vs Trello, and Monday vs Wrike.",

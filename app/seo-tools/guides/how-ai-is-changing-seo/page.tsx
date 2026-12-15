@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -245,6 +246,7 @@ export default function HowAiIsChangingSeoPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-ai-is-changing-seo"),
     title: "How AI Is Changing SEO (2026) | SERP Shifts & SMB Strategy | BeltStack",
     description:
       "How AI Overviews and generative workflows change SEO for SMBs—what still works for local and service businesses, sane AI content use, measurement, and when BrightLocal, Whitespark, or Semrush fit.",

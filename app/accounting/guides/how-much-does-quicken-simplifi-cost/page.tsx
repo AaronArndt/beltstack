@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/how-much-does-quicken-simplifi-cost";
 
@@ -155,6 +156,7 @@ export default function HowMuchDoesQuickenSimplifiCostPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/how-much-does-quicken-simplifi-cost"),
     title: "How Much Does Quicken Simplifi Cost? | BeltStack Guide",
     description:
       "Quicken Simplifi cost in 2026: typical monthly and annual pricing, trials, what's included, and how Simplifi compares to QuickBooks and free business tools.",

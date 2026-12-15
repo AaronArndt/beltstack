@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 const href = "/seo-tools/guides/how-to-budget-for-seo-tools-and-subscriptions";
@@ -100,6 +101,7 @@ export default function HowToBudgetForSeoToolsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-to-budget-for-seo-tools-and-subscriptions"),
     title: "How to Budget for SEO Tools & Subscriptions | BeltStack",
     description:
       "Plan SEO software spend: seats, crawl and keyword limits, local rank grids, and add-ons—before you commit to annual contracts.",

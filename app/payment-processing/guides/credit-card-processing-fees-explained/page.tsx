@@ -10,6 +10,7 @@ import {
   getPaymentProcessingCompareUrl,
   getPaymentProcessingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/payment-processing/guides/credit-card-processing-fees-explained";
 
@@ -218,6 +219,7 @@ export default function CreditCardProcessingFeesExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payment-processing/guides/credit-card-processing-fees-explained"),
     title: "Credit Card Processing Fees Explained | BeltStack",
     description:
       "Interchange, flat rate vs interchange-plus, effective rate, and what contractors should track on merchant statements.",

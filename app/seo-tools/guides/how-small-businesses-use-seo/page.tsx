@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -249,6 +250,7 @@ export default function HowSmallBusinessesUseSeoPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-small-businesses-use-seo"),
     title: "How Small Businesses Use SEO (2026) | Practical SMB Playbook | BeltStack",
     description:
       "How SMBs run SEO day to day—Search Console, GBP, local pages, reviews, when to add BrightLocal, Whitespark, or Semrush, and how to measure booked jobs.",

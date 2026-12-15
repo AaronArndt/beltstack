@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -247,6 +248,7 @@ export default function HowSeoHelpsLocalBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-seo-helps-local-businesses"),
     title: "How SEO Helps Local Businesses (2026) | Maps, Trust & Leads | BeltStack",
     description:
       "How SEO helps local shops and service companies—discovery on Maps and search, trust signals, website conversion, channel economics, and when BrightLocal, Whitespark, or Semrush fit.",

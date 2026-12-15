@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl, getPayrollBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match review template / compare hub) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -313,6 +314,7 @@ export default function PayrollForContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/payroll-for-contractors"),
     title: "Payroll for Contractors Guide | BeltStack",
     description:
       "Learn how payroll works for contractor businesses, including managing employees and subcontractors and choosing the right payroll software.",

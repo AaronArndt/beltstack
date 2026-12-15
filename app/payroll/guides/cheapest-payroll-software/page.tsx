@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl, getPayrollBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -195,6 +196,7 @@ export default function CheapestPayrollSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/cheapest-payroll-software"),
     title: "Cheapest Payroll Software | BeltStack",
     description:
       "Find the most affordable payroll software for small businesses. Compare low-cost options like Patriot Payroll, Wave, and OnPay and when to pay more for extra features.",

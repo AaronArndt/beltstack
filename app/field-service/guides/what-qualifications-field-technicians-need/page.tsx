@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -262,6 +263,7 @@ export default function WhatQualificationsFieldTechniciansNeedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/what-qualifications-field-technicians-need"),
     title: "What Qualifications Field Technicians Need | BeltStack Guide",
     description:
       "Learn what qualifications field technicians need: trade licenses, EPA and industry certifications, soft skills by trade, and how employers verify credentials.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -139,6 +140,7 @@ export default function CanExcelBeUsedAsACrmPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/can-excel-be-used-as-a-crm"),
     title: "Can Excel Be Used as a CRM? | BeltStack Guide",
     description:
       "Learn whether Excel works as a CRM for contacts and deals, its limits for teams, and when to switch to dedicated CRM software.",

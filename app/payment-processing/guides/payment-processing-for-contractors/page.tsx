@@ -10,6 +10,7 @@ import {
   getPaymentProcessingCompareUrl,
   getPaymentProcessingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/payment-processing/guides/payment-processing-for-contractors";
 
@@ -227,6 +228,7 @@ export default function PaymentProcessingForContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payment-processing/guides/payment-processing-for-contractors"),
     title: "Payment Processing for Contractors | BeltStack",
     description: "Mobile payments, invoicing, deposits, and change orders for trades—practical setup guidance for contractors.",
   };

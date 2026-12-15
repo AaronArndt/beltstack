@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -218,6 +219,7 @@ export default function SchedulingSoftwareVsCalendarAppsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/scheduling-software-vs-calendar-apps"),
     title: "Scheduling Software vs Calendar Apps | BeltStack Guide",
     description:
       "Compare scheduling software with Google Calendar and Outlook: what calendar apps do, what scheduling tools add, and when small businesses should upgrade.",

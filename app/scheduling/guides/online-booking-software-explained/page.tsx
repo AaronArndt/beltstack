@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -199,6 +200,7 @@ export default function OnlineBookingSoftwareExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/online-booking-software-explained"),
     title: "Online Booking Software Explained | BeltStack Guide",
     description:
       "What online booking software is, how calendar sync and self-serve scheduling work, key features to compare, and when service businesses outgrow booking-only tools.",

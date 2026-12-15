@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -182,6 +183,7 @@ export default function InvoiceFinancingExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/invoice-financing-explained"),
     title: "Invoice Financing Explained: Factoring vs Discounting | BeltStack",
     description:
       "Invoice financing and factoring advance cash against unpaid invoices. Learn factoring vs discounting, eligibility, fees, pros and cons, and when to fix collections first.",

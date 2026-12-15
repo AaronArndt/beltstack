@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -453,6 +454,7 @@ export default function BestInventorySoftwareForSmallBusinessGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/best-inventory-software-for-small-business"),
     title: "Best Inventory Software for Small Business | BeltStack Guide",
     description:
       "Learn why small businesses outgrow spreadsheets, which inventory tools are best for simple stock tracking and reordering, and how to choose inventory software that fits your size, channels, and budget.",

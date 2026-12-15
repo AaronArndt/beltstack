@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/paymentProcessingComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getPaymentProcessingComparisonSlugs, getPaymentProcessingComparisonBySlug);
 
@@ -222,6 +223,7 @@ export default function PaymentProcessingCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/payment-processing/compare"),
   title: "Payment Processing Software Comparisons (2026)",
   description:
     "Compare Authorize.net vs Stripe, Authorize.net vs Square, Stripe vs Helcim, Square vs Helcim, Shopify Payments vs Square, Clover vs Square, Helcim vs Stax, Stripe vs Square, and more for contractors.",

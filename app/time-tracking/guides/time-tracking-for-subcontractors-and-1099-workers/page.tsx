@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedTimeTrackingResources } from "@/components/guides/RelatedTimeTrackingResources";
 import { getTimeTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -152,6 +153,7 @@ export default function TimeTrackingForSubcontractorsAnd1099WorkersPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/time-tracking/guides/time-tracking-for-subcontractors-and-1099-workers"),
     title: "Time Tracking for Subcontractors & 1099 Workers | BeltStack Guide",
     description:
       "How GCs and service businesses track subcontractor time for billing without blurring worker classification—workflows, cautions, and links to payroll concepts.",

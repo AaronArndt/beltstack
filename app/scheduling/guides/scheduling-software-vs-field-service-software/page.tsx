@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getFieldServiceCompareUrl, getFieldServiceReviewUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -163,6 +164,7 @@ export default function SchedulingSoftwareVsFieldServiceSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/scheduling-software-vs-field-service-software"),
     title: "Scheduling Software vs Field Service Software | BeltStack Guide",
     description:
       "Learn the difference between customer booking/scheduling tools and field service management (FSM) for jobs, dispatch, and invoicing—when to use each or both.",

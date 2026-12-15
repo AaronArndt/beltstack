@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -174,6 +175,7 @@ export default function HowBusinessesManageLastMinuteScheduleChangesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-businesses-manage-last-minute-schedule-changes"),
     title: "How Businesses Manage Last-Minute Schedule Changes | BeltStack Guide",
     description:
       "Learn how businesses handle same-day schedule changes with clear escalation rules, automation, and metrics that protect labor efficiency and customer experience.",

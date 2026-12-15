@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -268,6 +269,7 @@ export default function HowSchedulingSoftwareImprovesProductivityPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-scheduling-software-improves-productivity"),
     title: "How Scheduling Software Improves Productivity | BeltStack Guide",
     description:
       "How scheduling software saves coordinator time, reduces no-shows and double booking, and improves revenue capacity—with practical ways to measure ROI for small businesses.",

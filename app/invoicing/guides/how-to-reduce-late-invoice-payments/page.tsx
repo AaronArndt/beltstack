@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -184,6 +185,7 @@ export default function HowToReduceLateInvoicePaymentsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-to-reduce-late-invoice-payments"),
     title: "How to Reduce Late Invoice Payments | BeltStack Guide",
     description:
       "Reduce late invoice payments with faster issuance, clearer terms, online payment links, structured reminders, and A/R tracking—practical tactics for service businesses and agencies.",

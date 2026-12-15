@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingBestForUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/how-does-quickbooks-work-for-self-employed-users";
 
@@ -162,6 +163,7 @@ export default function HowDoesQuickBooksWorkForSelfEmployedUsersPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/how-does-quickbooks-work-for-self-employed-users"),
     title: "How Does QuickBooks Work for Self-Employed Users? | BeltStack Guide",
     description:
       "How QuickBooks works for self-employed users: Self-Employed vs QBO, mileage and expenses, Schedule C prep, and when to upgrade your plan.",

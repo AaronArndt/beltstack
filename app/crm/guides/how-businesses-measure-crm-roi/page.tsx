@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -169,6 +170,7 @@ export default function HowBusinessesMeasureCrmRoiPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-businesses-measure-crm-roi"),
     title: "How Businesses Measure CRM ROI | BeltStack Guide",
     description:
       "How businesses measure CRM ROI in 2026: total cost of ownership, baselines, revenue and efficiency gains, formulas, and honest limits of attribution.",

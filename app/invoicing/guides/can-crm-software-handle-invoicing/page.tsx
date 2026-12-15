@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -189,6 +190,7 @@ export default function CanCrmSoftwareHandleInvoicingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/can-crm-software-handle-invoicing"),
     title: "Can CRM Software Handle Invoicing? (2026) | BeltStack Guide",
     description:
       "Learn when CRM invoicing is enough, HubSpot and HoneyBook limits, when to add FreshBooks or dedicated billing tools, and best practices for a CRM plus invoicing stack.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match payroll guide pages) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -217,6 +218,7 @@ export default function AccountingForContractorsGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/accounting-for-contractors"),
     title: "Accounting for Contractors | BeltStack Guide",
     description:
       "Learn how contractors and trade businesses use accounting software to track jobs, manage cash flow, and understand project-level profitability.",

@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { INVOICING_GUIDES } from "@/lib/data/invoicingGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -104,6 +105,7 @@ export default function InvoicingGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides"),
     title: "Invoicing Software Guides | BeltStack",
     description:
       "Learn how invoicing software works, how to choose the right invoicing tool, and how invoicing software compares with accounting software.",

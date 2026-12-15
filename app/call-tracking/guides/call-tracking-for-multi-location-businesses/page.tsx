@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedCallTrackingResources } from "@/components/guides/RelatedCallTrackingResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -93,6 +94,7 @@ export default function CallTrackingForMultiLocationBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/call-tracking/guides/call-tracking-for-multi-location-businesses"),
     title: "Call Tracking for Multi-Location Businesses | BeltStack",
     description:
       "Scale call tracking across locations: number pools, CRM IDs, roll-up reporting, and governance before you add markets.",

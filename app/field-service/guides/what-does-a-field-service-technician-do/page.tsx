@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -268,6 +269,7 @@ export default function WhatDoesAFieldServiceTechnicianDoPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/what-does-a-field-service-technician-do"),
     title: "What Does a Field Service Technician Do? | BeltStack Guide",
     description:
       "Learn what field service technicians do daily: core responsibilities, common trades, essential skills, and how the role fits into service business operations.",

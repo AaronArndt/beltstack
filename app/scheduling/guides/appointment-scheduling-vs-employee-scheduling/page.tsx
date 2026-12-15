@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -221,6 +222,7 @@ export default function AppointmentSchedulingVsEmployeeSchedulingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/appointment-scheduling-vs-employee-scheduling"),
     title: "Appointment Scheduling vs Employee Scheduling | BeltStack Guide",
     description:
       "Learn the difference between customer appointment scheduling and employee shift scheduling—when to use booking tools, workforce software, or field service calendars.",

@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -244,6 +245,7 @@ export default function WhatIsSeoSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/what-is-seo-software"),
     title: "What Is SEO Software? (2026) | Types, Use Cases & Tool Picks | BeltStack",
     description:
       "Define SEO software, common tool categories (suites, local, crawlers, rank trackers), who needs paid tools vs Search Console alone, and how to evaluate Semrush, Ahrefs, BrightLocal, and Whitespark.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedProjectManagementResources } from "@/components/guides/RelatedProjectManagementResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getProjectManagementReviewUrl, getProjectManagementCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -151,6 +152,7 @@ export default function ProjectManagementForAgenciesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/project-management/guides/project-management-for-agencies"),
     title: "Project Management for Agencies | BeltStack Guide",
     description: "How agencies use project management software to manage multiple clients, deliverables, and team collaboration. Features, tools, and comparison tips.",
   };

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match payroll guide pages) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -327,6 +328,7 @@ export default function AccountingSoftwarePricingGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/accounting-software-pricing"),
     title: "Accounting Software Pricing | BeltStack Guide",
     description:
       "Learn how accounting software pricing works, what drives costs up, and how to compare plans based on your budget and feature needs.",

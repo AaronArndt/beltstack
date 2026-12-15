@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match payroll guide pages) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -334,6 +335,7 @@ export default function QuickBooksAlternativesGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/quickbooks-alternatives"),
     title: "QuickBooks Alternatives | BeltStack Guide",
     description:
       "See when QuickBooks Online is a good fit, when it is not, and which accounting software alternatives like Xero, FreshBooks, and Zoho Books are worth considering.",

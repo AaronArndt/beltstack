@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -255,6 +256,7 @@ export default function HowMuchSchedulingSoftwareCostsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-much-scheduling-software-costs"),
     title: "How Much Scheduling Software Costs | BeltStack Guide",
     description:
       "Learn typical scheduling software price ranges, per-seat drivers, hidden fees, and how small businesses budget for appointment booking tools in 2026.",

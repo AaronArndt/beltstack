@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/can-businesses-use-quicken-for-free";
 
@@ -165,6 +166,7 @@ export default function CanBusinessesUseQuickenForFreePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/can-businesses-use-quicken-for-free"),
     title: "Can Businesses Use Quicken for Free? | BeltStack Guide",
     description:
       "Businesses cannot use Quicken for free long term. Learn trials vs free business accounting, risks of personal software for LLC books, and Wave or QuickBooks alternatives.",

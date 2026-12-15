@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/what-technology-most-small-businesses-use";
 
@@ -179,6 +180,7 @@ export default function WhatTechnologyMostSmallBusinessesUsePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/what-technology-most-small-businesses-use"),
     title: "What Technology Most Small Businesses Use | BeltStack Guide",
     description:
       "Cloud accounting, payments, CRM, and collaboration—what technology most SMBs actually run, and how stacks grow by industry.",

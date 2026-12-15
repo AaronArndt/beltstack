@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -279,6 +280,7 @@ export default function IsServicenowACrmOrErpPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/is-servicenow-a-crm-or-erp"),
     title: "Is ServiceNow a CRM or ERP? | BeltStack Guide",
     description:
       "ServiceNow is not traditional CRM or ERP--learn what the platform actually does, where it overlaps each category, and when field service buyers should consider it.",

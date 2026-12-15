@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -302,6 +303,7 @@ export default function CommonFieldServiceManagementMistakesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/common-field-service-management-mistakes"),
     title: "Common Field Service Management Mistakes | BeltStack Guide",
     description:
       "Avoid the scheduling, dispatch, documentation, and billing mistakes that hurt service businesses--with practical FSM fixes and software selection tips.",

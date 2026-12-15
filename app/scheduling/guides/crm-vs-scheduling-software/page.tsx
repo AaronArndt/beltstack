@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getCrmCompareUrl, getCrmReviewUrl, getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -237,6 +238,7 @@ export default function CrmVsSchedulingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/crm-vs-scheduling-software"),
     title: "CRM vs Scheduling Software | BeltStack Guide",
     description:
       "Learn how CRM and scheduling software differ, where they overlap with meeting links and booking sync, and when to buy one tool or an integrated stack.",

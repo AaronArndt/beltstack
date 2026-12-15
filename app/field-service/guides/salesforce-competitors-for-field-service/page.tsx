@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -278,6 +279,7 @@ export default function SalesforceCompetitorsForFieldServicePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/salesforce-competitors-for-field-service"),
     title: "Salesforce Competitors for Field Service | BeltStack Guide",
     description:
       "Compare Salesforce Field Service alternatives: Dynamics, ServiceNow, ServiceTitan, Jobber, and Housecall Pro—mapped by enterprise, mid-market, and SMB segments.",

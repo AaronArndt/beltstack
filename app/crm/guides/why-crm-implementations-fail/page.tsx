@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -139,6 +140,7 @@ export default function WhyCrmImplementationsFailPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/why-crm-implementations-fail"),
     title: "Why CRM Implementations Fail | BeltStack Guide",
     description:
       "Learn why CRM implementations fail: weak sponsorship, poor fit, scope creep, bad data migration, and low adoption—and how to succeed instead.",

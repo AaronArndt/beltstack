@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedLeadGenerationResources } from "@/components/guides/RelatedLeadGenerationResources";
 import { LEAD_GENERATION_GUIDES } from "@/lib/data/leadGenerationGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -98,6 +99,7 @@ export default function LeadGenerationGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/lead-generation/guides"),
     title: "Lead Generation Guides | BeltStack",
     description: "Learn how lead marketplaces, Google Local Services Ads, and paid social work for contractors and home services.",
   };

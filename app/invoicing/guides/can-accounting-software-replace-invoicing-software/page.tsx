@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -189,6 +190,7 @@ export default function CanAccountingSoftwareReplaceInvoicingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/can-accounting-software-replace-invoicing-software"),
     title: "Can Accounting Software Replace Invoicing Software? (2026) | BeltStack Guide",
     description:
       "Learn when QuickBooks or Xero can replace invoicing software, when FreshBooks-style tools still help, hybrid stack rules, and how to sync invoices without duplicate bookkeeping.",

@@ -4,6 +4,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCallTrackingResources } from "@/components/guides/RelatedCallTrackingResources";
 import { CALL_TRACKING_GUIDES } from "@/lib/data/callTrackingGuides";
 import { getCallTrackingBestForUrl, getCallTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -127,6 +128,7 @@ export default function CallTrackingGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/call-tracking/guides"),
     title: "Call Tracking Guides | BeltStack",
     description: "Guides on call tracking, dynamic number insertion, CRM attribution, and phone lead measurement for local service businesses.",
   };

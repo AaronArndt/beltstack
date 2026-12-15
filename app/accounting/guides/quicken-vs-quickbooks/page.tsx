@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/quicken-vs-quickbooks";
 
@@ -171,6 +172,7 @@ export default function QuickenVsQuickBooksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/quicken-vs-quickbooks"),
     title: "Quicken vs QuickBooks: What Is the Difference? | BeltStack Guide",
     description:
       "Quicken vs QuickBooks explained: personal vs business accounting, price tradeoffs, when to migrate, and which product fits sole props and LLCs.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -110,5 +111,6 @@ export default function CrmVsMarketingAutomationPage() {
 }
 
 export function generateMetadata() {
-  return { title: "CRM vs Marketing Automation | BeltStack Guide", description: "When you need CRM, marketing automation, or both—how they differ, where they overlap, and how businesses use them together (HubSpot, Keap, and more)." };
+  return {
+    ...canonicalMetadata("/crm/guides/crm-vs-marketing-automation"), title: "CRM vs Marketing Automation | BeltStack Guide", description: "When you need CRM, marketing automation, or both—how they differ, where they overlap, and how businesses use them together (HubSpot, Keap, and more)." };
 }

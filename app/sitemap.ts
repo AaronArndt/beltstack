@@ -74,7 +74,7 @@ import { getInventoryComparisonSlugs } from "@/lib/data/inventoryComparisons";
 import { getInventoryReviewSlugs } from "@/lib/data/inventoryReviews";
 import { getInventoryAlternativesSlugs } from "@/lib/data/inventoryAlternatives";
 import { INVENTORY_GUIDES } from "@/lib/data/inventoryGuides";
-import { SITE_URL } from "@/lib/site";
+import { absoluteCanonicalUrl } from "@/lib/seo/siteMetadata";
 import { PAYROLL_GUIDES } from "@/lib/data/payrollGuides";
 import { ACCOUNTING_GUIDES } from "@/lib/data/accountingGuides";
 import { INVOICING_GUIDES } from "@/lib/data/invoicingGuides";
@@ -703,13 +703,21 @@ const EMAIL_MARKETING_BEST_FOR_SCENARIOS = [
 
 const defaultEntry = (
   path: string,
-  options?: { changeFrequency?: MetadataRoute.Sitemap[number]["changeFrequency"]; priority?: number }
-): MetadataRoute.Sitemap[number] => ({
-  url: `${SITE_URL}${path}`,
-  lastModified: new Date(),
-  changeFrequency: options?.changeFrequency ?? "weekly",
-  priority: options?.priority ?? 0.8,
-});
+  options?: {
+    changeFrequency?: MetadataRoute.Sitemap[number]["changeFrequency"];
+    priority?: number;
+    /** Full ISO date only. Omit when the page has no verified editorial date. */
+    lastModified?: string;
+  }
+): MetadataRoute.Sitemap[number] => {
+  const entry: MetadataRoute.Sitemap[number] = {
+    url: absoluteCanonicalUrl(path),
+    changeFrequency: options?.changeFrequency ?? "weekly",
+    priority: options?.priority ?? 0.8,
+  };
+  if (options?.lastModified) entry.lastModified = options.lastModified;
+  return entry;
+};
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -718,7 +726,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     defaultEntry("/about", { changeFrequency: "monthly", priority: 0.7 }),
     defaultEntry("/contact", { changeFrequency: "monthly", priority: 0.7 }),
     defaultEntry("/methodology", { changeFrequency: "monthly", priority: 0.7 }),
-    defaultEntry("/research/service-business-software-pricing", { changeFrequency: "monthly", priority: 0.7 }),
+    defaultEntry("/research/service-business-software-pricing", {
+      changeFrequency: "monthly",
+      priority: 0.7,
+    }),
     defaultEntry("/terms", { changeFrequency: "yearly", priority: 0.4 }),
     defaultEntry("/privacy", { changeFrequency: "yearly", priority: 0.4 }),
     defaultEntry("/media-kit", { changeFrequency: "monthly", priority: 0.5 }),

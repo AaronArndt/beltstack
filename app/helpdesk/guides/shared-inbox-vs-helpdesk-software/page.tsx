@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskResources";
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -102,6 +103,7 @@ export default function SharedInboxVsHelpdeskPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/helpdesk/guides/shared-inbox-vs-helpdesk-software"),
     title: "Shared Inbox vs Helpdesk Software | BeltStack Guide",
     description: "When a shared inbox is enough versus when you need full helpdesk workflows, automation, reporting, and scaling support.",
   };

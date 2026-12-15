@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedProjectManagementResources } from "@/components/guides/RelatedProjectManagementResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getProjectManagementReviewUrl, getProjectManagementCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -169,6 +170,7 @@ export default function ProjectManagementForSmallBusinessPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/project-management/guides/project-management-for-small-business"),
     title: "Project Management for Small Business | BeltStack Guide",
     description: "Learn how small businesses use project management software, which features matter most, when to upgrade, and how to choose a platform that fits your size and budget.",
   };

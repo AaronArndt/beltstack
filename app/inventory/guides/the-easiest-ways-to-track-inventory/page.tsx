@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -233,6 +234,7 @@ export default function TheEasiestWaysToTrackInventoryPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/the-easiest-ways-to-track-inventory"),
     title: "The Easiest Ways to Track Inventory | BeltStack Guide",
     description:
       "Easiest inventory tracking paths: spreadsheets, barcode scanning apps, and dedicated software tiers—when to use each and how to upgrade without friction.",

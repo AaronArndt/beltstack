@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -234,6 +235,7 @@ export default function HowBusinessesAutomateInventoryTrackingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/how-businesses-automate-inventory-tracking"),
     title: "How Businesses Automate Inventory Tracking | BeltStack Guide",
     description:
       "Learn how businesses automate inventory tracking with barcodes, channel sync, perpetual records, cycle counts, and AI-assisted replenishment.",

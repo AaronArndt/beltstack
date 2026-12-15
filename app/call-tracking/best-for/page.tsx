@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { BestForHubTemplate } from "@/components/best/BestForHubTemplate";
 import { getCallTrackingBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+
+export const metadata = canonicalMetadata("/call-tracking/best-for");
 
 const LINKS = [
   {

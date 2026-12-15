@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedLeadGenerationResources } from "@/components/guides/RelatedLeadGenerationResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -100,6 +101,7 @@ export default function SpeedToLeadForInboundInquiriesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/lead-generation/guides/speed-to-lead-for-inbound-inquiries"),
     title: "Speed-to-Lead for Inbound Inquiries | BeltStack",
     description:
       "Set response SLAs, CRM routing, and after-hours coverage for calls, forms, and chats—so paid and organic leads stop dying in the inbox.",

@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedEmailMarketingResources } from "@/components/guides/RelatedEmailMarketingResources";
 import { EMAIL_MARKETING_GUIDE_SIDEBAR_ITEMS } from "@/lib/data/emailMarketingGuideSidebar";
 import { getEmailMarketingBestForUrl, getEmailMarketingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/email-marketing/guides/email-automation-for-service-businesses";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -77,6 +78,7 @@ export default function EmailAutomationForServiceBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/email-marketing/guides/email-automation-for-service-businesses"),
     title: "Email Automation for Service Businesses | BeltStack",
     description:
       "Automation workflows for trades and local service: post-job sequences, maintenance reminders, and win-back—grounded in CRM triggers you can maintain.",

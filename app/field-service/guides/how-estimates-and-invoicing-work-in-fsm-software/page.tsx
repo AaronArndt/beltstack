@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -361,6 +362,7 @@ export default function HowEstimatesAndInvoicingWorkInFsmSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-estimates-and-invoicing-work-in-fsm-software"),
     title: "How Estimates & Invoicing Work in FSM Software | BeltStack Guide",
     description:
       "Learn how estimates and invoicing work in FSM software: quote approval, work order billing, payments, accounting sync, and quote-to-cash evaluation tips.",

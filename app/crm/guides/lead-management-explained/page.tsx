@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -161,6 +162,7 @@ export default function LeadManagementExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/lead-management-explained"),
     title: "Lead Management Explained | BeltStack Guide",
     description:
       "Lead management explained for 2026: capture, qualification, scoring, routing, nurture, conversion, and how CRM software supports each stage of the funnel.",

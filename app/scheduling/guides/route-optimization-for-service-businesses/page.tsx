@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -169,6 +170,7 @@ export default function RouteOptimizationForServiceBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/route-optimization-for-service-businesses"),
     title: "Route Optimization & Multi-Stop Scheduling for Service Businesses | BeltStack",
     description:
       "When scheduling booking links suffice vs when service businesses need route optimization, territories, and FSM-style dispatch for mobile crews.",

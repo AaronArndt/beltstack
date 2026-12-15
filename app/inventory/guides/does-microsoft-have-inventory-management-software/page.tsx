@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -241,6 +242,7 @@ export default function DoesMicrosoftHaveInventoryManagementSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/does-microsoft-have-inventory-management-software"),
     title: "Does Microsoft Have Inventory Management Software? | BeltStack Guide",
     description:
       "Microsoft Dynamics 365 Business Central and Supply Chain Management inventory explained—capabilities, SAP comparison, and field service parts boundaries.",

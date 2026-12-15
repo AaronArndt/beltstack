@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -273,6 +274,7 @@ export default function MicrosoftFieldServicePricingExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/microsoft-field-service-pricing-explained"),
     title: "Microsoft Field Service Pricing Explained | BeltStack Guide",
     description:
       "Understand Microsoft Dynamics 365 Field Service pricing: per-user licensing, add-ons, implementation ranges, and how enterprise buyers should estimate total cost.",

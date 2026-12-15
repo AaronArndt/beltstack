@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedWebsiteBuildersResources } from "@/components/guides/RelatedWebsiteBuildersResources";
 import { getWebsiteBuildersReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -100,6 +101,7 @@ export default function MobileFirstLocalBusinessWebsiteChecklistPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/website-builders/guides/mobile-first-local-business-website-checklist"),
     title: "Mobile-First Local Business Website Checklist | BeltStack",
     description:
       "Check tap-to-call, forms, trust blocks, and speed for local service sites—mobile-first guidance before you buy traffic or SEO tools.",

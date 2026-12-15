@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -239,6 +240,7 @@ export default function HowInventoryManagementAffectsCashFlowPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/how-inventory-management-affects-cash-flow"),
     title: "How Inventory Management Affects Cash Flow | BeltStack Guide",
     description:
       "Learn how inventory management affects cash flow—working capital, turnover, safety stock, overbuying risk, and aligning inventory software with accounting.",

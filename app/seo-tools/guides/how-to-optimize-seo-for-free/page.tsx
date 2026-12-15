@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -263,6 +264,7 @@ export default function HowToOptimizeSeoForFreePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-to-optimize-seo-for-free"),
     title: "How to Optimize SEO for Free (2026) | Search Console & GBP | BeltStack",
     description:
       "Free SEO for SMBs: Search Console, Google Business Profile, on-page basics, review strategy, and when to upgrade to SE Ranking, Ubersuggest, or flagship suites.",

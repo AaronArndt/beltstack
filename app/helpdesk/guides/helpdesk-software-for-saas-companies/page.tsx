@@ -6,6 +6,7 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskResources";
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
 import { HELPDESK_LOGOS } from "@/lib/data/helpdeskHubData";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -110,6 +111,7 @@ export default function HelpdeskForSaaSPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/helpdesk/guides/helpdesk-software-for-saas-companies"),
     title: "Helpdesk Software for SaaS Companies | BeltStack Guide",
     description: "Ticketing, customer lifecycle context, integrations, self-serve support, and scaling support for SaaS. Top picks: Zendesk, Intercom, Help Scout.",
   };

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -395,6 +396,7 @@ export default function HowFieldServiceSoftwareImprovesCustomerCommunicationPage
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-field-service-software-improves-customer-communication"),
     title: "How Field Service Software Improves Customer Communication | BeltStack Guide",
     description:
       "Learn how field service software improves customer communication with automated updates, two-way messaging, job transparency, and evaluation tips.",

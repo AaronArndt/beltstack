@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -187,6 +188,7 @@ export default function WhenBusinessesOutgrowSimpleInvoicingToolsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/when-businesses-outgrow-simple-invoicing-tools"),
     title: "When Businesses Outgrow Simple Invoicing Tools (2026) | BeltStack Guide",
     description:
       "Spot when you have outgrown simple invoicing tools: spreadsheet workarounds, missed reminders, weak A/R reporting, migration steps, and what to upgrade for automation and accounting sync.",

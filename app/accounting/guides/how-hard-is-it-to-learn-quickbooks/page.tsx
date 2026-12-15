@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/how-hard-is-it-to-learn-quickbooks";
 
@@ -174,6 +175,7 @@ export default function HowHardIsItToLearnQuickBooksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/how-hard-is-it-to-learn-quickbooks"),
     title: "How Hard Is It to Learn QuickBooks? (2026 Guide) | BeltStack",
     description:
       "QuickBooks learning curve by task, realistic time investment, how to learn faster, and when to hire a bookkeeper instead of mastering every module.",

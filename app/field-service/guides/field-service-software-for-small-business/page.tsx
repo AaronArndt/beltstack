@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { getFieldServiceReviewUrl, getFieldServiceCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -338,6 +339,7 @@ export default function FieldServiceSoftwareForSmallBusinessPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/field-service-software-for-small-business"),
     title: "Field Service Software for Small Business | BeltStack Guide",
     description:
       "Learn when small service businesses should adopt field service management software, what it replaces, and how to choose an FSM tool that fits a small crew.",

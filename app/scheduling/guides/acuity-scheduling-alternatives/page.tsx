@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -117,6 +118,7 @@ export default function AcuitySchedulingAlternativesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/acuity-scheduling-alternatives"),
     title: "Acuity Scheduling Alternatives | BeltStack Guide",
     description: "Alternatives to Acuity Scheduling: SimplyBook.me, Calendly, Setmore for different pricing and feature needs.",
   };

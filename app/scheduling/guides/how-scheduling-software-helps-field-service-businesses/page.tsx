@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getFieldServiceReviewUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -229,6 +230,7 @@ export default function HowSchedulingSoftwareHelpsFieldServiceBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-scheduling-software-helps-field-service-businesses"),
     title: "How Scheduling Software Helps Field Service Businesses | BeltStack Guide",
     description:
       "How HVAC, plumbing, and home service businesses use scheduling for inbound booking and reminders—and when to adopt field service management instead.",

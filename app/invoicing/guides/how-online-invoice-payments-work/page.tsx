@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -190,6 +191,7 @@ export default function HowOnlineInvoicePaymentsWorkPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-online-invoice-payments-work"),
     title: "How Online Invoice Payments Work | BeltStack Guide",
     description:
       "How online invoice payments work: payment links, card vs ACH flow, processor fees, security basics, and reconciliation tips for small business finance teams.",

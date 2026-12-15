@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -160,6 +161,7 @@ export default function WhatIsOperationalCrmPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/what-is-operational-crm"),
     title: "What Is Operational CRM? | BeltStack Guide",
     description:
       "What is operational CRM? Sales, marketing, and service workflows explained—how it differs from analytical and collaborative CRM, and tools buyers evaluate in 2026.",

@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { SCHEDULING_GUIDES } from "@/lib/data/schedulingGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -107,6 +108,7 @@ export default function SchedulingGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides"),
     title: "Scheduling Software Guides | BeltStack",
     description:
       "Learn what scheduling software is, how consultants and service businesses use it, and how to choose the right scheduling tool for your team and booking needs.",

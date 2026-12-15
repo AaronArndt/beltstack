@@ -1,0 +1,426 @@
+"use client";
+import Link from "next/link";
+import {
+  HubPageTemplate,
+  type FeaturedPickRef,
+  type ComparisonTableRow,
+  type FaqItem,
+} from "@/components/hubs/HubPageTemplate";
+import { HubEditorialUseCaseSection } from "@/components/hubs/HubEditorialUseCaseSection";
+import { HubGuidesGrid } from "@/components/hubs/HubGuidesGrid";
+import { INVOICING_USE_CASE_EDITORIAL } from "@/lib/data/invoicingHubData";
+import { INVOICING_GUIDES } from "@/lib/data/invoicingGuides";
+import { getInvoicingComparisonBySlug } from "@/lib/data/invoicingComparisons";
+import { getInvoicingCompareUrl } from "@/lib/routes";
+import { listSoftwarePicksBySlugs, toHubComparisonTableRow } from "@/lib/data/softwarePickCards";
+// ——— Invoicing placeholder routes ———
+const INVOICING_REVIEW_BASE = "/invoicing/review";
+const INVOICING_COMPARE_BASE = "/invoicing/compare";
+const INVOICING_GUIDES_BASE = "/invoicing/guides";
+const INVOICING_BEST_FOR_BASE = "/invoicing/best-for";
+
+// ——— Hero & key takeaways ———
+const KEY_TAKEAWAYS = [
+  { label: "Best overall invoicing software: FreshBooks", anchor: "#pick-freshbooks" },
+  { label: "Best free invoicing software: Wave", anchor: "#pick-wave" },
+  { label: "Best for QuickBooks users: QuickBooks", anchor: "#pick-quickbooks" },
+  { label: "Best value invoicing software: Zoho Invoice", anchor: "#pick-zoho-invoice" },
+];
+
+const HUB_TOP_PICK_REFS: FeaturedPickRef[] = [
+  { slug: "freshbooks", badge: "Best overall" },
+  { slug: "quickbooks", badge: "Best for QuickBooks users" },
+  { slug: "wave", badge: "Best free" },
+  { slug: "zoho-invoice", badge: "Best value" },
+  { slug: "xero", badge: "Best for growing teams" },
+];
+
+const TABLE_ROWS: ComparisonTableRow[] = [
+  ...listSoftwarePicksBySlugs("invoicing", ["freshbooks", "quickbooks", "wave", "zoho-invoice", "xero"]).map(toHubComparisonTableRow),
+  { tool: "Invoice Ninja", bestFor: "Self-hosted & open source", price: "Free / paid", rating: "4.3", slug: "invoice-ninja", logoSrc: "/Logos/invoiceninja.jpeg" },
+  { tool: "HoneyBook", bestFor: "Creative professionals", price: "Quote", rating: "4.4", slug: "honeybook", logoSrc: "/Logos/honeybook.jpeg" },
+  { tool: "Bonsai", bestFor: "Freelancers & contracts", price: "Quote", rating: "4.3", slug: "bonsai", logoSrc: "/Logos/bonsai.jpeg" },
+];
+
+const BEST_FOR_SCENARIOS = [
+  { label: "Best invoicing software (roundup)", href: "/invoicing/best-invoicing-software" },
+  { label: "Compare invoicing software", href: "/invoicing/compare" },
+  { label: "Invoicing guides", href: "/invoicing/guides" },
+  { label: "Freelancers", href: `${INVOICING_BEST_FOR_BASE}/freelancers` },
+  { label: "Small business", href: `${INVOICING_BEST_FOR_BASE}/small-business` },
+  { label: "Agencies", href: `${INVOICING_BEST_FOR_BASE}/agencies` },
+  { label: "Contractors", href: `${INVOICING_BEST_FOR_BASE}/contractors` },
+  { label: "Consultants", href: `${INVOICING_BEST_FOR_BASE}/consultants` },
+];
+
+const BY_INDUSTRY = [
+  { label: "Landscaping", href: `${INVOICING_BEST_FOR_BASE}/landscaping` },
+  { label: "Electricians", href: `${INVOICING_BEST_FOR_BASE}/electricians` },
+  { label: "Plumbing", href: `${INVOICING_BEST_FOR_BASE}/plumbing` },
+  { label: "Consultants", href: `${INVOICING_BEST_FOR_BASE}/consultants` },
+  { label: "Agencies", href: `${INVOICING_BEST_FOR_BASE}/agencies` },
+];
+
+const BY_INDUSTRY_GROUPS = [
+  { groupLabel: "Primary business types", links: BY_INDUSTRY.slice(0, 3) },
+  { groupLabel: "Other business types", links: BY_INDUSTRY.slice(3) },
+];
+
+/** Slugs for Popular Invoicing Comparisons cards; data from getInvoicingComparisonBySlug. */
+const POPULAR_INVOICING_COMPARISON_SLUGS = [
+  "freshbooks-vs-quickbooks",
+  "freshbooks-vs-wave",
+  "quickbooks-vs-wave",
+  "zoho-invoice-vs-freshbooks",
+  "xero-vs-quickbooks",
+];
+
+const FAQ_ITEMS: FaqItem[] = [
+  {
+    q: "What is the best invoicing software for small businesses?",
+    a: "FreshBooks is our top pick for most small businesses and freelancers: it combines professional invoicing, recurring billing, time tracking, and payment collection in one place. QuickBooks fits businesses already on the platform; Wave is the best free option.",
+  },
+  {
+    q: "What is the best free invoicing software?",
+    a: "Wave offers free invoicing and receipt scanning with no subscription. Zoho Invoice has a free tier for limited invoices. Both are suitable for freelancers and very small teams; paid plans add more features and payment processing.",
+  },
+  {
+    q: "Do freelancers need invoicing software?",
+    a: "Yes. Invoicing software helps freelancers create professional invoices, track sent and paid invoices, set up recurring billing for retainers, and accept online payments. It reduces admin work and keeps records in one place.",
+  },
+  {
+    q: "What is the difference between invoicing software and accounting software?",
+    a: "Invoicing software focuses on creating and sending invoices, tracking payments, and sometimes estimates and time tracking. Accounting software includes that plus full bookkeeping, P&L and balance sheet reports, bank feeds, and tax prep. Many accounting products (e.g. QuickBooks, Xero) include strong invoicing; standalone invoicing tools are lighter and often cheaper.",
+  },
+  {
+    q: "Can invoicing software accept online payments?",
+    a: "Yes. Most invoicing tools let you accept card and ACH payments via payment links or embedded buttons. Some use built-in payment processing; others integrate with Stripe, PayPal, or similar. Check fees and supported methods when comparing.",
+  },
+];
+
+const METHODOLOGY_BULLETS = [
+  "We evaluate invoicing software around creating invoices, recurring billing, estimates, and payment collection.",
+  "We compare pricing tiers, payment processing fees, and integrations with accounting tools.",
+  "Reviews are written for freelancers, small businesses, agencies, and contractors.",
+];
+
+// ——— Section components (match payroll/accounting hubs) ———
+const linkGreen = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo focus-visible:ring-offset-2 rounded";
+
+function HubSectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
+  return (
+    <div className="mb-4 sm:mb-5">
+      <h2 className="text-brand text-2xl font-bold sm:text-3xl">{children}</h2>
+      <div className="mt-2 h-[2px] w-14 bg-terracotta" aria-hidden />
+      {sub != null && sub.length > 0 && <p className="mt-1 text-muted-foreground text-sm sm:text-base">{sub}</p>}
+    </div>
+  );
+}
+
+function InvoicingIntroExtended() {
+  return (
+    <p>
+      Invoicing software helps businesses create invoices, track payments, manage recurring billing, and stay organized without relying on spreadsheets. This page compares the best invoicing tools for different business types and workflows. Browse{" "}
+      <Link href="/invoicing/best-for" className={linkGreen}>
+        best invoicing software by use case
+      </Link>{" "}
+      for a faster shortlist, and pair it with{" "}
+      <Link href="/accounting" className={linkGreen}>
+        accounting software
+      </Link>{" "}
+      when you need full books beyond billing.
+    </p>
+  );
+}
+
+function InvoicingHowToChooseSection() {
+  return (
+    <>
+      <HubSectionTitle sub="Key factors when evaluating invoicing tools">
+        How to Choose Invoicing Software
+      </HubSectionTitle>
+      <p className="mt-1 text-muted-foreground text-sm leading-relaxed max-w-3xl">
+        Invoicing software helps you send professional invoices, get paid faster, and track what’s owed. This page is for <Link href={`${INVOICING_BEST_FOR_BASE}/freelancers`} className={linkGreen}>freelancers</Link>, <Link href={`${INVOICING_BEST_FOR_BASE}/small-business`} className={linkGreen}>small businesses</Link>, <Link href={`${INVOICING_BEST_FOR_BASE}/agencies`} className={linkGreen}>agencies</Link>, and <Link href={`${INVOICING_BEST_FOR_BASE}/contractors`} className={linkGreen}>contractors</Link>. For a curated shortlist see our <Link href="/invoicing/best-invoicing-software" className={linkGreen}>best invoicing software</Link> roundup; use the <Link href="/invoicing/compare" className={linkGreen}>comparison table</Link>, <Link href={`${INVOICING_GUIDES_BASE}/how-invoicing-software-works`} className={linkGreen}>guides</Link>, and scenario picks below.
+      </p>
+      <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:gap-8">
+        <ul className="space-y-2.5 text-sm text-muted-foreground">
+          <li><strong className="text-brand">Freelancer vs team workflows</strong> — Solo pros often need simple invoicing and time tracking; teams may need approval flows, client portals, and project billing.</li>
+          <li><strong className="text-brand">Recurring billing</strong> — Retainers and subscriptions need recurring invoices. See our <Link href={`${INVOICING_GUIDES_BASE}/recurring-invoicing-explained`} className={linkGreen}>recurring invoicing</Link> guide.</li>
+          <li><strong className="text-brand">Estimates and proposals</strong> — Many tools turn estimates into invoices with one click. Helpful for project-based work and agencies.</li>
+        </ul>
+        <ul className="space-y-2.5 text-sm text-muted-foreground">
+          <li><strong className="text-brand">Payment processing</strong> — Accept card and ACH online; compare fees and supported methods. <Link href={`${INVOICING_GUIDES_BASE}/how-invoicing-software-works`} className={linkGreen}>How invoicing software works</Link>.</li>
+          <li><strong className="text-brand">Integrations with accounting</strong> — If you use QuickBooks, Xero, or other books, check that your invoicing tool syncs or that you need full accounting instead. <Link href={`${INVOICING_GUIDES_BASE}/invoicing-software-vs-accounting-software`} className={linkGreen}>Invoicing vs accounting</Link>.</li>
+          <li><strong className="text-brand">Reporting and price</strong> — Basic reporting (aged receivables, revenue) and clear pricing matter. <Link href={`${INVOICING_GUIDES_BASE}/how-to-choose-invoicing-software`} className={linkGreen}>How to choose invoicing software</Link>.</li>
+        </ul>
+      </div>
+    </>
+  );
+}
+
+function InvoicingGuidesSection() {
+  return (
+    <HubGuidesGrid
+      sectionTitle="Invoicing guides"
+      sectionSub="Learn how pricing, payments, and accounting fit work together—before you shortlist vendors."
+      intro={
+        <>
+          Educational articles on evaluation—not duplicate “best for” picks. For scenario blurbs, use{" "}
+          <a href="#by-scenario" className={linkGreen}>
+            best invoicing software by use case
+          </a>
+          ; for trade-style entry points, see{" "}
+          <a href="#by-trade" className={linkGreen}>
+            invoicing by business type
+          </a>
+          .
+        </>
+      }
+      guides={INVOICING_GUIDES}
+      footer={
+        <>
+          Read our full reviews:{" "}
+          <Link href={`${INVOICING_REVIEW_BASE}/freshbooks`} className={linkGreen}>
+            FreshBooks
+          </Link>
+          ,{" "}
+          <Link href={`${INVOICING_REVIEW_BASE}/quickbooks`} className={linkGreen}>
+            QuickBooks
+          </Link>
+          ,{" "}
+          <Link href={`${INVOICING_REVIEW_BASE}/wave`} className={linkGreen}>
+            Wave
+          </Link>
+          ,{" "}
+          <Link href={`${INVOICING_REVIEW_BASE}/zoho-invoice`} className={linkGreen}>
+            Zoho Invoice
+          </Link>
+          .
+        </>
+      }
+    />
+  );
+}
+
+function InvoicingPopularComparisonsSection() {
+  const cards = POPULAR_INVOICING_COMPARISON_SLUGS.map((slug) => {
+    const data = getInvoicingComparisonBySlug(slug);
+    return data ? { slug, data } : null;
+  }).filter(Boolean) as { slug: string; data: NonNullable<ReturnType<typeof getInvoicingComparisonBySlug>> }[];
+
+  return (
+    <>
+      <HubSectionTitle sub="Side-by-side invoicing features, pricing, and recommendations.">
+        Popular Invoicing Comparisons
+      </HubSectionTitle>
+      <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {cards.map(({ slug, data }) => {
+          const title = `${data.productA.name} vs ${data.productB.name}`;
+          const summary =
+            data.summaryParagraph.length > 140
+              ? data.summaryParagraph.slice(0, 140).trim() + "…"
+              : data.summaryParagraph;
+          const compareHref = getInvoicingCompareUrl(slug);
+          return (
+            <Link
+              key={slug}
+              href={compareHref}
+              className="group flex flex-col rounded-lg border border-stone-200 bg-white p-5 shadow-sm transition-all duration-200 hover:shadow-sm hover:border-stone-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo focus-visible:ring-offset-2"
+            >
+              <div className="flex items-center gap-3">
+                {data.productA.logoSrc ? (
+                  <img
+                    src={data.productA.logoSrc}
+                    alt=""
+                    className="h-10 w-auto max-w-[80px] object-contain object-left"
+                    onError={(e) => {
+                      e.currentTarget.style.display = "none";
+                    }}
+                  />
+                ) : (
+                  <span className="flex h-10 min-w-[60px] items-center text-sm font-medium text-muted-foreground">{data.productA.name}</span>
+                )}
+                <span className="text-muted-foreground text-lg font-medium" aria-hidden>vs</span>
+                {data.productB.logoSrc ? (
+                  <img
+                    src={data.productB.logoSrc}
+                    alt=""
+                    className="h-10 w-auto max-w-[80px] object-contain object-left"
+                    onError={(e) => {
+                      e.currentTarget.style.display = "none";
+                    }}
+                  />
+                ) : (
+                  <span className="flex h-10 min-w-[60px] items-center text-sm font-medium text-muted-foreground">{data.productB.name}</span>
+                )}
+              </div>
+              <h3 className="mt-3 text-brand text-xl font-bold group-hover:text-indigo">
+                {title}
+              </h3>
+              <p className="mt-1 text-muted-foreground text-sm leading-relaxed line-clamp-3">
+                {summary}
+              </p>
+              <span className="mt-4 inline-block text-sm font-semibold text-indigo group-hover:underline">
+                Compare →
+              </span>
+            </Link>
+          );
+        })}
+      </div>
+      <p className="mt-3 text-sm text-muted-foreground">
+        <Link href="/invoicing/compare" className="font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo focus-visible:ring-offset-2 rounded">
+          View all invoicing comparisons →
+        </Link>
+      </p>
+    </>
+  );
+}
+
+function InvoicingEducationSection() {
+  return (
+    <>
+      <div className="mb-4 sm:mb-5">
+        <h2 className="text-brand text-2xl font-bold sm:text-3xl">What businesses should look for in invoicing software</h2>
+        <div className="mt-2 h-[2px] w-14 bg-terracotta" aria-hidden />
+        <p className="mt-1 text-muted-foreground text-sm sm:text-base">What matters when businesses choose invoicing tools.</p>
+      </div>
+      <div className="mt-4 grid gap-8 lg:grid-cols-3 lg:gap-10">
+        <div className="lg:col-span-2 space-y-6">
+          <div>
+            <h3 className="text-brand text-lg font-semibold">Simplicity and speed</h3>
+            <p className="mt-1.5 text-muted-foreground text-sm leading-relaxed">
+              Good invoicing software lets you create and send professional invoices quickly. Businesses that pay employees may also use <Link href="/payroll" className={linkGreen}>payroll software</Link> to keep pay runs and billing in sync. Look for templates, recurring invoice options, and a clear view of what’s sent, viewed, and paid.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-brand text-lg font-semibold">Recurring billing and payment collection</h3>
+            <p className="mt-1.5 text-muted-foreground text-sm leading-relaxed">
+              Recurring invoices automate retainer and subscription billing. Payment collection—card and ACH via link or button—reduces follow-up and gets you paid faster. Compare fees and supported methods.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-brand text-lg font-semibold">Invoice customization and client portals</h3>
+            <p className="mt-1.5 text-muted-foreground text-sm leading-relaxed">
+              Custom branding, line items, and payment terms make invoices look professional. Client portals let clients view invoices and pay online without extra back-and-forth.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-brand text-lg font-semibold">Integrations with accounting software</h3>
+            <p className="mt-1.5 text-muted-foreground text-sm leading-relaxed">
+              If you use QuickBooks, Xero, or other <Link href="/accounting" className={linkGreen}>accounting software</Link>, check that your invoicing software syncs so paid invoices flow into your books. Some businesses prefer all-in-one accounting with built-in invoicing.
+            </p>
+          </div>
+        </div>
+        <div>
+          <div className="rounded-lg border border-stone-200 bg-white p-5 shadow-sm">
+            <h3 className="text-brand text-lg font-semibold">Key features checklist</h3>
+            <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
+              <li className="flex items-start gap-2">
+                <span className="text-indigo shrink-0" aria-hidden>✓</span>
+                Professional invoice templates
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-indigo shrink-0" aria-hidden>✓</span>
+                Recurring invoices
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-indigo shrink-0" aria-hidden>✓</span>
+                Online payment collection
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-indigo shrink-0" aria-hidden>✓</span>
+                Estimates and proposals
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-indigo shrink-0" aria-hidden>✓</span>
+                Client portal
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-indigo shrink-0" aria-hidden>✓</span>
+                Integrations (accounting, time tracking)
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}
+
+export default function InvoicingPage() {
+  return (
+    <HubPageTemplate
+      title="Best Invoicing Software for Small Businesses (2026)"
+      intro="Compare invoicing tools for freelancers, agencies, contractors, and small businesses."
+      breadcrumbLabel="Invoicing"
+      keyTakeaways={KEY_TAKEAWAYS}
+      softwarePickCategory="invoicing"
+      featuredPicks={HUB_TOP_PICK_REFS}
+      featuredPicksTitle="Top invoicing picks"
+      featuredPicksSub="Hand-picked for freelancers and small businesses. Updated monthly."
+      comparisonTable={{
+        title: "Compare invoicing software",
+        subtitle: "Side-by-side pricing and fit.",
+        rows: TABLE_ROWS,
+        detailsLinkBase: `${INVOICING_REVIEW_BASE}/`,
+      }}
+      comparisonTableIntro="Use the table below to compare pricing, ratings, and standout features across popular invoicing platforms."
+      introExtended={<InvoicingIntroExtended />}
+      howToChooseSection={<InvoicingHowToChooseSection />}
+      guidesSection={<InvoicingGuidesSection />}
+      scenarioCustomContent={
+        <HubEditorialUseCaseSection
+          sectionTitle="Best invoicing software by use case"
+          sectionSub="Scenario-based picks—billing model, client volume, and growth stage—not your trade label alone."
+          intro={
+            <>
+              Each blurb explains who it fits and what to prioritize. For industry-style entry points (landscaping, electricians), use{" "}
+              <a href="#by-trade" className={linkGreen}>
+                invoicing by business type
+              </a>
+              ; for concepts, see{" "}
+              <a href="#guides" className={linkGreen}>
+                invoicing guides
+              </a>
+              .
+            </>
+          }
+          blocks={INVOICING_USE_CASE_EDITORIAL}
+        />
+      }
+      popularComparisonsSection={<InvoicingPopularComparisonsSection />}
+      bestRoundupBlock={{
+        title: "Best Invoicing Software Overall",
+        description: "View our full rankings of the best invoicing software for freelancers, small businesses, and service-based teams.",
+        linkText: "See full rankings →",
+        href: "/invoicing/best-invoicing-software",
+      }}
+      featuredPicksRankingsLink={{ label: "See full rankings →", href: "/invoicing/best-invoicing-software" }}
+      comparisonTableRankingsLink={{ label: "See our full rankings →", href: "/invoicing/best-invoicing-software" }}
+      scenarioLinks={{
+        sectionTitle: "Best invoicing software by use case",
+        sectionSub: "Scenario links and deep dives.",
+        description: undefined,
+        links: BEST_FOR_SCENARIOS,
+        highlightFirstLink: true,
+      }}
+      tradeLinks={{
+        sectionTitle: "Invoicing by business type",
+        sectionSub:
+          "Identity-based navigation: your trade or client model (landscaping, agencies, consultants)—not billing mechanics alone.",
+        links: [],
+        groups: BY_INDUSTRY_GROUPS,
+      }}
+      faqItems={FAQ_ITEMS}
+      faqTitle="Invoicing software FAQs"
+      faqSub="Quick answers to common questions."
+      methodology={{
+        title: "How we review invoicing software",
+        sub: "Transparent process, small-business–focused criteria.",
+        introParagraph: "Our reviews are independent and updated on a regular cadence so you get current pricing and feature information.",
+        bullets: METHODOLOGY_BULLETS,
+      }}
+      educationSection={<InvoicingEducationSection />}
+    />
+  );
+}

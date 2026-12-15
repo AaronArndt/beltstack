@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingCompareUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/can-i-get-quickbooks-for-free";
 
@@ -162,6 +163,7 @@ export default function CanIGetQuickBooksForFreePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/can-i-get-quickbooks-for-free"),
     title: "Can I Get QuickBooks for Free? | BeltStack Guide",
     description:
       "QuickBooks is not free long-term—see trials, discounts, accountant pricing, and free alternatives like Wave when you need $0 accounting software.",

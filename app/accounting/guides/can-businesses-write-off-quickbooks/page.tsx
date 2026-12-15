@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/can-businesses-write-off-quickbooks";
 
@@ -177,6 +178,7 @@ export default function CanBusinessesWriteOffQuickBooksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/can-businesses-write-off-quickbooks"),
     title: "Can Businesses Write Off QuickBooks? (2026 Guide) | BeltStack",
     description:
       "QuickBooks subscriptions are usually deductible business expenses. How to record them, related bookkeeper costs, CPA checklist, and documentation—not tax advice.",

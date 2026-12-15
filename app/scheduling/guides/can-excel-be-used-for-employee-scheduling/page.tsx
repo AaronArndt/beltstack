@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -255,6 +256,7 @@ export default function CanExcelBeUsedForEmployeeSchedulingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/can-excel-be-used-for-employee-scheduling"),
     title: "Can Excel Be Used for Employee Scheduling? | BeltStack Guide",
     description:
       "When Excel works for employee and shift scheduling, where spreadsheets fail, and how to move to scheduling software before coverage gaps and double booking pile up.",

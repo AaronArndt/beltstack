@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -249,6 +250,7 @@ export default function CloudVsOnPremiseSchedulingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/cloud-vs-on-premise-scheduling-software"),
     title: "Cloud vs On-Premise Scheduling Software | BeltStack Guide",
     description:
       "Compare cloud and on-premise scheduling software for small businesses: deployment, mobile access, security, and how to choose the right hosting model.",

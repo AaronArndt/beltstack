@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -191,6 +192,7 @@ export default function WhatIsEnterpriseSeoPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/what-is-enterprise-seo"),
     title: "What Is Enterprise SEO? (2026) | Scale, Tools & Governance | BeltStack",
     description:
       "Enterprise SEO explained—program pillars, technical scale, tooling, governance, local at scale, and when SMBs should not overbuy.",

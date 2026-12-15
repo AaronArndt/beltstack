@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -258,6 +259,7 @@ export default function TheMostEffectiveSeoTechniquesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/the-most-effective-seo-techniques"),
     title: "The Most Effective SEO Techniques (2026) | What Still Works | BeltStack",
     description:
       "Indexing fixes, intent-matched service pages, GBP cadence, honest reviews and citations, and monthly Search Console loops—the SEO techniques that compound in 2026.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -141,6 +142,7 @@ export default function HowMuchCrmSoftwareCostsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-much-crm-software-costs"),
     title: "How Much CRM Software Costs | BeltStack Guide",
     description:
       "Learn typical CRM software pricing: free tiers, per-user plans, add-ons, and what drives total cost for small businesses and enterprises.",

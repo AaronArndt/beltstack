@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedLeadGenerationResources } from "@/components/guides/RelatedLeadGenerationResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -93,6 +94,7 @@ export default function LandingPagesForPaidLeadCampaignsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/lead-generation/guides/landing-pages-for-paid-lead-campaigns"),
     title: "Landing Pages for Paid Lead Campaigns (PPC, LSA, social) | BeltStack",
     description:
       "Build paid landing pages with message match, proof, and one CTA—plus mobile speed checks—before scaling lead spend.",

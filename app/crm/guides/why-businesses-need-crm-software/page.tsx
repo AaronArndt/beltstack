@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -143,6 +144,7 @@ export default function WhyBusinessesNeedCrmSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/why-businesses-need-crm-software"),
     title: "Why Businesses Need CRM Software | BeltStack Guide",
     description:
       "Learn why businesses adopt CRM: missed follow-ups, scattered data, weak forecasting, and how CRM software centralizes pipeline and customer relationships.",

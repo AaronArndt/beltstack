@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -217,6 +218,7 @@ export default function The8020RuleForInventoryExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/the-80-20-rule-for-inventory-explained"),
     title: "80/20 Rule for Inventory Explained | BeltStack Guide",
     description:
       "Learn how the 80/20 Pareto rule applies to inventory, ABC analysis, cycle counting priorities, and using software to focus on high-impact SKUs.",

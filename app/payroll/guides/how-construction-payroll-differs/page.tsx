@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl, getPayrollBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -213,6 +214,7 @@ export default function HowConstructionPayrollDiffersPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/how-construction-payroll-differs"),
     title: "How Construction Payroll Differs | BeltStack",
     description:
       "Learn how construction payroll differs from standard payroll, including job costing, multi-site labor, and compliance-heavy reporting workflows.",

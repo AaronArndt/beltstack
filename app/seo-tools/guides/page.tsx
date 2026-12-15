@@ -4,6 +4,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
 import { SEO_TOOLS_GUIDES } from "@/lib/data/seoToolsGuides";
 import { getSeoToolsBestForUrl, getSeoToolsReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -123,6 +124,7 @@ export default function SeoToolsGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides"),
     title: "SEO Tools Guides | BeltStack",
     description: "Guides on local SEO, Google Business Profile, Map Pack rankings, and on-page SEO for service businesses.",
   };

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match payroll / accounting guide pages) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -352,6 +353,7 @@ export default function BestAccountingSoftwareForStartupsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/best-accounting-software-for-startups"),
     title: "Best Accounting Software for Startups (2026) | BeltStack Guide",
     description:
       "Discover the best accounting software for startups. Compare tools like QuickBooks, Xero, FreshBooks, and Wave for early-stage companies and founders.",

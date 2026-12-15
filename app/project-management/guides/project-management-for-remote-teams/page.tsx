@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedProjectManagementResources } from "@/components/guides/RelatedProjectManagementResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getProjectManagementReviewUrl, getProjectManagementCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -156,6 +157,7 @@ export default function ProjectManagementForRemoteTeamsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/project-management/guides/project-management-for-remote-teams"),
     title: "Project Management for Remote Teams | BeltStack Guide",
     description: "How remote and distributed teams use project management software to stay aligned, collaborate asynchronously, and deliver work on time.",
   };

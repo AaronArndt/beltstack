@@ -5,6 +5,7 @@ import {
   getSeoToolsBestForPageProps,
   getSeoToolsBestForSlugs,
 } from "@/lib/data/seoToolsBestForPages";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 type Props = { params: Promise<{ scenario: string }> };
 
@@ -27,6 +28,7 @@ export async function generateMetadata({ params }: Props) {
     props.subtitle.length > 165 ? `${props.subtitle.slice(0, 162).trim()}…` : props.subtitle;
   const keywords = getSeoToolsBestForMetaKeywords(scenario);
   return {
+    ...canonicalMetadata(`/seo-tools/best-for/${scenario}`),
     title: `${props.title} | BeltStack`,
     description,
     ...(keywords?.length ? { keywords } : {}),

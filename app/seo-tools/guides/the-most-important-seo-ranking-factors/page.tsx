@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -250,6 +251,7 @@ export default function TheMostImportantSeoRankingFactorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/the-most-important-seo-ranking-factors"),
     title: "The Most Important SEO Ranking Factors (2026) | What Actually Moves Rank | BeltStack",
     description:
       "Technical health, content relevance, authority, and local GBP signals—how Google evaluates pages, what to fix first, and where Search Console, Semrush, BrightLocal, and Whitespark fit.",

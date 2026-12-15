@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -262,6 +263,7 @@ export default function EmployeeSchedulingLawsBusinessesShouldKnowPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/employee-scheduling-laws-businesses-should-know"),
     title: "Employee Scheduling Laws Businesses Should Know | BeltStack Guide",
     description:
       "General US labor scheduling awareness for SMBs: fair scheduling, overtime, breaks, and how scheduling ties to time tracking and payroll. Not legal advice.",

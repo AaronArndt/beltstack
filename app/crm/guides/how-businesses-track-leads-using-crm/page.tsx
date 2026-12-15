@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -137,6 +138,7 @@ export default function HowBusinessesTrackLeadsUsingCrmPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-businesses-track-leads-using-crm"),
     title: "How Businesses Track Leads Using CRM | BeltStack Guide",
     description:
       "Learn how businesses capture, qualify, assign, and convert leads in CRM—from forms and imports to pipeline and reporting.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedWebsiteBuildersResources } from "@/components/guides/RelatedWebsiteBuildersResources";
 import { getWebsiteBuildersReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -106,6 +107,7 @@ export default function BestWebsiteBuilderForLocalSeoGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/website-builders/guides/best-website-builder-for-local-seo"),
     title: "Best Website Builder for Local SEO | BeltStack Guide",
     description:
       "How service businesses should evaluate website builders for local SEO performance, service-page structure, and mobile conversion.",

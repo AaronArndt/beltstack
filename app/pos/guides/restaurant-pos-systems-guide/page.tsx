@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedPosResources } from "@/components/guides/RelatedPosResources";
 import { POS_GUIDE_SIDEBAR_ITEMS, POS_GUIDE_RELATED_ITEMS } from "@/lib/data/posGuides";
 import { getPosReviewUrl, getPosCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -131,6 +132,7 @@ export default function RestaurantPosSystemsGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/pos/guides/restaurant-pos-systems-guide"),
     title: "Restaurant POS Systems Guide | BeltStack",
     description: "Restaurant workflows, menu management, table service, and order routing—and how to choose a POS built for food service.",
   };

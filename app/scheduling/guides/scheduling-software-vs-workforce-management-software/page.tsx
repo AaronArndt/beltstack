@@ -11,6 +11,7 @@ import {
   getSchedulingReviewUrl,
   getTimeTrackingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -246,6 +247,7 @@ export default function SchedulingSoftwareVsWorkforceManagementSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/scheduling-software-vs-workforce-management-software"),
     title: "Scheduling Software vs Workforce Management Software | BeltStack Guide",
     description:
       "Learn the difference between customer appointment scheduling and workforce management for shifts, time tracking, and payroll—and when you need one or both.",

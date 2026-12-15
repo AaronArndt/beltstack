@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/most-widely-used-business-software-categories";
 
@@ -177,6 +178,7 @@ export default function MostWidelyUsedBusinessSoftwareCategoriesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/most-widely-used-business-software-categories"),
     title: "Most Widely Used Business Software Categories | BeltStack Guide",
     description:
       "Which software categories SMBs adopt first—accounting, payments, CRM, payroll—and how to sequence purchases by stage, not hype.",

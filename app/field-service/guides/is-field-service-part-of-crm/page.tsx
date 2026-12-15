@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -253,6 +254,7 @@ export default function IsFieldServicePartOfCrmPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/is-field-service-part-of-crm"),
     title: "Is Field Service Part of CRM? | BeltStack Guide",
     description:
       "Learn whether field service is part of CRM, where FSM and CRM overlap, how Salesforce and service platforms differ, and how to combine CRM pipeline data with dispatch and billing workflows.",

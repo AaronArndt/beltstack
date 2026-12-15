@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -181,6 +182,7 @@ export default function TechnicalSeoExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/technical-seo-explained"),
     title: "Technical SEO Explained (2026) | Crawl, Index & Site Health | BeltStack",
     description:
       "Technical SEO explained for SMBs—crawl and index basics, core areas, audits, tools, local fit, and fix order before content spend.",

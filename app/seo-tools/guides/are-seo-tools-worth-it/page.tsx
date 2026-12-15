@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -243,6 +244,7 @@ export default function AreSeoToolsWorthItPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/are-seo-tools-worth-it"),
     title: "Are SEO Tools Worth It? (2026) | When to Pay vs Use Free | BeltStack",
     description:
       "When SEO software earns its cost for small businesses—free Search Console and GBP first, signals to add Semrush or Ahrefs, local specialists, and how to budget renewals.",

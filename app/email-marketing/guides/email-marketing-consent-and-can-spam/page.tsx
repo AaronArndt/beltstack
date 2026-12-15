@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedEmailMarketingResources } from "@/components/guides/RelatedEmailMarketingResources";
 import { EMAIL_MARKETING_GUIDE_SIDEBAR_ITEMS } from "@/lib/data/emailMarketingGuideSidebar";
 import { getEmailMarketingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/email-marketing/guides/email-marketing-consent-and-can-spam";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -74,6 +75,7 @@ export default function EmailMarketingConsentAndCanSpamPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/email-marketing/guides/email-marketing-consent-and-can-spam"),
     title: "Email Marketing Consent & CAN-SPAM Basics | BeltStack",
     description:
       "US-focused consent and CAN-SPAM habits for small business email: permission, headers, footer address, and unsubscribe—not a substitute for legal counsel.",

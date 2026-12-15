@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -219,6 +220,7 @@ export default function HowBusinessesScheduleEmployeesEfficientlyPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-businesses-schedule-employees-efficiently"),
     title: "How Businesses Schedule Employees Efficiently | BeltStack Guide",
     description:
       "Efficient employee scheduling practices—shift planning, team booking rules, field technician calendars, and integrating schedules with time tracking and payroll.",

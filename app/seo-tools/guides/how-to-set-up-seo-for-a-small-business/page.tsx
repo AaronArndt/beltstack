@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -243,6 +244,7 @@ export default function HowToSetUpSeoForASmallBusinessPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-to-set-up-seo-for-a-small-business"),
     title: "How to Set Up SEO for a Small Business (2026) | Step-by-Step | BeltStack",
     description:
       "Set up SEO for a small business: Search Console, technical basics, GBP alignment, core service pages, free vs paid tools, and when Semrush, Ahrefs, or BrightLocal fit.",

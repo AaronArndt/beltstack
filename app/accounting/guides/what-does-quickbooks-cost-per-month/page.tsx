@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingCompareUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/what-does-quickbooks-cost-per-month";
 
@@ -178,6 +179,7 @@ export default function WhatDoesQuickBooksCostPerMonthPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/what-does-quickbooks-cost-per-month"),
     title: "What Does QuickBooks Cost Per Month? | BeltStack Guide",
     description:
       "QuickBooks Online monthly cost in 2026: typical plan tiers ($30–$100+), payroll and payment add-ons, and how total price compares to Xero and Wave.",

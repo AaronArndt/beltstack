@@ -2,6 +2,7 @@ import Link from "next/link";
 import { BestForHubTemplate } from "@/components/best/BestForHubTemplate";
 import { getSeoToolsBestForHubScenarioCards } from "@/lib/data/seoToolsBestForPages";
 import { getSeoToolsBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const SEO_ROUNDUP = {
   label: "Best SEO Tools (2026)",
@@ -40,6 +41,7 @@ export default function SeoToolsBestForHubPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/best-for"),
     title: "Best SEO Tools by Use Case | BeltStack",
     description:
       "Editorial best-for guides for contractors, trades, property managers, movers, automotive, appliance repair, event services, home inspectors, local SEO, and more—GSC-first, Map Pack reality, independent picks. Open a scenario for stacks, FAQs, and links to reviews.",

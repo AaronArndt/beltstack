@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -378,6 +379,7 @@ export default function WhatIsFieldServiceManagementFsmPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/what-is-field-service-management-fsm"),
     title: "What Is Field Service Management (FSM)? | BeltStack Guide",
     description:
       "Learn what field service management (FSM) means, core pillars from scheduling to billing, and how FSM differs from field service software.",

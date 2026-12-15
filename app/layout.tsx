@@ -16,7 +16,6 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   ...siteMetadata({
-    path: "/",
     title: "Best Software for Contractors & Small Businesses (2026) | BeltStack",
     description:
       "Compare the best software for contractors and small businesses, including payroll, CRM, field service, marketing, and more.",

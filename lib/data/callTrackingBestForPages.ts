@@ -804,11 +804,6 @@ export const CALL_TRACKING_BEST_FOR_BY_SLUG: Record<string, BestForTemplateProps
   TRADE_CONFIGS.map((config) => [config.slug, makeTradePage(config)])
 );
 
-CALL_TRACKING_BEST_FOR_BY_SLUG.roofers = CALL_TRACKING_BEST_FOR_BY_SLUG.roofing;
-CALL_TRACKING_BEST_FOR_BY_SLUG.plumbers = CALL_TRACKING_BEST_FOR_BY_SLUG.plumbing;
-CALL_TRACKING_BEST_FOR_BY_SLUG.landscapers = CALL_TRACKING_BEST_FOR_BY_SLUG.landscaping;
-CALL_TRACKING_BEST_FOR_BY_SLUG.painters = CALL_TRACKING_BEST_FOR_BY_SLUG.painting;
-
 export function getCallTrackingBestForPageProps(slug: string): BestForTemplateProps | null {
   return CALL_TRACKING_BEST_FOR_BY_SLUG[slug] ?? null;
 }

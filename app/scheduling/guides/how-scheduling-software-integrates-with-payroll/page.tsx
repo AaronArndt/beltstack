@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -173,6 +174,7 @@ export default function HowSchedulingSoftwareIntegratesWithPayrollPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-scheduling-software-integrates-with-payroll"),
     title: "How Scheduling Software Integrates With Payroll | BeltStack Guide",
     description:
       "Learn how scheduling software integrates with payroll systems, what data syncs, and how buyers reduce labor-cost errors and manual reconciliation.",

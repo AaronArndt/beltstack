@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -254,6 +255,7 @@ export default function WhatSeoActuallyDoesForBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/what-seo-actually-does-for-businesses"),
     title: "What SEO Actually Does for Businesses (2026) | Outcomes & Measurement | BeltStack",
     description:
       "What SEO delivers for SMBs—discovery, credibility, and compounding leads—how it differs from ads, what to measure in Search Console, and when Semrush or Ahrefs add value.",

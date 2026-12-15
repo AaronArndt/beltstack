@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -230,6 +231,7 @@ export default function TheParetoPrincipleInInventoryManagementPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/the-pareto-principle-in-inventory-management"),
     title: "Pareto Principle in Inventory Management | BeltStack Guide",
     description:
       "Apply the Pareto principle to inventory—rank high-impact SKUs, link to 80/20 and ABC analysis, cycle counting, and software that focuses effort on the vital few.",

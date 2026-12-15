@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/most-common-types-of-office-software";
 
@@ -173,6 +174,7 @@ export default function MostCommonTypesOfOfficeSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/most-common-types-of-office-software"),
     title: "The Most Common Types of Office Software | BeltStack Guide",
     description:
       "Common office software for SMBs—email, docs, chat—and when you still need accounting, CRM, and payroll apps on top.",

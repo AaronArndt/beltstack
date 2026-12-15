@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { CRM_GUIDES } from "@/lib/data/crmGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -112,6 +113,7 @@ export default function CrmGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides"),
     title: "CRM Software Guides | BeltStack",
     description:
       "Learn what CRM software is, who uses it, and how to choose the right CRM for your business, sales team, or startup.",

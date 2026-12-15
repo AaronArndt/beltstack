@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHrResources } from "@/components/guides/RelatedHrResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getHrReviewUrl, getHrCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -386,6 +387,7 @@ export default function BamboohrAlternativesGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/hr/guides/bamboohr-alternatives"),
     title: "BambooHR Alternatives | BeltStack Guide",
     description:
       "When BambooHR is the right HRIS, where it falls short, and the best BambooHR alternatives to evaluate.",

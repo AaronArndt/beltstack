@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -139,5 +140,6 @@ export default function HowToChooseCrmSoftwarePage() {
 }
 
 export function generateMetadata() {
-  return { title: "How to Choose CRM Software | BeltStack Guide", description: "Key factors when comparing CRM platforms: ease of use, pipeline fit, team size, pricing, integrations, and how to avoid common mistakes." };
+  return {
+    ...canonicalMetadata("/crm/guides/how-to-choose-crm-software"), title: "How to Choose CRM Software | BeltStack Guide", description: "Key factors when comparing CRM platforms: ease of use, pipeline fit, team size, pricing, integrations, and how to avoid common mistakes." };
 }

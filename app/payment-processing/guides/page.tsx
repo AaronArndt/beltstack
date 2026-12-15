@@ -8,6 +8,7 @@ import {
   getPaymentProcessingCompareUrl,
   getPaymentProcessingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -148,6 +149,7 @@ export default function PaymentProcessingGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payment-processing/guides"),
     title: "Payment Processing Guides | BeltStack",
     description: "Guides on payment processing for contractors, card-present vs online, processing fees, Stripe vs Square fees, and choosing a processor.",
   };

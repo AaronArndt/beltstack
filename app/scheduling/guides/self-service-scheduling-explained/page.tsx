@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -268,6 +269,7 @@ export default function SelfServiceSchedulingExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/self-service-scheduling-explained"),
     title: "Self-Service Scheduling Explained | BeltStack Guide",
     description:
       "Learn how self-service scheduling lets customers and colleagues book their own appointments through links and widgets—and when to pair it with staff-managed dispatch.",

@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -238,6 +239,7 @@ export default function HowBusinessesMeasureSeoRoiPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-businesses-measure-seo-roi"),
     title: "How Businesses Measure SEO ROI (2026) | Attribution & Reporting | BeltStack",
     description:
       "Practical SEO ROI for SMBs—outcome-first measurement, Search Console plus CRM tagging, full cost accounting, monthly cadence, and when BrightLocal, Whitespark, or Semrush support reporting.",

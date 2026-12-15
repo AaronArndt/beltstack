@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingCompareUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/disadvantages-of-quickbooks";
 
@@ -177,6 +178,7 @@ export default function DisadvantagesOfQuickBooksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/disadvantages-of-quickbooks"),
     title: "What Are the Disadvantages of QuickBooks? | BeltStack Guide",
     description:
       "QuickBooks disadvantages—pricing creep, complexity, support, and lock-in—and how to mitigate them or choose Xero, Wave, or FreshBooks instead.",

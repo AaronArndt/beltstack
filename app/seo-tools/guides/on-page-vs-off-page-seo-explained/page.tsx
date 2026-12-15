@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -190,6 +191,7 @@ export default function OnPageVsOffPageSeoExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/on-page-vs-off-page-seo-explained"),
     title: "On-Page vs Off-Page SEO Explained (2026) | BeltStack",
     description:
       "On-page vs off-page SEO for SMBs—service pages, GBP, citations, links, technical fit, prioritization, and tools like Semrush, Ahrefs, and BrightLocal.",

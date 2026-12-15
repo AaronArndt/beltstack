@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedWebsiteBuildersResources } from "@/components/guides/RelatedWebsiteBuildersResources";
 import { getWebsiteBuildersReviewUrl, getWebsiteBuildersCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -100,6 +101,7 @@ export default function WebsiteSpeedCoreWebVitalsGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/website-builders/guides/website-speed-and-core-web-vitals-for-small-business"),
     title: "Website Speed & Core Web Vitals for Small Business | BeltStack",
     description:
       "Learn how LCP, INP, and CLS affect local SEO and conversions for service sites—and how to evaluate speed in website builders before you ship.",

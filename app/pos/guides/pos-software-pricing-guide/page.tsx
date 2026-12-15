@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedPosResources } from "@/components/guides/RelatedPosResources";
 import { POS_GUIDE_SIDEBAR_ITEMS, POS_GUIDE_RELATED_ITEMS } from "@/lib/data/posGuides";
 import { getPosReviewUrl, getPosCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -142,6 +143,7 @@ export default function PosSoftwarePricingGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/pos/guides/pos-software-pricing-guide"),
     title: "POS Software Pricing Guide | BeltStack",
     description: "How POS pricing works: subscription vs transaction fees, hardware costs, and what to budget for retail and restaurant operations.",
   };

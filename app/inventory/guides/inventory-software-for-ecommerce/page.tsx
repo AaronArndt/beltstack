@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -427,6 +428,7 @@ export default function InventorySoftwareForEcommerceGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/inventory-software-for-ecommerce"),
     title: "Inventory Software for Ecommerce | BeltStack Guide",
     description:
       "Learn how ecommerce brands use inventory software to sync stock across channels, reduce overselling, and connect storefronts, warehouses, and accounting.",

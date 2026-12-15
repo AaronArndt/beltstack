@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -195,6 +196,7 @@ export default function WhatShouldBeIncludedOnAnInvoicePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/what-should-be-included-on-an-invoice"),
     title: "What Should Be Included on an Invoice? | BeltStack Guide",
     description:
       "What to include on an invoice: required fields, B2B extras, payment terms, and templates that reduce disputes, speed AP approval, and help you get paid faster.",

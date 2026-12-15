@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -114,6 +115,7 @@ export default function AppointmentSchedulingForServiceBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/appointment-scheduling-for-service-businesses"),
     title: "Appointment Scheduling for Service Businesses | BeltStack Guide",
     description: "How salons, clinics, and service businesses use scheduling software for staff, recurring appointments, payments, and reminders.",
   };

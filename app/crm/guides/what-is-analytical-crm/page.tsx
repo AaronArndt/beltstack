@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -161,6 +162,7 @@ export default function WhatIsAnalyticalCrmPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/what-is-analytical-crm"),
     title: "What Is Analytical CRM? | BeltStack Guide",
     description:
       "What is analytical CRM? Reporting, segmentation, forecasting, BI exports, and how analytical CRM turns operational customer data into decisions in 2026.",

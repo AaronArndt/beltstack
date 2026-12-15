@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/what-is-business-software";
 
@@ -173,6 +174,7 @@ export default function WhatIsBusinessSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/what-is-business-software"),
     title: "What Is Business Software? | BeltStack Guide",
     description:
       "Business software defined for owners: how it differs from office and consumer apps, core SMB categories, and which type to adopt first.",

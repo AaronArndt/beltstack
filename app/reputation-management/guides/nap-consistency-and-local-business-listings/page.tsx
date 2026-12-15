@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -93,6 +94,7 @@ export default function NapConsistencyAndLocalBusinessListingsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/reputation-management/guides/nap-consistency-and-local-business-listings"),
     title: "NAP Consistency & Local Business Listings | BeltStack",
     description:
       "Keep name, address, and phone aligned across directories and GBP—supporting local SEO, reviews, and clean call tracking data.",

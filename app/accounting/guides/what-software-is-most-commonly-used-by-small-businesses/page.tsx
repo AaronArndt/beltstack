@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/what-software-is-most-commonly-used-by-small-businesses";
 
@@ -171,6 +172,7 @@ export default function WhatSoftwareIsMostCommonlyUsedBySmallBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/what-software-is-most-commonly-used-by-small-businesses"),
     title: "What Software Is Most Commonly Used by Small Businesses? | BeltStack Guide",
     description:
       "Most common SMB software by category—QuickBooks, HubSpot, Gusto, Square—and how to choose beyond popularity alone.",

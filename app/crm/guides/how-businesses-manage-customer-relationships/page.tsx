@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -143,6 +144,7 @@ export default function HowBusinessesManageCustomerRelationshipsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-businesses-manage-customer-relationships"),
     title: "How Businesses Manage Customer Relationships | BeltStack Guide",
     description:
       "Learn how businesses manage customer relationships with practices and CRM tools: shared context, follow-up, ownership, and lifecycle touchpoints.",

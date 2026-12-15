@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/what-do-small-businesses-use-quickbooks-for";
 
@@ -182,6 +183,7 @@ export default function WhatDoSmallBusinessesUseQuickBooksForPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/what-do-small-businesses-use-quickbooks-for"),
     title: "What Do Small Businesses Use QuickBooks For? (2026) | BeltStack",
     description:
       "Invoicing, expenses, reconciliation, reporting, and payroll—how small businesses use QuickBooks Online day to day, what to skip at setup, and industry add-ons.",

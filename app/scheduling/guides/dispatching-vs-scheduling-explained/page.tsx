@@ -9,6 +9,7 @@ import {
   getSchedulingCompareUrl,
   getSchedulingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -249,6 +250,7 @@ export default function DispatchingVsSchedulingExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/dispatching-vs-scheduling-explained"),
     title: "Dispatching vs Scheduling Explained | BeltStack Guide",
     description:
       "Practical definitions of scheduling and dispatching for small businesses—what each term means in daily operations and when you need booking tools, dispatch boards, or both.",

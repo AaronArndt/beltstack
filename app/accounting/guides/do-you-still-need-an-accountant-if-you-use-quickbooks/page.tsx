@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/do-you-still-need-an-accountant-if-you-use-quickbooks";
 
@@ -196,6 +197,7 @@ export default function DoYouStillNeedAnAccountantIfYouUseQuickBooksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/do-you-still-need-an-accountant-if-you-use-quickbooks"),
     title: "Do You Still Need an Accountant if You Use QuickBooks? (2026) | BeltStack",
     description:
       "QuickBooks does not replace your CPA. Learn what software handles vs when bookkeepers and accountants still add value, hybrid workflows, and DIY limits for small businesses.",

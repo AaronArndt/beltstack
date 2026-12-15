@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl, getPayrollBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -205,6 +206,7 @@ export default function PayrollSoftwareFor1099ContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/payroll-software-for-1099-contractors"),
     title: "Payroll Software for 1099 Contractors | BeltStack",
     description:
       "Learn how payroll software handles 1099 contractor payments, 1099-NEC forms, and compliance—and how to choose a platform for both contractors and employees.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -159,6 +160,7 @@ export default function EmergencyAndSameDayAppointmentSchedulingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/emergency-and-same-day-appointment-scheduling"),
     title: "Emergency & Same-Day Service Scheduling | BeltStack Guide",
     description:
       "How to schedule emergency and same-day service appointments: triage, on-call capacity, realistic windows, and how FSM and booking tools work together.",

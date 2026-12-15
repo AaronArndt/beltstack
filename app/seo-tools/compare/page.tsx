@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/seoToolsComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getSeoToolsComparisonSlugs, getSeoToolsComparisonBySlug);
 
@@ -187,6 +188,7 @@ export default function SeoToolsCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/seo-tools/compare"),
   title: "SEO Tool Comparisons (2026)",
   description: "Compare Semrush, Ahrefs, BrightLocal, Whitespark, SE Ranking, Moz Pro, and more for local service businesses.",
 };

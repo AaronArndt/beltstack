@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskResources";
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -101,6 +102,7 @@ export default function HelpdeskVsLiveChatPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/helpdesk/guides/helpdesk-software-vs-live-chat"),
     title: "Helpdesk Software vs Live Chat | BeltStack Guide",
     description: "When you need ticketing and workflows versus real-time messaging. How helpdesk and live chat differ, and when you need one, the other, or both.",
   };

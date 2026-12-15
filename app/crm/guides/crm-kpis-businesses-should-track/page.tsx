@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -169,6 +170,7 @@ export default function CrmKpisBusinessesShouldTrackPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/crm-kpis-businesses-should-track"),
     title: "CRM KPIs Businesses Should Track | BeltStack Guide",
     description:
       "CRM KPIs businesses should track in 2026: pipeline value, win rate, activity, forecast accuracy, lead conversion, and how to define metrics leaders trust.",

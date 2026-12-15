@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { BestForHubTemplate } from "@/components/best/BestForHubTemplate";
 import { getEmailMarketingBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
+
+export const metadata = canonicalMetadata("/email-marketing/best-for");
 
 const LINKS = [
   {

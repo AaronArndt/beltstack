@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingBestForUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/can-i-use-quickbooks-without-an-llc";
 
@@ -169,6 +170,7 @@ export default function CanIUseQuickBooksWithoutAnLLCPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/can-i-use-quickbooks-without-an-llc"),
     title: "Can I Use QuickBooks Without an LLC? | BeltStack Guide",
     description:
       "Yes—sole proprietors and freelancers can use QuickBooks without an LLC. Setup tips, bank separation, and when to form an entity later.",

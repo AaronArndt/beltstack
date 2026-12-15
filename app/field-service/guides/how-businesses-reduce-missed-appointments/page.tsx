@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -400,6 +401,7 @@ export default function HowBusinessesReduceMissedAppointmentsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-businesses-reduce-missed-appointments"),
     title: "How Businesses Reduce Missed Appointments | BeltStack Guide",
     description:
       "Learn how businesses reduce missed appointments with scheduling capacity, reminders, dispatch discipline, and show-rate reporting.",

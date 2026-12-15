@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -164,6 +165,7 @@ export default function MobileCrmSoftwareExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/mobile-crm-software-explained"),
     title: "Mobile CRM Software Explained | BeltStack Guide",
     description:
       "Mobile CRM software explained: key app features, offline use, adoption tips, and when field sales, contractors, and remote teams need mobile pipeline access.",

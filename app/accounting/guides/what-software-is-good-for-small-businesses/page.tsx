@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingBestForUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/what-software-is-good-for-small-businesses";
 
@@ -165,6 +166,7 @@ export default function WhatSoftwareIsGoodForSmallBusinessesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/what-software-is-good-for-small-businesses"),
     title: "What Software Is Good for Small Businesses? | BeltStack Guide",
     description:
       "How to find good SMB software by fit, cost, and integrations—not hype—with BeltStack evaluation criteria and category picks.",

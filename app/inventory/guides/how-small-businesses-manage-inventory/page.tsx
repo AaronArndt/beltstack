@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -231,6 +232,7 @@ export default function HowSmallBusinessesManageInventoryPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/how-small-businesses-manage-inventory"),
     title: "How Small Businesses Manage Inventory | BeltStack Guide",
     description:
       "How small businesses manage inventory—from spreadsheets to software—with practical tracking habits, upgrade signals, and links to SMB platform picks.",

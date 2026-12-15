@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -224,6 +225,7 @@ export default function TheBestWaysToManageInventoryPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/the-best-ways-to-manage-inventory"),
     title: "Best Ways to Manage Inventory | BeltStack Guide",
     description:
       "Learn the best ways to manage inventory: cycle counting, reorder points, ABC prioritization, FIFO/FEFO, and software habits that improve accuracy and fill rates.",

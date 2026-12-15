@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -133,6 +134,7 @@ export default function HowCrmReportingAndAnalyticsWorkPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-crm-reporting-and-analytics-work"),
     title: "How CRM Reporting & Analytics Work | BeltStack Guide",
     description:
       "Learn how CRM reporting and analytics work: pipeline dashboards, forecasting, activity metrics, and keeping data accurate for trustworthy reports.",

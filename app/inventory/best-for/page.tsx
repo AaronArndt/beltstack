@@ -1,5 +1,6 @@
 import { BestForHubTemplate } from "@/components/best/BestForHubTemplate";
 import { getInventoryBestForUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const SCENARIOS = [
   {
@@ -202,6 +203,7 @@ export default function InventoryBestForIndexPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/best-for"),
     title: "Best Inventory Software by Use Case | BeltStack",
     description:
       "Browse inventory management picks by use case and trade: small business, ecommerce, retail, manufacturing, warehouses, HVAC, construction, property management, and more.",

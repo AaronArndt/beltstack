@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -359,6 +360,7 @@ export default function HowBusinessesHandleRecurringServiceAppointmentsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-businesses-handle-recurring-service-appointments"),
     title: "How Businesses Handle Recurring Service Appointments | BeltStack Guide",
     description:
       "Learn how businesses handle recurring service appointments: maintenance plans, seasonal routes, auto-generated work orders, reminders, and FSM evaluation tips.",

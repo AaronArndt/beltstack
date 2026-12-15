@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -122,5 +123,6 @@ export default function CrmForSalesTeamsPage() {
 }
 
 export function generateMetadata() {
-  return { title: "CRM for Sales Teams | BeltStack Guide", description: "What sales teams need from CRM: pipeline visibility, automation, rep workflows, lead handoffs, and forecast visibility—with picks like Pipedrive, HubSpot, and Close." };
+  return {
+    ...canonicalMetadata("/crm/guides/crm-for-sales-teams"), title: "CRM for Sales Teams | BeltStack Guide", description: "What sales teams need from CRM: pipeline visibility, automation, rep workflows, lead handoffs, and forecast visibility—with picks like Pipedrive, HubSpot, and Close." };
 }

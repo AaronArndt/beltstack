@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 const href = "/seo-tools/guides/local-keyword-research-without-enterprise-tools";
@@ -93,6 +94,7 @@ export default function LocalKeywordResearchWithoutEnterpriseToolsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/local-keyword-research-without-enterprise-tools"),
     title: "Local Keyword Research Without Enterprise SEO Tools | BeltStack",
     description:
       "Mine Search Console and Maps intent for local services—when free data is enough and when BrightLocal, Semrush, or Ahrefs earns its seat cost.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -191,6 +192,7 @@ export default function InvoiceMatchingExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/invoice-matching-explained"),
     title: "Invoice Matching Explained: 2-Way vs 3-Way AP Controls | BeltStack",
     description:
       "Invoice matching compares vendor bills to POs, contracts, and receipts before payment. Learn 2-way vs 3-way matching, exception handling, and how matching reduces overpayments and fraud.",

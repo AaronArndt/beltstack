@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -240,6 +241,7 @@ export default function HowLongSeoTakesToWorkPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/how-long-seo-takes-to-work"),
     title: "How Long SEO Takes to Work (2026) | Realistic Timelines | BeltStack",
     description:
       "How long SEO takes for small businesses: indexing vs rankings, local vs national timelines, what speeds results, and how to report progress without false promises.",

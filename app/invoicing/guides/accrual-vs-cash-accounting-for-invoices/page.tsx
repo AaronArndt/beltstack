@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl, getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -182,6 +183,7 @@ export default function AccrualVsCashAccountingForInvoicesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/accrual-vs-cash-accounting-for-invoices"),
     title: "Accrual vs Cash Accounting for Invoices | BeltStack",
     description:
       "Accrual recognizes revenue at invoice send; cash basis at payment receipt. Compare A/R, tax timing, profit vs cash, and when to switch accounting methods.",

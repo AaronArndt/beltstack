@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/can-a-beginner-use-quickbooks";
 
@@ -192,6 +193,7 @@ export default function CanABeginnerUseQuickBooksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/can-a-beginner-use-quickbooks"),
     title: "Can a Beginner Use QuickBooks? (2026 Guide) | BeltStack",
     description:
       "Yes—beginners can use QuickBooks with the right setup and monthly habits. First steps, common mistakes, a 30-day plan, and when simpler tools fit better.",

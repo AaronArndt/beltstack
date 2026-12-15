@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -245,6 +246,7 @@ export default function WhatIsSapInventoryManagementPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/what-is-sap-inventory-management"),
     title: "What Is SAP Inventory Management? | BeltStack Guide",
     description:
       "Learn what SAP inventory management means—MM, EWM, valuations, and ERP integration—and when SAP fits versus standalone inventory software.",

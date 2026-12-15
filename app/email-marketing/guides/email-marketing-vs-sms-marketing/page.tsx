@@ -10,6 +10,7 @@ import {
   getEmailMarketingCompareUrl,
   getEmailMarketingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/email-marketing/guides/email-marketing-vs-sms-marketing";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -158,6 +159,7 @@ export default function EmailMarketingVsSmsMarketingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/email-marketing/guides/email-marketing-vs-sms-marketing"),
     title: "Email Marketing vs SMS Marketing | BeltStack",
     description: "When home service businesses should use email vs SMS, how to combine both compliantly, and vendor considerations.",
   };

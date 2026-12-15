@@ -6,6 +6,7 @@ import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSi
 import { RelatedHelpdeskResources } from "@/components/guides/RelatedHelpdeskResources";
 import { getHelpdeskReviewUrl, getHelpdeskCompareUrl } from "@/lib/routes";
 import { HELPDESK_LOGOS } from "@/lib/data/helpdeskHubData";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -138,6 +139,7 @@ export default function BestHelpdeskForSmallBusinessPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/helpdesk/guides/best-helpdesk-software-for-small-business"),
     title: "Best Helpdesk Software for Small Business | BeltStack Guide",
     description: "Why small businesses move beyond email to helpdesk software. Top picks for ease of use, pricing, and team collaboration: Freshdesk, Help Scout, Zoho Desk.",
   };

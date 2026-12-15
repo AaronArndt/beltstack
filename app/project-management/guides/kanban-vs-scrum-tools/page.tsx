@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedProjectManagementResources } from "@/components/guides/RelatedProjectManagementResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getProjectManagementReviewUrl, getProjectManagementCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -152,6 +153,7 @@ export default function KanbanVsScrumToolsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/project-management/guides/kanban-vs-scrum-tools"),
     title: "Kanban vs Scrum Tools | BeltStack Guide",
     description: "When to use Kanban-style boards vs Scrum-style sprints, and which project management tools support each approach.",
   };

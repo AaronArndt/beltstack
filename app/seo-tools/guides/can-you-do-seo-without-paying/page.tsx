@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -234,6 +235,7 @@ export default function CanYouDoSeoWithoutPayingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/can-you-do-seo-without-paying"),
     title: "Can You Do SEO Without Paying? (2026) | Free Stack Playbook | BeltStack",
     description:
       "How to run SEO with zero software subscriptions—Search Console, GBP, on-page work, and reviews—and when free stops scaling vs Semrush or Ahrefs.",

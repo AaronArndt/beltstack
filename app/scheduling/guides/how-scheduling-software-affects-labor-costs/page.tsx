@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -172,6 +173,7 @@ export default function HowSchedulingSoftwareAffectsLaborCostsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-scheduling-software-affects-labor-costs"),
     title: "How Scheduling Software Affects Labor Costs | BeltStack Guide",
     description:
       "Learn how scheduling software impacts labor costs through staffing decisions, overtime control, and integrated payroll and time tracking analysis.",

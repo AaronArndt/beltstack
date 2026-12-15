@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -277,6 +278,7 @@ export default function EnterpriseVsSmbFieldServiceSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/enterprise-vs-smb-field-service-software"),
     title: "Enterprise vs SMB Field Service Software | BeltStack Guide",
     description:
       "Compare enterprise and SMB field service software: pricing models, implementation timelines, feature depth, adoption patterns, and how to match FSM tier to company size.",

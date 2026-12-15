@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -183,6 +184,7 @@ export default function BestFreeInvoicingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/best-free-invoicing-software"),
     title: "Best Free Invoicing Software (2026) | BeltStack Guide",
     description:
       "Compare the best free invoicing software in 2026: Wave, Zoho Invoice, and Invoice Ninja. Plan limits, payment fees, security basics, and when to upgrade to paid tools.",

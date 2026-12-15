@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedHrResources } from "@/components/guides/RelatedHrResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getHrReviewUrl, getHrCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -447,6 +448,7 @@ export default function BestHrSoftwareForSmallBusinessGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/hr/guides/best-hr-software-for-small-business"),
     title: "Best HR Software for Small Business | BeltStack Guide",
     description:
       "How small businesses choose HR software for payroll, benefits, onboarding, and compliance, with practical recommendations and comparison guidance.",

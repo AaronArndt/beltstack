@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedCallTrackingResources } from "@/components/guides/RelatedCallTrackingResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -93,6 +94,7 @@ export default function DynamicNumberInsertionExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/call-tracking/guides/dynamic-number-insertion-explained"),
     title: "Dynamic Number Insertion (DNI) Explained | BeltStack",
     description:
       "Learn how DNI swaps numbers on your site by marketing source, SEO/NAP considerations, and pre-launch QA for local advertisers.",

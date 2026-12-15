@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -295,6 +296,7 @@ export default function SapVsOracleWmsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/sap-vs-oracle-wms"),
     title: "SAP vs Oracle WMS | BeltStack Guide",
     description:
       "SAP EWM vs Oracle WMS Cloud compared: ERP integration, deployment, enterprise fit, and connecting warehouse accuracy to field service parts operations.",

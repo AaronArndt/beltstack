@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -272,6 +273,7 @@ export default function SeoSoftwareVsManualSeoPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/seo-software-vs-manual-seo"),
     title: "SEO Software vs Manual SEO (2026) | Free Tools vs Paid Suites | BeltStack",
     description:
       "Compare SEO software vs manual SEO: what free Google tools cover, when paid suites save time, upgrade paths, and tasks that stay manual either way.",

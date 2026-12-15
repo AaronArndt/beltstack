@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedTimeTrackingResources } from "@/components/guides/RelatedTimeTrackingResources";
 import { getTimeTrackingBestForUrl, getTimeTrackingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -156,6 +157,7 @@ export default function JobCostingTimeTrackingForContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/time-tracking/guides/job-costing-time-tracking-for-contractors"),
     title: "Job Costing & Time Tracking for Contractors | BeltStack Guide",
     description:
       "Use time tracking for contractor job costing: labor burden, job codes, WIP, and how hours flow to accounting and FSM without drowning crews in admin.",

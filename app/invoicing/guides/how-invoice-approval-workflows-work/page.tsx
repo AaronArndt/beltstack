@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -187,6 +188,7 @@ export default function HowInvoiceApprovalWorkflowsWorkPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-invoice-approval-workflows-work"),
     title: "How Invoice Approval Workflows Work | BeltStack Guide",
     description:
       "How invoice approval workflows work: routing rules, review checkpoints, audit trails, and best practices that prevent billing errors as your team scales.",

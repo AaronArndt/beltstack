@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -187,6 +188,7 @@ export default function HowToCreateProfessionalInvoicesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-to-create-professional-invoices"),
     title: "How to Create Professional Invoices | BeltStack Guide",
     description:
       "Create professional invoices with branded layout, clear line items, complete fields, payment terms, and a pre-send checklist—so approvals move faster and customers pay on time.",

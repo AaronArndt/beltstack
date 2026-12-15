@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingBestForUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/what-tool-do-most-small-businesses-use-to-manage-cash-flow";
 
@@ -170,6 +171,7 @@ export default function WhatToolDoMostSmallBusinessesUseToManageCashFlowPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/what-tool-do-most-small-businesses-use-to-manage-cash-flow"),
     title: "What Tool Do Most Small Businesses Use to Manage Cash Flow? | BeltStack Guide",
     description:
       "Most SMBs manage cash flow with accounting software and bank feeds—QuickBooks, Xero, or Wave—not standalone apps. See the typical stack, review habits, and when to forecast.",

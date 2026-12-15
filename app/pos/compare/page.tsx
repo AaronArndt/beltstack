@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/posComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getPosComparisonSlugs, getPosComparison);
 
@@ -304,6 +305,7 @@ export default function PosCompareHubPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/pos/compare"),
     title: "POS Software Comparisons | BeltStack",
     description:
       "Compare POS systems: Square vs Lightspeed, Shopify POS vs Clover, Toast vs TouchBistro, Clover vs Toast, Lightspeed vs Clover, Toast vs Shopify POS, Square vs Shopify POS, and more.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingCompareUrl, getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -261,6 +262,7 @@ export default function SpreadsheetVsSchedulingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/spreadsheet-vs-scheduling-software"),
     title: "Spreadsheet vs Scheduling Software | BeltStack Guide",
     description:
       "Compare spreadsheets and scheduling software for small businesses: strengths, gaps, ROI, and when to migrate before double booking and no-shows pile up.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -249,6 +250,7 @@ export default function MultiLocationSchedulingExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/multi-location-scheduling-explained"),
     title: "Multi-Location Scheduling Explained | BeltStack Guide",
     description:
       "Multi-location scheduling explained: branch hours, time zones, floating staff, location pickers, and how to evaluate scheduling software for franchises and regional chains.",

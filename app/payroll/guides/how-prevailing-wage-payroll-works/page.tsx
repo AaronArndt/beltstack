@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getPayrollReviewUrl, getPayrollCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -200,6 +201,7 @@ export default function HowPrevailingWagePayrollWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides/how-prevailing-wage-payroll-works"),
     title: "How Prevailing Wage Payroll Works | BeltStack",
     description:
       "Learn how prevailing wage payroll works, including classifications, fringe treatment, and compliance controls for covered construction projects.",

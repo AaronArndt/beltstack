@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -229,6 +230,7 @@ export default function WhatIsAWarehouseManagementSystemWmsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/what-is-a-warehouse-management-system-wms"),
     title: "What Is a Warehouse Management System (WMS)? | BeltStack Guide",
     description:
       "Learn what a warehouse management system (WMS) is, how it differs from inventory software, core capabilities, and when growing operations should adopt WMS.",

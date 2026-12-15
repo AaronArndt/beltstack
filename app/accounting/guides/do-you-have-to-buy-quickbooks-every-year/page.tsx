@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/do-you-have-to-buy-quickbooks-every-year";
 
@@ -178,6 +179,7 @@ export default function DoYouHaveToBuyQuickBooksEveryYearPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/do-you-have-to-buy-quickbooks-every-year"),
     title: "Do You Have to Buy QuickBooks Every Year? (2026) | BeltStack",
     description:
       "QuickBooks Online is a subscription, not a one-time purchase. Monthly vs annual billing, Desktop differences, cancellation exports, and how to budget renewals.",

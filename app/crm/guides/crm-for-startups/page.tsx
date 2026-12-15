@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl, getCrmCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -122,5 +123,6 @@ export default function CrmForStartupsPage() {
 }
 
 export function generateMetadata() {
-  return { title: "CRM for Startups | BeltStack Guide", description: "How startups choose and use CRM software to scale sales and marketing, from founder-led to team handoff, without enterprise complexity or cost." };
+  return {
+    ...canonicalMetadata("/crm/guides/crm-for-startups"), title: "CRM for Startups | BeltStack Guide", description: "How startups choose and use CRM software to scale sales and marketing, from founder-led to team handoff, without enterprise complexity or cost." };
 }

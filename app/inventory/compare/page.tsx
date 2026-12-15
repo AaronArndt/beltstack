@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/inventoryComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getInventoryComparisonSlugs, getInventoryComparison);
 
@@ -286,6 +287,7 @@ export default function InventoryCompareHubPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/compare"),
     title: "Inventory Software Comparisons | BeltStack",
     description:
       "Compare inventory management tools side-by-side. See matchups like Zoho Inventory vs Cin7, Cin7 vs Katana, inFlow vs Zoho Inventory, Sortly vs inFlow, and Fishbowl vs Katana.",

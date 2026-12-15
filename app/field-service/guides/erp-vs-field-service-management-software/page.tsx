@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -282,6 +283,7 @@ export default function ErpVsFieldServiceManagementSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/erp-vs-field-service-management-software"),
     title: "ERP vs Field Service Management Software | BeltStack Guide",
     description:
       "ERP vs FSM for service businesses: financial control vs dispatch and mobile execution, integration patterns, and when to use both systems.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -190,6 +191,7 @@ export default function AccountsReceivableVsInvoicingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/accounts-receivable-vs-invoicing"),
     title: "Accounts Receivable vs Invoicing: Key Differences | BeltStack",
     description:
       "Invoicing is how you bill customers; accounts receivable is what they still owe on the books. Learn how A/R and invoicing work together, aging reports, and collections handoffs.",

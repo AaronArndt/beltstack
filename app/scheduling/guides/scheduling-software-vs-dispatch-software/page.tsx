@@ -10,6 +10,7 @@ import {
   getSchedulingCompareUrl,
   getSchedulingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -253,6 +254,7 @@ export default function SchedulingSoftwareVsDispatchSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/scheduling-software-vs-dispatch-software"),
     title: "Scheduling Software vs Dispatch Software | BeltStack Guide",
     description:
       "Learn the difference between customer booking/scheduling tools and dispatch software for assigning field crews, jobs, and routes—and when to use each or both.",

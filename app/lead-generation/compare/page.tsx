@@ -6,6 +6,7 @@ import {
 } from "@/lib/data/leadGenerationComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getLeadGenerationComparisonSlugs, getLeadGenerationComparisonBySlug);
 
@@ -176,6 +177,7 @@ export default function LeadGenerationCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/lead-generation/compare"),
   title: "Lead Generation Platform Comparisons (2026)",
   description: "Compare Thumbtack, Angi, HomeAdvisor, Google Local Services Ads, Yelp Ads, and more for local service businesses.",
 };

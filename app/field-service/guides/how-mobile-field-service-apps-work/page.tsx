@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedFieldServiceResources } from "@/components/guides/RelatedFieldServiceResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getFieldServiceReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -297,6 +298,7 @@ export default function HowMobileFieldServiceAppsWorkPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/field-service/guides/how-mobile-field-service-apps-work"),
     title: "How Mobile Field Service Apps Work | BeltStack Guide",
     description:
       "Learn how mobile field service apps sync job packets, handle offline work, capture field data, and connect technician updates to dispatch and invoicing.",

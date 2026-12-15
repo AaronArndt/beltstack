@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -139,6 +140,7 @@ export default function HowCrmSoftwareImprovesSalesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-crm-software-improves-sales"),
     title: "How CRM Software Improves Sales | BeltStack Guide",
     description:
       "Learn how CRM software improves sales: follow-up, pipeline visibility, coaching, automation, and forecasting—with realistic adoption expectations.",

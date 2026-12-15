@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 const href = "/seo-tools/guides/technical-seo-audit-basics-for-small-business";
@@ -99,6 +100,7 @@ export default function TechnicalSeoAuditBasicsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/technical-seo-audit-basics-for-small-business"),
     title: "Technical SEO Audit Basics for Small Business | BeltStack",
     description:
       "Learn crawl, index, and site health basics for SMB sites—Search Console first, when to add Semrush or Ahrefs, and how to prioritize fixes.",

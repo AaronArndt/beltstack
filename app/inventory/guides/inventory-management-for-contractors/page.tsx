@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -250,6 +251,7 @@ export default function InventoryManagementForContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/inventory-management-for-contractors"),
     title: "Inventory Management for Contractors | BeltStack Guide",
     description:
       "How contractors manage parts and materials—shop and van stock, job consumption, purchasing, and choosing between inventory apps and field service software.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -175,6 +176,7 @@ export default function WhatIsWorkforceSchedulingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/what-is-workforce-scheduling"),
     title: "What Is Workforce Scheduling? | BeltStack Guide",
     description:
       "Learn what workforce scheduling is, how it differs from appointment scheduling, and which software capabilities matter for shift-based teams.",

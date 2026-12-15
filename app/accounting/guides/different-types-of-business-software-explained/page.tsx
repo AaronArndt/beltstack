@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/different-types-of-business-software-explained";
 
@@ -174,6 +175,7 @@ export default function DifferentTypesOfBusinessSoftwareExplainedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/different-types-of-business-software-explained"),
     title: "Different Types of Business Software Explained | BeltStack Guide",
     description:
       "Map accounting, CRM, payroll, invoicing, and ops categories—and how they connect—before you build a small business software stack.",

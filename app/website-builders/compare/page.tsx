@@ -6,6 +6,7 @@ import {
   getWebsiteBuildersComparisonSlugs,
 } from "@/lib/data/websiteBuildersComparisons";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getWebsiteBuildersComparisonSlugs, getWebsiteBuildersComparisonBySlug);
 
@@ -150,6 +151,7 @@ export default function WebsiteBuildersCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/website-builders/compare"),
   title: "Compare Website Builders (2026) | BeltStack",
   description:
     "Side-by-side website builder comparisons for service businesses, including Wix, Squarespace, Shopify, Webflow, Duda, GoDaddy, and Hostinger.",

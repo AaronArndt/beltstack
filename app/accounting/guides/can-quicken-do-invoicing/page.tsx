@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/can-quicken-do-invoicing";
 
@@ -161,6 +162,7 @@ export default function CanQuickenDoInvoicingPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/can-quicken-do-invoicing"),
     title: "Can Quicken Do Invoicing? | BeltStack Guide",
     description:
       "Can Quicken do invoicing? No for most businesses—learn missing AR features, best alternatives (FreshBooks, Wave, QuickBooks), and dual-tool workflows in 2026.",

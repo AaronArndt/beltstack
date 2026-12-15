@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -255,6 +256,7 @@ export default function SeoVsGoogleWhatsTheDifferencePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/seo-vs-google-whats-the-difference"),
     title: "SEO vs Google: What's the Difference? (2026) | Organic, Ads & Tools | BeltStack",
     description:
       "Clarify SEO vs Google Search, Business Profile, Ads, and third-party tools—what Google provides free, what SEO work you still own, and when Semrush or BrightLocal add value.",

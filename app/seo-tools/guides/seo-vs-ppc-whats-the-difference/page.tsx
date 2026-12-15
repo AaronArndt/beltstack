@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -199,6 +200,7 @@ export default function SeoVsPpcWhatsTheDifferencePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/seo-vs-ppc-whats-the-difference"),
     title: "SEO vs PPC: What's the Difference? (2026) | BeltStack",
     description:
       "SEO vs PPC for SMBs—cost, speed, control, local Maps vs ads, where SEO software fits, blend strategy, and CRM measurement.",

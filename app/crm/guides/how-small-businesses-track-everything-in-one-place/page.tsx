@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedCrmResources } from "@/components/guides/RelatedCrmResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getCrmReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/crm/guides/how-small-businesses-track-everything-in-one-place";
 
@@ -187,6 +188,7 @@ export default function HowSmallBusinessesTrackEverythingInOnePlacePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/crm/guides/how-small-businesses-track-everything-in-one-place"),
     title: "How Small Businesses Track Everything in One Place | BeltStack Guide",
     description:
       "How SMBs track customers, money, and ops in one view—CRM as hub, accounting as financial truth, and integrations that connect them.",

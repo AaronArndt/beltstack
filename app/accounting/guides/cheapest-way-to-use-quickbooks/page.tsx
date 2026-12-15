@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingCompareUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/cheapest-way-to-use-quickbooks";
 
@@ -164,6 +165,7 @@ export default function CheapestWayToUseQuickBooksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/cheapest-way-to-use-quickbooks"),
     title: "What Is the Cheapest Way to Use QuickBooks? | BeltStack Guide",
     description:
       "Lower QuickBooks spend: right-size your plan, use accountant wholesale pricing, skip unused add-ons, and know when Wave beats discounted QBO.",

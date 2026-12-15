@@ -5,6 +5,7 @@ import {
   getAccountingBestForHubGeneralLinks,
   getAccountingBestForHubTradeLinks,
 } from "@/lib/data/accountingBestForHub";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 export default function AccountingBestForPage() {
   return (
@@ -35,6 +36,7 @@ export default function AccountingBestForPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/best-for"),
     title: "Best Accounting Software by Use Case | BeltStack",
     description:
       "Browse accounting software by use case and trade: freelancers, contractors, small business, ecommerce, agencies, HVAC, plumbing, construction, property management, appliance repair, auto shops, cleaning franchises, home inspectors, and more.",

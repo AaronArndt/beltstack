@@ -10,6 +10,7 @@ import {
   getEmailMarketingCompareUrl,
   getEmailMarketingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/email-marketing/guides/how-to-build-an-email-list";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -166,6 +167,7 @@ export default function HowToBuildAnEmailListPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/email-marketing/guides/how-to-build-an-email-list"),
     title: "How to Build an Email List | BeltStack",
     description: "Ethical list growth for service businesses: offers, forms, CRM tagging, and consent workflows that protect deliverability.",
   };

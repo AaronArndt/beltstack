@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/what-programs-small-businesses-actually-need";
 
@@ -183,6 +184,7 @@ export default function WhatProgramsSmallBusinessesActuallyNeedPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/what-programs-small-businesses-actually-need"),
     title: "What Programs Small Businesses Actually Need | BeltStack Guide",
     description:
       "Practical SMB software stack: what to buy first, clear triggers for CRM and payroll, and how to avoid subscription bloat.",

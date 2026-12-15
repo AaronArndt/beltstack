@@ -10,6 +10,7 @@ import {
   getEmailMarketingCompareUrl,
   getEmailMarketingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/email-marketing/guides/how-to-use-email-marketing-for-contractors";
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
@@ -162,6 +163,7 @@ export default function HowToUseEmailMarketingForContractorsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/email-marketing/guides/how-to-use-email-marketing-for-contractors"),
     title: "How to Use Email Marketing for Contractors | BeltStack",
     description: "Contractor email marketing playbooks: job-milestone automations, segmentation, seasonal campaigns, and CRM alignment.",
   };

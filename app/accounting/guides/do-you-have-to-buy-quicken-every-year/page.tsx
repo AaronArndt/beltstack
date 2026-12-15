@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/do-you-have-to-buy-quicken-every-year";
 
@@ -156,6 +157,7 @@ export default function DoYouHaveToBuyQuickenEveryYearPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/do-you-have-to-buy-quicken-every-year"),
     title: "Do You Have to Buy Quicken Every Year? | BeltStack Guide",
     description:
       "Do you have to buy Quicken every year? Yes—subscriptions for Simplifi and Desktop, annual vs monthly billing, budgeting tips, and what happens if you stop renewing.",

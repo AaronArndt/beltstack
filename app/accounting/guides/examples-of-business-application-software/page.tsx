@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/examples-of-business-application-software";
 
@@ -172,6 +173,7 @@ export default function ExamplesOfBusinessApplicationSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/examples-of-business-application-software"),
     title: "Examples of Business Application Software | BeltStack Guide",
     description:
       "Real examples of business application software—QuickBooks, HubSpot, Gusto, FreshBooks—and how to compare apps in the same category.",

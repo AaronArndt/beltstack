@@ -1,10 +1,14 @@
 import { BestForPageWithStructuredData } from "@/components/best/BestForPageWithStructuredData";
 import { HELPDESK_TRADE_BEST_FOR_BY_SLUG, HELPDESK_TRADE_METADATA_BY_SLUG } from "@/lib/data/helpdeskBestFor";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 export default function BestHelpdeskForExcavationPage() {
   return <BestForPageWithStructuredData {...HELPDESK_TRADE_BEST_FOR_BY_SLUG.excavation} />;
 }
 
 export function generateMetadata() {
-  return HELPDESK_TRADE_METADATA_BY_SLUG.excavation;
+  return {
+    ...HELPDESK_TRADE_METADATA_BY_SLUG.excavation,
+    ...canonicalMetadata("/helpdesk/best-for/excavation"),
+  };
 }

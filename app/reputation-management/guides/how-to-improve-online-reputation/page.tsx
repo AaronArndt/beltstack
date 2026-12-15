@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { getReputationManagementReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/reputation-management/guides/how-to-improve-online-reputation";
 const PODIUM_LOGO = "/Logos/podium.jpeg";
@@ -61,4 +62,5 @@ export default function Page() {
   );
 }
 
-export function generateMetadata() { return { title: "How to Improve Online Reputation | BeltStack", description: "A practical system to improve ratings, responses, and trust-led conversion for local teams." }; }
+export function generateMetadata() { return {
+    ...canonicalMetadata("/reputation-management/guides/how-to-improve-online-reputation"), title: "How to Improve Online Reputation | BeltStack", description: "A practical system to improve ratings, responses, and trust-led conversion for local teams." }; }

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedReputationManagementResources } from "@/components/guides/RelatedReputationManagementResources";
 import { getReputationManagementReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/reputation-management/guides/how-to-respond-to-negative-reviews";
 const PODIUM_LOGO = "/Logos/podium.jpeg";
@@ -64,4 +65,5 @@ export default function Page() {
   );
 }
 
-export function generateMetadata() { return { title: "How to Respond to Negative Reviews | BeltStack", description: "Response frameworks for handling negative reviews in local service businesses." }; }
+export function generateMetadata() { return {
+    ...canonicalMetadata("/reputation-management/guides/how-to-respond-to-negative-reviews"), title: "How to Respond to Negative Reviews | BeltStack", description: "Response frameworks for handling negative reviews in local service businesses." }; }

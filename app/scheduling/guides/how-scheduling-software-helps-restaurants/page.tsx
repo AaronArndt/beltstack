@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSchedulingResources } from "@/components/guides/RelatedSchedulingResources";
 import { getSchedulingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -231,6 +232,7 @@ export default function HowSchedulingSoftwareHelpsRestaurantsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/scheduling/guides/how-scheduling-software-helps-restaurants"),
     title: "How Scheduling Software Helps Restaurants | BeltStack Guide",
     description:
       "How restaurants use scheduling software for guest reservations, table booking, and reminders—and how that differs from employee shift scheduling for staff.",

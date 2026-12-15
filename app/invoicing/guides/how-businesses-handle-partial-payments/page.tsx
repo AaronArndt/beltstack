@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -186,6 +187,7 @@ export default function HowBusinessesHandlePartialPaymentsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-businesses-handle-partial-payments"),
     title: "How Businesses Handle Partial Invoice Payments | BeltStack",
     description:
       "Partial payments need clear workflows: apply to invoice, update status, receipt with balance due, and reconcile to bank. Learn milestone billing, controls, and month-end accuracy.",

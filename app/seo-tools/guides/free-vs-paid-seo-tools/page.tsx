@@ -5,6 +5,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { RelatedSeoToolsResources } from "@/components/guides/RelatedSeoToolsResources";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const link = "font-semibold text-indigo hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo rounded";
 
@@ -250,6 +251,7 @@ export default function FreeVsPaidSeoToolsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/seo-tools/guides/free-vs-paid-seo-tools"),
     title: "Free vs Paid SEO Tools (2026) | Search Console vs Suites | BeltStack",
     description:
       "Compare free Google SEO tools with paid Semrush, Ahrefs, and mid-market options—what each layer covers, when to upgrade, and how to avoid duplicate subscriptions.",

@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match payroll guide pages) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -272,6 +273,7 @@ export default function InvoicingVsAccountingSoftwareGuidePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/invoicing-software-vs-accounting-software"),
     title: "Invoicing Software vs Accounting Software | BeltStack Guide",
     description:
       "See how invoicing tools differ from full accounting platforms, when invoicing-only is enough, and when your business needs full accounting software.",

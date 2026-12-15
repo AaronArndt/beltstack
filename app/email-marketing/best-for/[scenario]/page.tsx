@@ -5,6 +5,7 @@ import {
   getEmailMarketingBestForPageProps,
   getEmailMarketingBestForSlugs,
 } from "@/lib/data/emailMarketingBestForPages";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 type Props = { params: Promise<{ scenario: string }> };
 
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: Props) {
   const meta = EMAIL_MARKETING_BEST_FOR_METADATA_BY_SLUG[scenario];
   if (!props) return { title: "Best Email Marketing" };
   return {
+    ...canonicalMetadata(`/email-marketing/best-for/${scenario}`),
     title: meta?.title ?? `${props.title} | BeltStack`,
     description: meta?.description ?? props.subtitle,
     keywords: meta?.keywords,

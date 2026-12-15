@@ -10,6 +10,7 @@ import {
   getPaymentProcessingCompareUrl,
   getPaymentProcessingReviewUrl,
 } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const href = "/payment-processing/guides/how-payment-processing-works";
 
@@ -251,6 +252,7 @@ export default function HowPaymentProcessingWorksPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payment-processing/guides/how-payment-processing-works"),
     title: "How Payment Processing Works | BeltStack",
     description:
       "Authorization, settlement, payouts, chargebacks, and how payment processing fits invoicing and field service workflows.",

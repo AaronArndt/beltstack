@@ -6,6 +6,7 @@ import { GuideSidebar } from "@/components/guides/GuideSidebar";
 import { RelatedInventoryResources } from "@/components/guides/RelatedInventoryResources";
 import { INVENTORY_GUIDE_SIDEBAR_ITEMS, INVENTORY_GUIDE_RELATED_ITEMS } from "@/lib/data/inventoryGuides";
 import { getInventoryReviewUrl, getInventoryCompareUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -232,6 +233,7 @@ export default function InventoryManagementVsWarehouseManagementSystemsPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/inventory/guides/inventory-management-vs-warehouse-management-systems"),
     title: "Inventory Management vs WMS Explained | BeltStack Guide",
     description:
       "Compare inventory management software and warehouse management systems (WMS)—capabilities, ERP overlap, upgrade signals, and how to choose the right stack.",

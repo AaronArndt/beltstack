@@ -7,6 +7,7 @@ import {
 import { FIELD_SERVICE_ALTERNATIVES_QUICK_LINKS } from "@/lib/data/fieldServiceHubData";
 import { getLogoFromProductMap, productLogoMapFromComparisons } from "@/lib/data/productLogoMapFromComparisons";
 import { Footer } from "@/components/Footer";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PRODUCT_LOGO_BY_SLUG = productLogoMapFromComparisons(getFieldServiceComparisonSlugs, getFieldServiceComparisonBySlug);
 
@@ -324,6 +325,7 @@ export default function FieldServiceCompareHubPage() {
 }
 
 export const metadata = {
+  ...canonicalMetadata("/field-service/compare"),
   title: "Field Service Management Software Comparisons (2026) | BeltStack",
   description:
     "Compare field service management software side by side. See matchups like Jobber vs Housecall Pro, Housecall Pro vs ServiceTitan, Jobber vs Workiz, ServiceTitan vs Service Fusion, and Kickserv vs Jobber.",

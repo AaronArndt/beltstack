@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedInvoicingResources } from "@/components/guides/RelatedInvoicingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getInvoicingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -119,6 +120,7 @@ export default function HowToChooseInvoicingSoftwarePage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/invoicing/guides/how-to-choose-invoicing-software"),
     title: "How to Choose Invoicing Software | BeltStack Guide",
     description:
       "What to evaluate when choosing invoicing software: recurring billing, payment gateways, customization, reporting, integrations, and pricing.",

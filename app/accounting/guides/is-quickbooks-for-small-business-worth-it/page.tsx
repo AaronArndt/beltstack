@@ -5,6 +5,7 @@ import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedAccountingResources } from "@/components/guides/RelatedAccountingResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
 import { getAccountingCompareUrl, getAccountingReviewUrl } from "@/lib/routes";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 const PAGE_HREF = "/accounting/guides/is-quickbooks-for-small-business-worth-it";
 
@@ -170,6 +171,7 @@ export default function IsQuickBooksForSmallBusinessWorthItPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/accounting/guides/is-quickbooks-for-small-business-worth-it"),
     title: "Is QuickBooks for Small Business Worth It? | BeltStack Guide",
     description:
       "Is QuickBooks worth it for your SMB? See when QBO pays off, when Wave or Xero fit better, how to estimate ROI, and what add-ons really cost.",

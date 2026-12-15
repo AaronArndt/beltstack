@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedPayrollResources } from "@/components/guides/RelatedPayrollResources";
 import { PAYROLL_GUIDES } from "@/lib/data/payrollGuides";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 // ——— Design (match compare hub / payroll hub) ———
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
@@ -130,6 +131,7 @@ export default function PayrollGuidesPage() {
 
 export function generateMetadata() {
   return {
+    ...canonicalMetadata("/payroll/guides"),
     title: "Payroll Software Guides | BeltStack",
     description:
       "Learn how payroll software works, how much payroll software costs, and how to choose the right payroll provider for your business.",

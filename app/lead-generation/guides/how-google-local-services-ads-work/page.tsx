@@ -4,6 +4,7 @@ import { GuideFaqSection } from "@/components/guides/GuideFaqSection";
 import { GuideLastUpdated } from "@/components/guides/GuideLastUpdated";
 import { RelatedLeadGenerationResources } from "@/components/guides/RelatedLeadGenerationResources";
 import { GuideSidebar, type GuideSidebarItem } from "@/components/guides/GuideSidebar";
+import { canonicalMetadata } from "@/lib/seo/siteMetadata";
 
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
@@ -119,5 +120,6 @@ export default function HowGoogleLsaWorkPage() {
 }
 
 export function generateMetadata() {
-  return { title: "How Google Local Services Ads Work | BeltStack Guide", description: "Overview of Google LSA for local service businesses: verification, bidding, and lead quality." };
+  return {
+    ...canonicalMetadata("/lead-generation/guides/how-google-local-services-ads-work"), title: "How Google Local Services Ads Work | BeltStack Guide", description: "Overview of Google LSA for local service businesses: verification, bidding, and lead quality." };
 }
